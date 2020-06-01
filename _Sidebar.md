@@ -1,7 +1,7 @@
 ### Resources
-* [Change Log](https://github.com/BlueFinBima/Helios/wiki/Change-Log)
-* [Using Helios](https://github.com/BlueFinBima/Helios/wiki/Information-for-Users)
-* [Developing Profiles](https://github.com/BlueFinBima/Helios/wiki/Developing-Profiles)
-* [Developing Helios](https://github.com/BlueFinBima/Helios/wiki/Information-for-Helios-Developers)
-* [Video Guides](https://github.com/BlueFinBima/Helios/wiki/Video-Resources-for-Helios)
+* [[Change Log|Change-Log]]
+* [[Using Helios|Information-for-Users]]
+* [[Developing Profiles|Developing-Profiles]]
+* [[Developing Helios|Information-for-Helios-Developers]]
+* [[Video Guides|Video-Resources-for-Helios]]
 * [[Archived Users Guide|Helios-Users-Guide]]
