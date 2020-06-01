@@ -1,11 +1,11 @@
-# Helios - A Project so Bright, you can't see the Bandits Attacking ! # 
+# Helios Virtual Cockpit # 
 
 Helios is a Virtual Cockpit Simulator primarily for use with DCS and BMS.
 
-This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[BMS]]. This repository is for core and module developers use. 
+This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[BMS]]. This repository is for core and module developers use.  Some of the information is useful for users as well, but this is not a product manual.
 
-Downloads of releases for end users are located at https://github.com/BlueFinBima/Helios/releases
-and user documentation is currently very limited.  There are some pages in this wiki that are created in response to user questions, but there is no entirely up to date user information available here.  The user manual is mostly updated to Version 1.4 and is available as a PDF in the Helios\\_Documents folder in the user's "My Documents" folder (depending on locale, this may be called something else.)  Version 1.4.2020.0315 is missing this file.  If your Helios installation is missing this file, you can get the latest version of it from its [GitHub location.](https://github.com/BlueFinBima/Helios/blob/master/Helios/_Documents/Helios%20Release%201.4%20Users%20Guide.pdf)
+Downloads of releases for end users are located at https://github.com/HeliosVirtualCockpit/Helios/releases
+and user documentation is currently very limited.  There are some pages in this wiki that are created in response to user questions, but there is no entirely up to date user information available here.  The user manual is mostly updated to Version 1.4 and is available as a PDF in the Documents folder of the installation directory where you chose to install Helios.  If your Helios installation is missing this file, you can get the latest version of it from its [GitHub location.](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Documents/Helios%20Release%201.4%20Users%20Guide.pdf)
 
 Helios is composed to two programs, the first being the [[Profile Editor]], which allows the creation of virtual cockpits. Visual [[components|Control]] in the profile can then be bound to an [[interface|Interface]], which allows communication between the simulator and the virtual cockpit. Input [[bindings|Binding]] take interface [[triggers|Trigger]] and link them to [[actions|Action]] on the visual components. Output bindings take [[triggers|Trigger]] in the virtual cockpit, and link them to [[actions|Action]] on the interface into the simulator. The interface that gets bound to the visual components is usually aircraft-specific.
 
