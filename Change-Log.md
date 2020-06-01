@@ -1,31 +1,15 @@
 ## Full change log
 
-### 1.4.2020.0530 Release
+### NOTE: Code from 1.4 Versions later than 1.4.2020.0315 is not included in Helios 1.6
 ----------------------------
-#### Great work in this release for BMS carried out primarily by wheelchock, on the corrections and improvements for BMS users.  This incorporated work from WillianG83.  Thanks also to those who tested.
-* BMS fixes and updates 
-	* Merge of a more complete Falcon BMS flightdata structure and supporting code provided by a fork from WillianG83
-	* Fix for nozzle2 position shows incorrect value #211
-	* Fix for rpm2, ftit2 shows incorrect values #210
-	* Fix for altimeter calibration flags #208
-	* Fix for TACAN data shows incorrect values #207
-	* Fix for Landing gear handle light #141
-	* Fix for RWR incorectly positioning contacts in the wrong threat ring #223
-	* Added fuel aft, fuel fwd, and fuel total values
-* Added F-16 Hydraulic Pressure Gauge
-* IRIS built to allow x86 installation, and minor changes for network error handling
-* FA-18C Interface corrections for 3 way toggles on Head Up Display Control panel
-* Exceptional additional build for Windows 32 Bit version for low spec Windows machines such as Windows tablets
 
-## Checksums
-* helios.1.4.2020.0530.zip
-** MD5 0b4bdd8990df4d46bc7995eedcf76994
-** SHA1 e41724255728c3e465c6d44e378619f5fdb51ac6
-* Helios.1.4.2020.0530 (Win x86).zip
-** MD5 0acdfa8c88f92397afc06b421c989796
-** SHA1 6c463b51d43016cbbc9d8f866295efd4a935cab2
-
-
+### 1.4.2020.0315 Release
+----------------------------
+* Fix for some post installation file level strangeness.  #204
+* Fix for a silent failure due to a problem with RWR Bezel
+* Significant restructure of the installer
+* HeliosDiag.cmd Data Privacy Notice
+* KeraLua update to 1.0.29.0
 
 ### 1.4.2020.0308 Release
 ----------------------------
