@@ -1,1 +1,1 @@
-Download latest Helios from [this repo](https://github.com/BlueFinBima/Helios/releases/latest) or from [DCS User Files](https://www.digitalcombatsimulator.com/en/files/3302014/?sphrase_id=22001440)
+Download latest Helios from [this repo](https://github.com/HeliosVirtualCockpit/Helios/releases/latest)
