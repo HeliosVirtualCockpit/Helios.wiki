@@ -1,6 +1,6 @@
 ## Full change log
 
-### NOTE: Code from 1.4 Versions later than 1.4.2020.0315 is not included in Helios 1.6
+### NOTE: Code from 1.4 Versions after 1.4.2020.0315 is not included in Helios 1.6
 ----------------------------
 
 ### 1.4.2020.0315 Release
