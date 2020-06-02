@@ -27,9 +27,12 @@ from https://stackoverflow.com/questions/8648428/an-error-occurred-while-validat
 # Building
 In the Helios repo root, run ```build 1.6.BUILD.REVISION``` where BUILD is your [[build number|Version Numbers]] and REVISION is your [[revision number.|Version Numbers]]
 
-This will create a tag that is the same as your build number and build the installer.  
+This will create a tag that is the same as your build number and build the installer.  The working directory must be clean with no pending changes or untracked files.  The script may report the working directory is not clean when it is.  This is because git sometimes needs to check it twice.  Run the same build command again to proceed.
 
 You can test install it by running ```install```. 
+
+# Test Build
+Instead of specifying a version number, run ```build test``` to build an installer from a dirty working directory. This build will always have the default build number but it can be installed (requires uninstalling previous versions) to test by running ```install```.
 
 # Logs
 Build logs are emitted as binary logs in these files:
