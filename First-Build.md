@@ -11,7 +11,7 @@ Note: you can get command line NuGet here: https://www.nuget.org/downloads
 - Check out the branch you wish to build
 - Before opening any solution file, just do ```nuget restore Helios.sln``` in the root of your repo clone
 - Build BuildMeFirst.sln (don't open Helios.sln yet!); this will download submodules and create files needed for Helios.sln
-- Now open and build Helios.sln
+- Now open and [build Helios.sln](#build-helios)
 
 ## Case 1b: If you have command line NuGet and MSBuild set up, including support for installer projects
 (see [[Building a Release]])
@@ -21,7 +21,7 @@ Note: you can get command line NuGet here: https://www.nuget.org/downloads
 - run ```nuget restore Helios.sln```
 - run ```build test```
   - this will do the prebuild, install submodules, generate templates, build Helios, and build an installer with the default version number
-- you can now ```install``` to install the application or just open Helios.sln to start developing
+- you can now ```install``` to install the application or just [build Helios.sln](#build-helios) to start developing
 
 ## Case 2: You don't use nuget from the command line normally:
 
@@ -41,4 +41,12 @@ The following workaround should be used:
 - Clean solution
 - Build solution
 
-- Building the BuildMeFirst solution will have downloaded the git submodules because Visual Studio does not support them itself.  It will also have generated fresh Simulator Viewport Templates that are needed for the Helios build.  You can now open and build Helios.sln
+- Building the BuildMeFirst solution will have downloaded the git submodules because Visual Studio does not support them itself.  It will also have generated fresh Simulator Viewport Templates that are needed for the Helios build.  You can now open and [build Helios.sln](#build-helios)
+
+# Build Helios
+The following build configurations are valid:
+|Target|Configuration|Purposes|
+|------|-------------|--------|
+|x64|Debug|Testing product|
+|x64|Release|Release of product or performance testing|
+|AnyCPU|Debug|required by XAML Designer or Blend for User Code use|
