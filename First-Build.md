@@ -1,11 +1,11 @@
-To build Helios for the first time on Visual Studio 2019, you may need to work around some problems in how Visual Studio handles nuget packages.  Specifically, the automatic inclusion of project file snippets from included nuget packages.
+To build Helios for the first time on Visual Studio 2019, you may need to work around some problems in how Visual Studio handles nuget packages.  Specifically, the automatic inclusion of project file snippets from included NuGet packages.
 
 For background, see https://sushihangover.github.io/nuget-and-msbuild-targets/
 
 In practice, you may find that Visual Studio does not copy the native libraries to the build output on the first try, so nothing with native binaries will run correctly.  This problem was previously observed with the Lua53.dll in various cases.  
 
 ## Case 1: Using nuget.exe from the command line:
-Note: you can get command line nuget here: https://www.nuget.org/downloads
+Note: you can get command line NuGet here: https://www.nuget.org/downloads
 
 - Clone the repo
 - Check out the branch you wish to build
@@ -13,7 +13,7 @@ Note: you can get command line nuget here: https://www.nuget.org/downloads
 - Build BuildMeFirst.sln (don't open Helios.sln yet!); this will download submodules and create files needed for Helios.sln
 - Now open and build Helios.sln
 
-## Case 1b: If you have command line nuget and msbuild set up, including support for installer projects
+## Case 1b: If you have command line NuGet and MSBuild set up, including support for installer projects
 (see [[Building a Release]])
 
 - Clone the repo
@@ -30,6 +30,8 @@ The following workaround should be used:
 - Clone the repo
 - Check out the branch you wish to build
 - Open BuildMeFirst.sln in Visual Studio
+- Right-click the first item in the Solution Explorer (the Solution itself) and select "Restore NuGet Packages"
+- (sometimes this doesn't work entirely, continue)
 - Build the solution
   - this step "installs" the required nuget packages and make their automatic .props files and .targets files available for inclusion
 - Close Visual Studio
