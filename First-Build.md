@@ -29,7 +29,7 @@ The following workaround should be used:
 
 - Clone the repo
 - Check out the branch you wish to build
-- Open BuildMeFirst.sln (for 1.6) in Visual Studio
+- Open BuildMeFirst.sln in Visual Studio
 - Build the solution
   - this step "installs" the required nuget packages and make their automatic .props files and .targets files available for inclusion
 - Close Visual Studio
