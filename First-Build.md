@@ -13,7 +13,8 @@ Note: you can get command line nuget here: https://www.nuget.org/downloads
 - Build BuildMeFirst.sln (don't open Helios.sln yet!); this will download submodules and create files needed for Helios.sln
 - Now open and build Helios.sln
 
-## Case 1b: If you have command line nuget and msbuild set up 
+## Case 1b: If you have command line nuget and msbuild set up, including support for installer projects
+(see [[Building a Release]])
 
 - Clone the repo
 - Check out the branch you wish to build
