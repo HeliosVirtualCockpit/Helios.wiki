@@ -1,5 +1,3 @@
-[[H1.6]]
-
 Note: This is a work in progress.  Most of the release instructions need to be revisited and adapted from the 1.4 instructions.
 
 # Tools Installation
@@ -28,6 +26,10 @@ from https://stackoverflow.com/questions/8648428/an-error-occurred-while-validat
 
 # Building
 In the Helios repo root, run ```build 1.6.BUILD.REVISION``` where BUILD is your [[build number|Version Numbers]] and REVISION is your [[revision number.|Version Numbers]]
+
+This will create a tag that is the same as your build number and build the installer.  
+
+You can test install it by running ```install```. 
 
 # Logs
 Build logs are emitted as binary logs in these files:
