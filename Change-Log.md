@@ -196,11 +196,11 @@ These are notes for Helios developers regarding additional changes made in the c
 
 ### internal: build configurations externalized from project files into shared files
 - now building Any CPU again (not yet for installed release) to support blend and user code in design instances
-- see "Build Configurations" topic in Wiki
+- see [[Build Configurations]] topic in Wiki
 
 ### internal: command line build
 - default version number changed to 1.6.1000.0
-- build.cmd can be run as "build 1.6.BUILD.REVISION"
+- [[build.cmd|Building a Release]] can be run as "build 1.6.BUILD.REVISION"
 - this will create an installer that does major upgrade against any former build
 - or "build test" to test build a dirty working directory
 - all assembly version numbers now set from command line or single location
@@ -208,6 +208,7 @@ These are notes for Helios developers regarding additional changes made in the c
 - removed xcopy post build steps from aircraft and helios dll
 
 ### internal: build number 1000-1999 now marks Helios as a development build
+- permanent releases must be [[numbered|Version Numbers]] 1.6.3000 or higher
 - will stop running 30 days after the last time ```TimeStamp.tt``` was executed
 - uses "HeliosDev"
     - as the default documents folder (can be overridden from command line with -devdocuments)
