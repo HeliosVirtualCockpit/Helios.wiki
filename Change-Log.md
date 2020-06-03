@@ -1,18 +1,288 @@
-## Full change log
+# Full change log
 
-### NOTE: Code from 1.4 Versions after 1.4.2020.0315 is not included in Helios 1.6
-----------------------------
+# Helios 1.6 Changes from 1.4
 
-### 1.4.2020.0315 Release
-----------------------------
+
+There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
+Changes described in this document are relative to version 1.4.2020.0315.  Any versions of 1.4 after that version 
+represent a separate fork from 1.6 and may not be fully compatible with 1.6.
+
+## New Feature: Interface Status
+[text and video being created]
+
+## New Feature: DCS Interface support for Capt Zeen export modules
+[text and video being created]
+
+## New Feature: DCS Monitor Setup
+[text and video being created]
+
+## New Feature: DCS Additional Viewports
+[text and video being created]
+
+## New Feature: Plugins
+[text and video being created]
+
+## Control Center UI Changes
+[text and video being created]
+
+## Profile Editor UI Changes
+[text and video being created]
+
+## New Control: Control Router
+[text and video being created]
+
+## Changed Control: all Rotary Controls
+[text and video being created]
+
+## Changed Control: Text Display
+- Additional _Scaling Mode_ configuration adds new accurate automatic font scaling and ability to turn off automatic font scaling
+    |Mode|Behavior|
+    |----|--------|
+    |none|doesn't automatically scale font|
+    |legacy|behaves like Helios 1.4 TextDisplay to avoid breaking layouts|
+    |height|accurately adjusts font size based on height of the Text Display|
+
+## Changed Control: Potentiometer T+R
+- This device is now called _Linear Potentiometer_ and its UI has been corrected 
+
+## Logging and Status Reporting Changes
+[text and video being created]
+
+## Export.lua Changes
+[text and video being created]
+
+## Installer Changes
+[text and video being created]
+
+## System Requirements
+[text and video being created]
+
+## Bug Fixes
+- CustomGaugeRenderer now survives missing image
+- Prevent crashes when DCS aircraft does not match profile
+- Saved layouts are now discarded when upgrading to a new version of Helios that adds new UI panels instead of losing access to new panel
+- UI panels can now be recovered from View menu even after loading saved layout (#216)
+- Touch screen delay slider was always enabled on control center start
+- Unhandled exceptions on main dispatcher now logged and displayed before program exit
+- Control Center no longer overwrites settings changes from Profile Editor and vice versa
+- Control Center no longer requires restart to receive latest settings from Profile Editor
+- Profile Editor now shuts down cleanly if closed during profile load
+- Scroll wheel now works in Profile Editor views with multiple scrollers
+- Lua exceptions only logged once per trigger to prevent Helios from becoming unresponsive
+- Fixed a crash that could happen if starting profile while DCS is already sending updates 
+- Fixed a crash that could happen if profile was changed via Control Center UI while starting
+- Dragging and dropping an item in Profile Editor while the view is zoomed now places the item accurately (#209)
+
+## Implementation / Internal Changes
+These are notes for Helios developers regarding additional changes made in the code base for 1.6:
+
+### internal: NLog
+- log level can now be adjusted per component
+- config file is NLog.config in Helios folder and can be edited in the field
+
+
+### internal: Donate link now goes to wiki where we can maintain links
+
+### internal: cleaned up project dependency tree
+
+### internal: build.cmd now takes "test" argument instead of build number
+- this will build the default build number without a tag, for build testing
+
+### internal: support for expander-groupbox hybrid control
+
+### internal: anonymizer utility replaces appearances of user name with variables
+- support for URIs
+- support for file paths
+
+### internal: profile loading is now done in small chunks on main thread instead of separate thread
+- this eliminates WPF object ownership issues
+- and makes a lot of work arounds in the code obsolete
+- deserializer no longer carries a dispatcher
+- old profile manager API made deprecated and unimplemented
+- profilemanager2 API is now default in configmanager
+- Dispatcher is not necessary for synchronous work any more
+- using application dispatcher for new asynchronous work
+
+### internal: reset monitor work is now on main thread
+- this fixes crashes in UI components that get notified when things move
+
+### internal: interfaces are now removed from the profile on unload
+- specifically, their Profile is set to null, so they can process this event the same as being deleted from the profile
+- this means interfaces can keep resources alive as long as the profile is loaded and clean them up when the profile is replaced or Helios exits
+- this helps with hardware interfaces like Phidgets
+
+### internal: fixed crash bug on profile change via UI
+- while profile was running or maybe in the process of starting, changed profile via the UI and managed to call OnProfileStopped without it having been started now ignored
+
+### internal: added HeliosXmlModel base class
+- this class can be used to directly and flexibly load/save configuration into an object in ReadXml/WriteXml
+
+### internal: added HeliosInterfaceWithXml base class
+- this interface has an XML model as its configuration data and
+- provides all necessary glue
+
+### internal: add interface dialog now supports async factories
+- interface factories can optionally scan and generate available instances while the dialog is already displayed, allowing for long running searches
+- async interface factories called back to shut down after Add Interface dialog completes
+
+### internal: plugin projects can now reside outside Helios subtree
+- include HeliosPlugin.targets from where ever
+
+### internal: rewrote UDP transport to be thread safe
+- various thread safety issues resolved by complete rewrite
+- fixed a race condition in UDP interface under load: if starting under load, it was possible to process traffic before the protocol handler was installed and crash
+
+### internal: implemented modal dialog boxes
+- view models can now cause a modal dialog box to be displayed
+- implemented share dialog for configuration check
+- Modal dialog content can specify a default size and resizability for the dialog
+
+### internal: now providing pixels per dip for font sizing
+- as required by current Windows API
+- no text scaling changes observed, but suspicious
+
+### internal: added Application capability flag to start or not start keyboard server connection
+
+### internal: provided various interface capabilities as optional interfaces that Helios interface objects can choose to implement
+- IDynamicBindings
+- IExtendedDescription
+    - interfaces can now declare what happens if you remove them
+    - interfaces can now describe what they do
+- IHeliosInterfaceFactoryAsync
+- IProfileAwareInterface
+- IReadyCheck
+- IResetMonitorsObserver
+- IStatusReportNotify
+- IViewportProvider
+
+### internal: removed unused command line option to disable touchkit
+
+### internal: removed unsafe references to ephemeral layout nodes of avalon dock
+
+### internal: added sample program to try to build good example structure
+
+### internal: massive refactoring of all DCS-related configuraiton
+
+### internal: Helios UI Expander style now supports removing bottom border
+- bottom border removed in toolbox expanders for readability
+
+### internal: now using windows glyphs from icons font
+- instead of drawing our own chevrons and delete button X
+- instead of very low resolution legacy menu icons
+
+### internal: added verbosity information to status messages
+- this allows control center not to display too many info messages
+
+### internal: numbered build disallowed if working directory dirty
+- this avoids mismatch between build and its tag and also catches missing checkins
+
+### internal: InitSubmodules
+- as part of prebuild, InitSubmodules is compiled against git library and run to initialize submodules
+- necessary since Visual Studio git client does not refresh submodules
+
+### internal: factored XAML to use global styles for headings
+- improved some layout
+
+### internal: changes for style management
+- base editor styles are now in resource dictionary in Helios
+- this allows plugin dialogs to access them at design time and not rely on styles being applied by Profile Editor
+- more dialogs are previewable at design time
+
+### internal: support for DCS versions with 5 numbers
+- DCS sometimes issues a release with a version number with 5 groups, i.e. a.b.c.d.e, even though windows does not recognize such version numbers
+- care must be taken to handle this strangeness where DCS version numbers are processed
+
+### internal: no longer fixing version of system packages to try to avoid dependency duplication
+
+### internal: build configurations externalized from project files into shared files
+- now building Any CPU again (not yet for installed release) to support blend and user code in design instances
+- see "Build Configurations" topic in Wiki
+
+### internal: command line build
+- default version number changed to 1.6.1000.0
+- build.cmd can be run as "build 1.6.BUILD.REVISION"
+- this will create an installer that does major upgrade against any former build
+- or "build test" to test build a dirty working directory
+- all assembly version numbers now set from command line or single location
+- extra rebuilds eliminated in Helios project
+- removed xcopy post build steps from aircraft and helios dll
+
+### internal: build number 1000-1999 now marks Helios as a development build
+- will stop running 30 days after the last time ```TimeStamp.tt``` was executed
+- uses "HeliosDev"
+    - as the default documents folder (can be overridden from command line with -devdocuments)
+    - as the product name
+    - as the app instatallation folder
+- using a separate upgrade code to be a different product
+
+### internal: using wild cards to no longer lists template files individually in helios project
+- project files now use wildcards so they automatically include all templates or all bitmaps instead of listing each
+- project has to be reloaded to recognize newly added files
+
+### internal: stopped throwing on high DPI display
+- logging an info message instead
+- todo tag placed to correctly figure out why this happens
+- see issue #151
+
+### internal: implemented check in Profile Editor to avoid restoring an old layout
+- that will lose new views that have been added to the software
+
+### internal: build updates for visual studio 2019 16.5.1
+- Visual Studio 19 patches required some project file fixes
+- earlier Visual Studio may or may not work any more, so Visual Studio >= 2019 should always be used
+
+### internal: Patching plugin created
+- contains DCS Monitor Setup
+- contains DCS Additional Viewports
+- contains generic patching functionality
+
+### internal: added private build to fork of google diff match patch
+- fixed bug in diff-match-patch
+
+### internal: factored composite visual to allow lack of auto bindings
+
+### internal: factored TextDisplay base class to allow alternate descendants
+
+### internal: all DCS interfaces now use DCSInterface base
+
+### internal: removed per-user files from git
+- per-user debugging settings and such were checked into the repo previously, now removed and gitignored
+
+### internal: rebuilt control center forms
+- now built from controls instead of bitmaps
+- cleanup and renaming in preparation of export gen
+- no more painted labels in preferences
+- tighter and controllable packing for more switches
+ 
+ ### internal: implemented hot reload functionality
+- optional alternate way to start DCS Export script
+- if running in this mode, the script will reload itself if
+- changed on disk, without restarting DCS
+- required script HeliosReload.lua is not shipped with Helios and is for developer use only
+
+### internal: implemented ALIVE announcement from export Lua
+- sent every 3 seconds if no other data is sent by export script
+- this is required for Helios to discover the Export script's UDP client
+
+### internal: tokenizer now creates extra tokens 
+- to allow existing unsafe code to work without crashing
+
+### internal: fixed RunProfile command corrupting the next/prev data
+
+
+# NOTE: Code from 1.4 Versions after 1.4.2020.0315 is not included in Helios 1.6
+
+
+# 1.4.2020.0315 Release
+
 * Fix for some post installation file level strangeness.  #204
 * Fix for a silent failure due to a problem with RWR Bezel
 * Significant restructure of the installer
 * HeliosDiag.cmd Data Privacy Notice
 * KeraLua update to 1.0.29.0
 
-### 1.4.2020.0308 Release
-----------------------------
+# 1.4.2020.0308 Release
+
 * Regression fix for change in Lua 5.3 interpreter causing bindings to return integer #201
 * Regression fix for rotary switch not working for the last position
 * Installer change to make Iris and Keyboard Receiver delivery optional
@@ -22,8 +292,8 @@
 * Control Center Version Check now checks GitHub and not gh-pages.  Also it has a better "Reminder" mechanism.  
 	Version check added to "About" dropdown in Profile Editor #200
 
-### 1.4.2020.0226 Release
-----------------------------
+# 1.4.2020.0226 Release
+
 #### Huge "Shout out" to derammo who was this release's primary contributor.  1.4.2020.0226 benefits from his many improvements and bugfixes.
 
 * BMS F-16 - Altimeter fixes
@@ -61,8 +331,8 @@
 * New Custom Drum and Custom Gauge controls added
 * Fix for Reset Monitors: on reset from 5 to 3 screens, all controls lost #194
 
-### 1.4.2019.1005 Release
-----------------------------
+# 1.4.2019.1005 Release
+
 * A-10C Interface
 	* New devices for AN_ALR69V, TISL, DVADR and ACCELEROMETER
 	* A-10C Interface completed, improvements in GuardedSwitch and CustomGauge, and new rotation option
@@ -99,8 +369,8 @@
 * Fix for duplicate bindings #156 problem with autobindings
 
 		
-### 1.4.2019.0930 Release
-----------------------------
+# 1.4.2019.0930 Release
+
 * M2000C Interface 
 	* Added the Fuel Panel with the 7 empty tanks indicators, the refueling indicator, the left and right neddle gauges and the JAUG and DETOT drums
 	* Added the PPA Panel with the 8 indicators on the buttons, the 4 buttons and the 5 switches
@@ -132,8 +402,8 @@
 	* Known issues: there has had to be some breaking changes, so profiles may not work completely as they once did, but all new items are autobinding so hopefully can be fixed easily.
 * Small change to UFC font to allow AV-8B decimal point 
 
-### 1.4.2019.0908 Release
-----------------------------
+# 1.4.2019.0908 Release
+
 * Adjustments to the method to identify the scripts directory
 * Graphical improvements to AV-8B SMC, FQIS, ODU, EDP, UFC, MFD including support for automatically
 	binding the controls to the AV-8B interface if it has been added.  
@@ -151,8 +421,8 @@
 * Updates to the Interfaces for A-10C, F/A-18C, AV-8B, and Mirage 2000C to improve integration with the different
 	types of DCS World installations
 
-### 1.4.2019.0901 Release
-----------------------------
+# 1.4.2019.0901 Release
+
 * Profile Editor now polices only adding only one UDP interface.
 * AV-8B Autobinding Cockpit as a single control
 * AV-8B Radios now use text displays saving viewport exports
@@ -172,8 +442,8 @@
 		* Landing Gear Panel: two red Guard Covers removed; the emergency landing gear lever : it seems there is nothing coming from DCS
 			and need to work a little on the RotarySwitch in CompositoVisual.cs
 
-### 1.4.2019.0823 Release
-----------------------------
+# 1.4.2019.0823 Release
+
 * Adjustments made to templates for F-16 gauges, parts, etc in toolbox 
 * Empty panel template created for toolbox
 * Helios exports.lua plays nicely when in a chain of exports.
@@ -183,16 +453,16 @@
 * Bug fix for 10 second delay on profile start introduced in 1.4.2019.0616
 * Special Guest submission from Jabbers.... Control Center size independent of the Windows scaling value - Let us know what you think 
 
-### 1.4.2019.0616 Release
-----------------------------
+# 1.4.2019.0616 Release
+
 * Fixed bug stopping both Profile Editor and Control Center not running at the same time
 * Extended the 0611 change log.
 * Changed the Helios Update process and version checking
 * Reduced the nagging frequency when there is a new release available
 * Fix for Control Center window positioning not working.
 
-### 1.4.2019.0611 Release
-----------------------------
+# 1.4.2019.0611 Release
+
 * Original Helios User Guide refreshed and included
 * GNU LESSER GENERAL PUBLIC LICENSE file added to the distribution
 * Returned missing BMS F-16 images
@@ -244,8 +514,8 @@
 * Added ability to send key presses to a different PC using TCP on port 9088 (KiwiLostInMelb)
 * The usual minor bug changes
 
-### 1.4.2019.0317 Release
-----------------------------
+# 1.4.2019.0317 Release
+
 * TextDisplay Control Added
 * Hornet UFC updated to remove the need for a viewport
 * Hornet IFEI updated to remove the need for a viewport
@@ -258,8 +528,8 @@
 * Code corrected to identify destination directory for DCS, Betas and Alphas 
 * Stricter version numbering which breaks the installer's version checking so previous Helios needs to be uninstalled manually.
 
-### 1.4.2018.1008 Release
-----------------------------
+# 1.4.2018.1008 Release
+
 * F/A-18C Interface
 * DCS Generic interface added.  This is an enabler for complex aircraft profiles from authors such as Capt Zeen.
 * Prototype "Simple" interfaces for the Mirage 2000 and Mi-8
@@ -267,16 +537,16 @@
 * A-10 NMSP and UFC Toolbox contents moved into "A-10"
 * Mi-8 ADI gauge added
 
-### 1.4.2018.0924 Beta 3 Release
-----------------------------
+# 1.4.2018.0924 Beta 3 Release
+
 * AV-8B Interface
 * MiG-21Bis Partial Interface by Cylution
 * Profile Editor zoom funtionality restored
 * Various Profile Editor bug fixes
 * New file extension for profile layout
 
-### 1.4 Un-released (Gadroc Open Source)
-------------------------------------
+# 1.4 Un-released (Gadroc Open Source)
+
 * Switch to NuGet for dependency management
 * Switch to open source license (GPLv3)
 * Upgrade to AvalonDock 2
@@ -294,17 +564,17 @@ TODO
 * Fix value interpretation on lua expressions (Frank bug)
 * Add exe scanning for CMSC, CMSP, Radio and PUI-800 (from forums)
 
-### 1.3 Release - Build 191
------------------------
+# 1.3 Release - Build 191
+
 * Fix crash when renaming analog inputs on EOS Devices
 * Fix intermitant crash when trying to send data to EOS bus
 
-### 1.3 Release - Build 190
------------------------
+# 1.3 Release - Build 190
+
 * Attempt to fix always on top with DCS World 1.2.4
 
-### 1.3 Release - Build 189
------------------------
+# 1.3 Release - Build 189
+
 * Added "Autopilot - On Indicator" to BMS interface
 * Fixed Phidgets Servo to properly configure and save servo type
 * Update to EOS Bus v2
@@ -317,28 +587,28 @@ TODO
 * Fixed input calibaration save/load when output values are in reverse order
 * Fixed setup for phidgets servo's using userdefined settings
 
-### 1.2 Release - Build 176
------------------------
+# 1.2 Release - Build 176
+
 * EOS Interface Enhancements
 * Profile Editor: Added uncaught exception handling
 * Control Center: Added uncaught exceptoin handling
 * Increased EOS Direct scanning speed
 * EOS Interface Editor: Added board active indicator
 
-### 1.2 Release - Build 175
------------------------
+# 1.2 Release - Build 175
+
 * Added EOS Interface Module
 
 Changes
 * Resolved bindings not showing up on Phidgets Servo Board
 
-### 1.2 Release - Build 173
------------------------
+# 1.2 Release - Build 173
+
 Changes
 * Composite Controls (MFDs): Input bindings now load properly from a saved profile.
 
-### 1.2 Release - Build 172
------------------------
+# 1.2 Release - Build 172
+
 Changes
 * A-10C Gauge Pack: Fixed colors on ADI ball
 * A-10C Gauge Pack: Added Backup ADI
@@ -353,8 +623,8 @@ Known Issues
 * Old profiles may contain names with periods which cause bindings to be lost on save/load.
 * DCS Black Shark Interace: VHF-1 & VHF-2 Power switches do not work as input bindings (bug in BlackShark 1.0.2 not Helios)
 
-### 1.2 Release - Build 168
------------------------
+# 1.2 Release - Build 168
+
 * Controls: Added Guarded Toggle Switches
 * Profile Editor: Added ability for all controls to be rotated
 * Profile Editor: Depricated Orientation setting on Toggle Switches (Existing profiles will load properly but new controls should use rotation)
@@ -424,25 +694,25 @@ Known Issues
 * DCS A-10C Interface: Added UHF Radio cover bindings
 * DCS Black Shark Interface: Added support for Black Shark 2
 
-### 1.1 Release - Build 146
------------------------
+# 1.1 Release - Build 146
+
 * Fixes loading of profiles which have multiple DirectX interfaces of the same type
 
-### 1.1 Release - Build 143
------------------------
+# 1.1 Release - Build 143
+
 * DCS A-10C Interface: Fixed TACAN tens dial
 * DCS A-10C Interface: Fixed Fire Bleed Air Detect button
 * Profile Editor: Fixed crash bug when removing interface while it's open in the editor
 * Profile Editor: Fixed error preventing multiple directx controllers with the same name from being available
 
-### 1.1 Release - Build 142
------------------------
+# 1.1 Release - Build 142
+
 * Profile Editor: Fixed Rotary Encoder to rotate when changing initial position
 * Helios Control Center: Added addition log message at debug level
 * DCS A-10C Interface: Fixed parsing error on non-english systems
 
-### 1.1 Release - Build 140
------------------------
+# 1.1 Release - Build 140
+
 * Profile Editor: Fixed bug where wrong data was saved in layout
 * Profile Editor: Fixed crash on reload bug when invalid name is saved in layout
 * DCS Interfaces: Updated Export lua to support broadcast addresses (untested)
@@ -454,8 +724,8 @@ Known Issues
 * Fixed bug on profile load preventing some profiles from reloading
 
 
-### 1.1 Release - Build 133
------------------------
+# 1.1 Release - Build 133
+
 * DCS Black Shark, A-10C, FC2 Interface: Added ability to remove Helios config
 * DCS Black Shark, A-10C, FC2 Interface: Added ability manually set game path
 * DCS Black Shark Interface: Added PUI-800 Station and Ammo displays
@@ -463,8 +733,8 @@ Known Issues
 * Profile Editor: Added Donate Now menu item.
 * Control Center: Added automatic version checking on startup.
 
-### 1.1 Release - Build 132
------------------------
+# 1.1 Release - Build 132
+
 * KA-50 Gauge Pack: Accelerometer
 * KA-50 Gauge Pack: Radar Altimeter
 * DCS Black Shark Interface: Added clock data triggers
@@ -481,8 +751,8 @@ Known Issues
 * DCS Black Shark Interface: Fixed tank fuel qty exports
 * Phidgets Advanced LED: Fixed set brightness to automatically turn on led
 
-### 1.1 Release - Build 124
------------------------
+# 1.1 Release - Build 124
+
 * KA-50 Gauge Pack: Completed HSI
 * DCS Black Shark Interface: Fixed HSI Commaned Course and heading exports
 * KA-50 Gauge Pack: Blade Angle
@@ -497,8 +767,8 @@ Known Issues
 * Added warning dialog for disabled Aero glass
 * KA-50 Gauge Pack: Completed IAS
 
-### 1.0 Release - Build 120
-------------------------
+# 1.0 Release - Build 120
+
 * Resolved new installer issues causing crash on start for some machines
 * Installer changes to use regular shortcuts
 * Additional fixes for nested panels and TouchKit
@@ -510,17 +780,17 @@ Known Issues
 * Added RWR Bezel for A10
 * Fixed SAI pitch inversion
 
-### 1.0 Release - Build 113 - 3/22/2011
------------------------------------
+# 1.0 Release - Build 113 - 3/22/2011
+
 * Fix for installer error causing Profile Editor to crash
 
-### 1.0 Release - Build 112 - 3/21/2011
------------------------------------
+# 1.0 Release - Build 112 - 3/21/2011
+
 * DCS A-10C Interface: Reversed SAI Bank direction
 * Fixed TouchKit support broken in build 111
 
-### 1.0 Release - Build 111 - 3/21/2011
------------------------------------
+# 1.0 Release - Build 111 - 3/21/2011
+
 * Optimized for fewer screen redraws
 * Added configuration option to adjust number of updates per second from DCS based simulations.
 * DCS A-10C Gauge Pack: Resovled stuck key issue with MFDs
@@ -538,8 +808,8 @@ Known Issues
 * Fixed Helios so it will return itself to the top most windows every 3 seconds.
 * Fixed lua script values becoming strings instead of numeric - No really I think I really fixed it this time
 
-### 1.0 Release - Build 103 - 3/9/2011
-----------------------------------
+# 1.0 Release - Build 103 - 3/9/2011
+
 * Fixed DCS switches to properly pass values as numbers instead of string for lua functions
 * Added additional error trapping for DCS configuration
 * Add additional error trapping around Add Interface dialog
@@ -567,8 +837,8 @@ Known Issues
 * DCS Black Shark: Added Fuel System Panel
 * DCS Black Shark: Added Comm Power panel
 
-### 1.0 Release Candidate 4 - 2/28/2011
------------------------
+# 1.0 Release Candidate 4 - 2/28/2011
+
 Bug Fixes and Changes
 * Fixed logging bugs causing crashes
 * Changed default log level to Warning instead of Debug
@@ -587,18 +857,18 @@ Bug Fixes and Changes
 * DCS A-10C Interface: Added SAI value exports
 * DCS A-10C, BS and FC2: Set export back to max of 30fps
 
-### Experimental Adds
+# Experimental Adds
 * DCS Black Shark: Added Magnetic Compass triggers/actions
 * DCS Black Shark: Added Overhead Panel triggers/actions
 * DCS Black Shark: Added Landing Gear Panel triggers/actions
 * DCS Black Shark: Added Datalink panel triggers/actions
 * DCS Black Shark: Added Laser Warning Receiver triggers/actions
 
-### 1.0 Releaase Candidate 2 - 1/28/2011
+# 1.0 Release Candidate 2 - 1/28/2011
 * Settings and preferences are now store in My Documents Helios, so they will not be lost during upgrades
 * Fixed Cut and Paste display order issues
 * Fixed so you can't drag a control with negative top or left co-ordinates
-* Fixed crash when openening second instance of Helios Control Center
+* Fixed crash when opening second instance of Helios Control Center
 * Fixed saving of panel rotation
 * Fixed saving of monitor background fill
 * Fixed reset monitors to not put panels outside monitor border
