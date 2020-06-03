@@ -51,5 +51,7 @@ The following build configurations are valid:
 |x64|Release|Release of product or performance testing|
 |x64|Development|Special build for testing with code that differs from product|
 |AnyCPU|Debug|required by XAML Designer or Blend for User Code use|
+|AnyCPU32|Debug|Testing 32-bit product|
+|AnyCPU32|Release|Release of 32-bit product|
 
 See [[Build Configurations]] for more details.
