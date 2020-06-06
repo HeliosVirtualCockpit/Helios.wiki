@@ -2,15 +2,21 @@ Depending on branch and version, the Helios solution file will have a number of 
 
 # Platforms
 ## x64
-This is the platform that indicates 64-bit only usage.  This is the platform that we currently (1.4, 1.6) build for release when we ship a release.  However, it does not support the use of sample data or any other user code execution at design time in Visual Studio or Blend for Visual Studio
+This is the platform that indicates 64-bit only usage.  This is the platform that we currently (1.4, 1.6) build for release when we ship a release.  However, it does not support the use of sample data or any other user code execution at design time in Visual Studio or Blend for Visual Studio.
+
+The conditional compilation symbol HELIOS_64BIT is set.
 
 ## AnyCPU - 32-bit preferred = False
 This platform will also execute as 64-bit on 64-bit platforms.  However, it also supports x86 code, which is why it allows the use of Blend and user code for design-time data in the XAML Designer.  It is the correct platform to select for UI development work.
 
+The conditional compilation symbol HELIOS_64BIT is set.
+
 The only allowed configuration for this platform is "Debug" and it may currently not be shipped.
 
 ## AnyCPU32 - 32-bit preferred = True
-This platform is build by all projects except Google:diff-match-patch when they are included in the 32-bit installer.  The conditional compiler setting that allows the code to act differently if it has to is HELIOS_32BIT.
+This platform is build by all projects except Google:diff-match-patch when they are included in the 32-bit installer.  
+
+The conditional compilation symbol HELIOS_32BIT is set.
 
 # Configurations
 ## Debug
