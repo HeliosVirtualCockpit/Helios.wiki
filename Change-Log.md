@@ -16,9 +16,15 @@ Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profil
 
 ## New Feature: [[Interface Status]]
 [video being created]
-A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration of an interface or adaptation of a downloaded interface.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
+A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration, whether you are creating a new profile or adaptating a downloaded profile.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
 
-It shows a list of all interfaces in the current profile.  Interfaces can be deleted (via Trashcan icon) or added (via Plus Sign icon) directly in this dialog.  Each interface shows a status, which can be green (all ready to fly), orange (there are some warnings that require review), and red (configuration is invalid, it will probably not work.)
+It shows a list of all interfaces in the current profile.  Interfaces can be deleted via the trash can icon or added via the plus sign icon directly in this dialog.  Each interface shows a status, which can be 
+
+|color|meaning|
+|---|---|
+|green |all ready to fly|
+|orange|there are some warnings that require review|
+|red|configuration is invalid, it will probably not work|
 
 This dialog will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
 
@@ -38,7 +44,7 @@ If any warnings or errors are logged by Helios during the session, the "Master C
 
 Additionally, a "Clear" button can be used to reset the console to empty.  If you plan on asking for help from someone, it is best not to clear the console, because messages from previous attempts could still help debug whatever problem you are facing.
 
-Pressing the "Share" button displays the same [[Status Report Sharing]] view that the Profile Editor uses in the Interface Status.  You can use this view to share your messages with others for receiving help or to file a bug.
+Pressing the "Share" button displays the same [[Status Report Sharing]] view that the Profile Editor uses in the Interface Status.  You can use this view to share your console messages with others for receiving help or to file a bug.
 
 In addition to log messages, the Console also contains additional messages about the state of the connection to the export script, if you are using DCS.  
 
@@ -143,13 +149,13 @@ As part of testing new builds of this functionality, a Helios developer may ask 
 [video being created]
 In addition to the [[Control Center Console]] and [[Preflight Check]] discussed above, the following changes were made to the Control Center UI:
 
-### export.lua now reports errors
+### Export.lua now reports errors
 The export script now reports errors to Control Center, so you should see a Master Caution and a message in the Console if the export script crashes or has some other error condition.
 
 ### High quality bitmap scaling
 There is a new option in Control Center Preferences to use more expensive bitmap scaling for cases where bitmap noise is a problem using default linear scaling.  If your custom profile uses images that are not the correct size for how they are displayed on the screen, they may appear very blurry or noisy.  This option may correct this issue for you, at the expense of some CPU cost.
 
-### Control Center splash screen can now be disabled in prefs
+### Control Center splash screen can now be disabled in Control Center Preferences
 - Control Center can start instantly without it
 - contributors are now shown in console if splash screen is disabled
 
@@ -169,7 +175,7 @@ The Control Center Preferences is now more tighly packed and the slider for [[To
 Unless disabled in Control Center Preferences, Control Center will now automatically load a Helios profile when you enter an aircraft in DCS.  The profile selected is the most recently started profile that matches this aircraft.  For example, you can switch planes in multiplayer and Helios will automatically show you the cockpit for the correct plane, assuming all your viewport configurations are compatible so you can use the same Monitor Setup file (see [[DCS Monitor Setup]].)
 
 ## Profile Editor UI Changes
-[text and video being created]
+[video being created]
 In addition to the new Interfaces and features discussed above, the following User Interface changes were made to Helios Profile Editor:
 
 ### Readability
@@ -181,7 +187,7 @@ There has been a complete restyling of all the text in the UI to improve clarity
 - consistent font styles
 
 ### Blue theme
-Helios has abandoned its flames design in favor of a blue icon representing the concept of "Virtual Cockpit."  If you are an artist and you want to contribute better art for Helios, please reach out to the developers on the Capt Zeen discord or where ever the developers hang out.  And up to date link will be located near the bottom of https://github.com/HeliosVirtualCockpit/Helios.
+Helios has abandoned its flames design in favor of a blue icon representing the concept of "Virtual Cockpit."  If you are an artist and you want to contribute better art for Helios, please reach out to the developers on the Capt Zeen discord or where ever the developers hang out.  An up to date link will be located near the bottom of https://github.com/HeliosVirtualCockpit/Helios.
 
 ### Middle mouse panning
 Profile Editor views of the controls (Panels and Monitors) can be panned by holding down the middle mouse button or wheel and moving the mouse, similar to many graphics programs.
@@ -219,11 +225,11 @@ In addition to the new features for [[DCS Interface]] described above, the follo
 - added "DCS Vehicle" to configure which exact DCS aircraft/vehicle will be supported by this interface 
 - advanced sections are shown as collapsed groups with expander button instead of hidden, so you can click on the arrow next to their name and access advanced options
 
-### Phantom Monitor fix configuration has been deprecated and removed from the UI.
+### Phantom Monitor fix configuration has been removed from the UI.
 - Please file a bug if this is a feature you were using and we will fix it and restore it to service
 
 ## New Interface: [[Control Router]]
-[text and video being created]
+[video being created]
 This control is a "power toy" for advanced users. It can be bound to one or more (physical) input devices such as axes on controller or supported external hardware devices.  Then it will automatically control the most recently selected rotary control when the physical control is moved.  This allows for interaction styles like clicking on a brightness knob in Helios and then turning a real physical knob to move it precisely, sharing this same knob with many other functions by just clicking on them.
 
 It would not be wrong to say this was created primarily for derammo's own use.  More documentation and video will be required to fully demonstrate what this device can do, but it is included in the release as the optional interface "Control Router" so it can be used by adventurous users.  
@@ -231,7 +237,7 @@ It would not be wrong to say this was created primarily for derammo's own use.  
 The first release of this control only supports rotary controls and has 4 ports (for 4 physical input devices) preconfigured, though more ports can be created by changing the profile XML if you really need to.
 
 ## Changed Control: all Rotary Controls
-[text and video being created]
+[video being created]
 All rotary controls have been heavily modified to factor common code and fix issues, as well as add new interaction styles.  They are intended to be fully compatible with 1.4.  As before, if you notice any incompatibilities, please file a bug and we will prioritize the bug.
 
 Rotary controls include:
@@ -276,10 +282,10 @@ Logging is now provided by the NLog library and configured via a file called ```
 In terms of its behavior, logs are still written to ```Control Center.log``` and ```Profile Editor.log``` in the Documents\Helios folder, as in previous versions.  However, additional files are created as follows:
 
 ### Control Center Problems.log
-If this file exists, then there were warning or errors reported by Helios.  You should probably look into it and see what is going on.  Sometimes these are just issues with a profile not finding its images or something else harmless, but sometimes these could indicate real problems.
+If this file exists, then there were warning or errors reported by Helios Control Center.  You should probably look into it and see what is going on.  Sometimes these are just issues with a profile not finding its images or something else harmless, but sometimes these could indicate real problems.
 
 ### Profile Editor Problems.log
-If this file exists, then there were warning or errors reported by Helios.  You should probably look into it and see what is going on.  Sometimes these are just issues with a profile not finding its images or something else harmless, but sometimes these could indicate real problems.
+If this file exists, then there were warning or errors reported by Helios Profile Editor.  You should probably look into it and see what is going on.  Sometimes these are just issues with a profile not finding its images or something else harmless, but sometimes these could indicate real problems.
 
 ### Log Archive
 This folder will appear in the Documents\Helios folder and contains all log files that are not the current one. Every time you run Control Center or Profile Editor, the current log file will be archived and a new one started. This means that any messages in the normal log files is from this session, or the last session that had problems in the case of the *Problems.log files.
@@ -293,7 +299,7 @@ For profile developers, Bindings are now logged once.  This means you can see if
 
 To switch to verbose debug logging, you can use the --loglevel command line argument on both Control Center and Profile Editor and specify Debug, Info, Warning, or Error. There is no setting for "None," so "Error" is the least you can log.
 
-Lua exceptions only logged once per trigger.  In previous versions, errors in bindings that use Lua scripting would stop Control Center from being responsive while it kept throwing exceptions and logging them.  Such errors are now logged only once per binding, so profile developers can check "Control Center Problems.log" for any issues.  All problems are fixed when this file does not get created any more.
+Lua exceptions are now only logged once per trigger.  In previous versions, errors in bindings that use Lua scripting would stop Control Center from being responsive while it kept throwing exceptions and logging them.  Such errors are now logged only once per binding, so profile developers can check "Control Center Problems.log" for any issues.  All problems are fixed when this file does not get created any more.
 
 Unhandled exceptions in the product no longer silently exit but instead get logged with a stack trace and an message box is presented asking the user to file a bug.  If you are the user and see such a dialog box, please file a bug and include the "* Problems.log" file or files.  If no problems logs are created due to a bug, then please screen shot the dialog box showing the exception thrown.
 
@@ -302,7 +308,7 @@ This debug assistance script was removed because:
 - of privacy violations
 - the information gathered isn't usually actually relevant to debugging any Helios problems
 
-Instead, please just include the anonymized report from [[Status Report Sharing]] and any log files you are comfortable sharing.  Please note that your name may appear in some paths in the log files in the current version of Helios, since logs are not yet run through the anonymizer.
+Instead, please just include the anonymized report from [[Status Report Sharing]] and any log files you are comfortable sharing.  Please note that your Windows user name may appear in some paths in the log files in the current version of Helios, since logs are not yet run through the anonymizer.
 
 ## Export.lua Changes
 [video being created]
@@ -312,7 +318,7 @@ In any configuration, Helios will check the validity of all the script files con
 
 > NOTE: Capt Zeen export scripts Scripts\Helios\Helios*.lua are NOT used by this version.  
 >
-> You may install them if you want, but don't call Scripts\Helios\HeliosExport.lua from Scripts\Export.lua.  The only Capt Zeen export files you should install are the ones in Scripts\Helios\Mods.   If you are using a properly configured profile that uses 1.6 features, then even this module files are written for you by Helios. 
+> You may leave them installed if you want, but don't call Scripts\Helios\HeliosExport.lua from Scripts\Export.lua.  In other words, don't actually run them.  The only Capt Zeen export files you should install are the ones in Scripts\Helios\Mods.   If you are using a properly configured profile that uses 1.6 features, then even these module files are written for you by Helios, because each Profile will carry its module inside. 
 
 HeliosExport16 provides the following new features:
 
@@ -321,7 +327,7 @@ HeliosExport16 provides the following new features:
     - implemented new export protocol to request module types by name
 
 - automatic loading of profile
-    - most recent matching profile loaded when airplane/vehicle changes on DCS
+    - allowing Control Center to load most recent matching profile when airplane/vehicle changes on DCS
 
 - status reporting
     - the export script tells Control Center what aircraft and module are in use, for auto loading and module type negotiation
@@ -330,12 +336,17 @@ HeliosExport16 provides the following new features:
 - error reporting
     - if a probably fatal error is encountered, the export script will send the error message to Control Center for display
 
-## Installer Changes
-Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Spefically, the licenses and documentation are located in the "Doc" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
+- logging
+    - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```)
 
-The "organization" portion of the installation path has been changed from "Gadrocs Workshop" to "Helios Virtual Cockpit" to reflect the change to a public team supporting Helios instead of the original developer.  For example, on a typical machine, the installation path might be ```C:\Program Files\Helios Virtual Cockpit\Helios```.
+## Installer Changes
+Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Doc" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
 
 Helios Templates provided by Helios are now also located in the installation location.  Previous editions of Helios would lose all their templates if the user deleted the Documents folder or switched to a different Documents folder.  Users may create additional templates in the Documents\Helios\Templates folder as before.
+
+The "organization" portion of the installation path has been changed from "Gadrocs Workshop" to "Helios Virtual Cockpit" to reflect the change to an open source team developing Helios instead of the original developer.  For example, on a typical machine, the installation path might be ```C:\Program Files\Helios Virtual Cockpit\Helios```.  
+
+Note: It is our hope that Gadroc will join this team if he ever decides to come back to developing Helios.
 
 ## System Requirements
 - .NET Framework 4.7.2
