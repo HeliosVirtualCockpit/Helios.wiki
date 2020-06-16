@@ -18,7 +18,7 @@ Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profil
 [video being created]
 A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration of an interface or adaptation of a downloaded interface.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
 
-It shows a list of all interfaces in the current profile.  Interfaces can be deleted (via Trashcan icon) or added (via Plus Sign icon) directly in this dialog.  Each inteface shows a status, which can be green (all ready to fly), orange (there are some warnings that require review), and red (configuration is invalid, it will probably not work.)
+It shows a list of all interfaces in the current profile.  Interfaces can be deleted (via Trashcan icon) or added (via Plus Sign icon) directly in this dialog.  Each interface shows a status, which can be green (all ready to fly), orange (there are some warnings that require review), and red (configuration is invalid, it will probably not work.)
 
 This dialog will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
 
