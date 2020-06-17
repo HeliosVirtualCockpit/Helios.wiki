@@ -320,7 +320,7 @@ Unhandled exceptions in the product no longer silently exit but instead get logg
 ### removed HeliosDiag.cmd 
 This debug assistance script was removed because: 
 - of privacy violations
-- the information gathered isn't usually actually relevant to debugging any Helios problems
+- the information gathered isn't usually relevant to debugging any Helios problems
 
 Instead, please just include the anonymized report from [[Status Report Sharing]] and any log files you are comfortable sharing.  Please note that your Windows user name may appear in some paths in the log files in the current version of Helios, since logs are not yet run through the anonymizer.
 
