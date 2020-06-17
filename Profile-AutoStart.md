@@ -1,0 +1,3 @@
+Demo Video: https://youtu.be/CXJH-d2RK1w
+
+Unless disabled in Control Center Preferences, Control Center will now automatically load a Helios profile when you enter an aircraft in DCS.  The profile selected is the most recently started profile that matches this aircraft.  For example, you can switch planes in multiplayer and Helios will automatically show you the cockpit for the correct plane, assuming all your viewport configurations are compatible so you can use the same Monitor Setup file (see [[DCS Monitor Setup]].)
