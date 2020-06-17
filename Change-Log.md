@@ -1,5 +1,4 @@
 # Full change log
-
 [editor's note: all double bracket links in this document should have wiki pages created for them.  Populate each page with the text from the section in this document as a starting point]
 
 # Helios 1.6 Changes from 1.4
@@ -15,7 +14,8 @@ This document is up to date through commit: 145e3966c0f782133f90559e2d3c9128cdd0
 Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profiles will continue to work as before, without using any of the new interface-based features of course.  If you notice any compatibility issues, please file a bug and we will fix those bugs at highest priority.   The intent of this release is to replace all Helios 1.4 installations.
 
 ## New Feature: [[Interface Status]]
-[video being created]
+Demo Video: https://youtu.be/fEe0lDSFEgQ
+
 A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration, whether you are creating a new profile or adaptating a downloaded profile.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
 
 It shows a list of all interfaces in the current profile.  Interfaces can be deleted via the trash can icon or added via the plus sign icon directly in this dialog.  Each interface shows a status, which can be 
@@ -33,13 +33,15 @@ This dialog will by default be displayed automatically if any interfaces in the 
 The detail level displayed can likewise be configured by the "Filter Details" options also located on the right side of this view.
 
 ### [[Status Report Sharing]]
-[video being created]
+Demo Video: https://youtu.be/yC3qXhWaPiw
+
 A "Share Report" button in the Interface Status view allows you to export an anonymized copy of this interface status to use for getting help or reporting a bug.  "Copy to Clipboard" just removes your name from all the messages and places a copy of the JSON-formatted report on the clipboard.  You can then paste it to a Discord chat or where ever you are getting help.  This document is in a machine-readable format so that it can be read by (non-human) tools in addition to any humans that are helping you.  
 
 The "File a Bug" button exports this information to a file and opens a browser window to create a bug against the Helios repo.  Please use this function responsibly.  Fill in all available information, give it a descriptive title and then **check for duplicates** as github will try to show you problem reports that have similar terms.  If you do a good job of describing your problem with keywords, you will likely find any existing entries.  Attach the file that was exported containing your status report, which will also have been made anonymous.  Helios will have opened a Windows Explorer window to the temporary folder where this file was written, so you can easily find it.
 
 ## New Feature: [[Control Center Console]]
-[video being created]
+Demo Video: https://youtu.be/9-d6DzzR-4k
+
 Similar to the [[Interface Status]] view in Profile Editor, the Control Center also has a new status view.  It is called "Console" and can be called up by the switch "Console" in the Control Center main UI.  
 
 If any warnings or errors are logged by Helios during the session, the "Master Caution" light will light in Control Center.  Pressing this light turns it back off until another warning or error occurs.  This indication means you should check the [[Control Center Console]] for messages.  Arrow buttons scroll up and down in the console.  Each unique warning or error is only displayed once.   Restarting the profile also clears master caution.
@@ -51,13 +53,15 @@ Pressing the "Share" button displays the same [[Status Report Sharing]] view tha
 In addition to log messages, the Console also contains additional messages about the state of the connection to the export script, if you are using DCS.  
 
 ## New Feature: [[Preflight Check]]
-[video being created]
+Demo Video: https://youtu.be/4BlvRdnd5YI
+
 Unless disabled in the Control Center Preferences menu, Control Center will perform a "Preflight Check" when starting a profile. This includes checking every configured feature and any modified files.  The check will enumerate a lot of status to the Console, with any warnings or errors color coded.  If any errors exist, it will not start the profile and instead provide instructions in the Console of what you need to do to get a valid configuration.  This feature is designed to prevent starting a profile and then failing to operate correctly "in the air."
 
 A failed preflight check will automatically pop up the Console on errors.
 
 ## New Feature: Multiple [[DCS Locations to Update]]
-[video being created]
+Demo Video: https://youtu.be/vNCVxp5b6vY
+
 Helios now supports multiple active DCS installations, including different versions.  For example, some users have a release installation of DCS and another install containing the OpenBeta version.  Helios can now configure both of these.
 
 The configuration for this is "[[DCS Locations to Update]]", which is a collapsible configuration section shared by multiple configuration dialogs.  You only configure this set of locations once and it will then be used by all the interfaces and components that need to know about DCS installations.
@@ -69,7 +73,8 @@ You can temporarily stop Helios from configuring a particular installation of DC
 You can permanently stop Helios from configuring a particular installation of DCS by selecting the "X" icon on the right.  This won't do anything to your DCS files; it just stops Helios from configuring this installation.
 
 ## New Feature: [[DCS Interface]] support for Capt Zeen export modules
-[video being created]
+Demo Video: https://youtu.be/tQs6-Wi7z_M
+
 The Helios DCS interface and its associated export script have been completely re-engineered for this release.  In addition to many other changes in the UI, the DCS interface now supports export modules provided by Capt Zeen with his profiles.  This means you no longer have to switch export scripts back and forth and you can mix and match profiles that use Helios native interfaces and Capt Zeen interfaces.  Initially, Capt Zeen modules are the only supported type of non-Helios provided module formats, but others will be added in the future.
 
 Capt Zeen modules now can be reconfigured using the Helios UI.  For example, you can adjust the [[Export Frequency]] in order to get more updates of the Helios UI if your hardware can handle it.  You can then use the Helios Profile Editor "Setup DCS" button in the DCS Interface and it will correctly configure your exports to use those settings.  In previous versions of Helios, this step would have corrupted the export scripts because it would overwrite Capt Zeen's exports.
@@ -79,7 +84,8 @@ Capt Zeen profiles will already come configured correctly to declare their expor
 For your own profiles, you can decide to use the Helios-provided interface (default) or select a "Module Format" in the "Profile-Specific Settings(Advanced)" collapsible section in the DCS Interface.  If you select a non-Helios format (such as Capt Zeen module Version 1), then you can directly attach the required module file (from the "Scripts\Helios\Mods" folder) into the profile, so you don't have to worry about matching these up later and installing them.  Helios will install this module file when the profile is configured via "Setup DCS" and it will also check to make sure it was installed correctly.  The module file will also be embeded in the Helios Profile (.HPF), for ease of distribution.
 
 ## New Feature: [[DCS Monitor Setup]]
-[video being created]
+Demo Video: https://youtu.be/UbVGleRAXhg
+
 Helios now optionally supports the creation of Monitor Setup files and viewports directly from a profile.
 
 Profiles can have rectangles drawn on them using the [[Simulator Viewport]] control object from the toolbox or any of the many pre-created templates for different DCS aircraft's viewports.
@@ -90,7 +96,8 @@ If you have an interface of type "DCS Monitor Setup" in the profile, then Helios
 
 In order to use any of the Monitor Setup functionality, your profile needs to be saved so that it has a name.  Additionally, "Reset Monitors" will need to be completed.  The UI will inform you of this fact and may not show all of the UI until you have done so.
 
-[video being created for combined monitor setup]
+Demo Video for Combined Monitor Setup: https://youtu.be/RFMxnSyo0_M
+
 If your profile has viewports that collide with some of your other profiles, you can move it to the "Separate" section by clicking the "Minus" icon next to its name in the "Combined" section.  This will tell Helios to make a separate Monitor Setup and tell you the name of this setup file.  If you use this option, you will need to switch "Monitors" in DCS when you switch profiles.
 
 In order to be able to rename the viewports to be unique across aircraft, Helios now also contains the ability to apply viewport mods for you.  Please see [[DCS Additional Viewports]].
@@ -102,7 +109,7 @@ Note: Because Helios cannot open all your profiles at the same time, you will ne
 Because Helios does not edit your DCS settings, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings.
 
 ## New Feature: [[DCS Additional Viewports]]
-[video being created]
+Demo Video: https://youtu.be/DAYDTQYwCpM
 
 Helios now optionally supports the modification of DCS installation files to add additional viewports and improve the rendering of extra viewports. 
 
@@ -136,11 +143,13 @@ A future release of optional Helios tools will include tools you can use to make
 As mentioned above, Helios is cooperating with Jabbers' DCS Alternative Launcher to ensure compatibility going forward.  This means you would be able to use either tool to generate your viewports and they will be compatible with Helios.
 
 ### Simulator Viewport Templates
-[video being created]
+Demo Video: https://youtu.be/TCppsjaTHNM
+
 Some aircraft viewports are renamed by the patches mentioned above and others are created by these patches, since they don't exist by default in DCS.  Any such named viewports won't work correctly in [[DCS Monitor Setup]]'s generated monitor setups, because the names would be wrong.  To help make this obvious, [[Simulator Viewport]] controls can be tagged as "Requires Patches."  This setting means that this viewport includes a name that requires patches or mods to be installed.  Helios comes with a large number of viewport objects in the toolbox, such as "F-16 Simulator Viewports" which are preconfigured with names matching our viewport patches.  If you use another solution, you may need to adjust the names as they won't be compatible out of the box.
 
 ## New Feature: [[Helios Plugins]]
 [video to be created with release build]
+
 Helios now officially supports Plugins.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
 
 Helios comes preinstalled with two Plugins
@@ -149,8 +158,9 @@ Helios comes preinstalled with two Plugins
 
 As part of testing new builds of this functionality, a Helios developer may ask you to replace these files with a new build to evaluate some fixes.  Also, be on the lookout for new and crazy Helios plugins, such as from derammo.
 
-## Control Center UI Changes
-[video being created]
+## Control Center UI Changes in 1.6
+Demo Video: https://youtu.be/CXJH-d2RK1w
+
 In addition to the [[Control Center Console]] and [[Preflight Check]] discussed above, the following changes were made to the Control Center UI:
 
 ### Export.lua now reports errors
@@ -178,7 +188,7 @@ There is a new option in Control Center Preferences to use more expensive bitmap
 ### Command line help
 If you start ```Control Center.exe``` with the command line option ```--help``` or any invalid options, it will display a message box documenting its valid command line options.
 
-## Profile Editor UI Changes
+## Profile Editor UI Changes in 1.6
 [video being created]
 In addition to the new Interfaces and features discussed above, the following User Interface changes were made to Helios Profile Editor:
 
