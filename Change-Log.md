@@ -26,9 +26,9 @@ It shows a list of all interfaces in the current profile.  Interfaces can be del
 |orange|there are some warnings that require review|
 |red|configuration is invalid, it will probably not work|
 
-To configre interface, you can navigate directly to its editor by clicking on the gear icon.  Interfaces that do not support configuration will not show any gear icon.
+To configure an interface, you can navigate directly to its editor by clicking on the gear icon.  Interfaces that do not support configuration will not show a gear icon.
 
-This dialog will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
+The Interface Status view will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
 
 The detail level displayed can likewise be configured by the "Filter Details" options also located on the right side of this view.
 
@@ -133,7 +133,7 @@ Helios will limit itself to just patching viewports and some common "readability
 
 #### 2. Patches are used instead of "mods"
 
-Helios does not replace entire files, like most mod managers do.  Instead, its patches only apply specified small changes.  This should allow Helios to avoid overwriting changes made by the DCS developers in future versions.  As long as files are not changed too much, these patches (technical: specifically, they are google diff-match-patch patches) will continue to work correclty and only change the intended lines.
+Helios does not replace entire files, like most mod managers do.  Instead, its patches only apply specified small changes.  This should allow Helios to avoid overwriting changes made by the DCS developers in future versions.  As long as files are not changed too much, these patches (technical: specifically, they are google diff-match-patch patches) will continue to work correctly and only change the intended lines.
 
 To keep this working, Helios will need to periodically release new patches for later versions of DCS if files change too much, which they historically have once every few years.  Helios automatically uses the patches that are intended for the currently installed DCS version.  So if Helios has multiple sets of patches available, it will choose those that covers the DCS version you have.
 
@@ -288,7 +288,7 @@ All image controls (controls that can display an image) can now use a XAML line 
 - This device is now called _Linear Potentiometer_ and its UI has been corrected 
 
 ## Logging and Status Reporting Changes
-[video being created]
+[video to be created with release build]
 All logging in Helios has been replaced with a third-party loging solution with better performance.  As a result, Helios can afford to log more useful information in case something goes wrong.
 
 Logging is now provided by the NLog library and configured via a file called ```NLog.config```.  This file can be hacked by adventurous/technical users to adjust the exact logging being done, or you might be asked to change it by a Helios developer working on a bug you reported.
@@ -351,7 +351,7 @@ HeliosExport16 provides the following new features:
     - if a probably fatal error is encountered, the export script will send the error message to Control Center for display
 
 - logging
-    - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```)
+    - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```
 
 ## Installer Changes
 Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Docs" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
