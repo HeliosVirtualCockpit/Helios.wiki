@@ -1,6 +1,6 @@
 [video to be created with release build]
 
-Helios now officially supports Plugins.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
+Helios officially supports Plugins starting at Helios 1.6.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
 
 Helios comes preinstalled with two Plugins
 - Patching.dll which contains the functionality for DCS Monitor Setup and DCS Additional Viewports
