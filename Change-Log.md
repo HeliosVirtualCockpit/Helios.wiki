@@ -16,9 +16,9 @@ Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profil
 ## New Feature: [[Interface Status]]
 Demo Video: https://youtu.be/fEe0lDSFEgQ
 
-A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration, whether you are creating a new profile or adaptating a downloaded profile.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
+A new view in Profile Editor has been created to act as the hub for interface configuration and to monitor the progress of configuration, whether you are creating a new profile or adapting a downloaded profile.  This new view can be recalled by the "View | Interface Status" item in the Profile Editor menu if it is not currently shown.  It is designed to be "torn off" the main view and displayed alongside the editors while working on configuring a profile, if screen space is available. 
 
-It shows a list of all interfaces in the current profile.  Interfaces can be deleted via the trash can icon or added via the plus sign icon directly in this dialog.  Each interface shows a status, which can be 
+It shows a list of all interfaces in the current profile.  Interfaces can be deleted via the trash can icon or added via the plus sign icon directly in this dialog.  Each interface shows a status, which can be: 
 
 |color|meaning|
 |---|---|
@@ -62,7 +62,7 @@ A failed preflight check will automatically pop up the Console on errors.
 ## New Feature: Multiple [[DCS Locations to Update]]
 Demo Video: https://youtu.be/vNCVxp5b6vY
 
-Helios now supports multiple active DCS installations, including different versions.  For example, some users have a release installation of DCS and another install containing the OpenBeta version.  Helios can now configure both of these.
+Helios 1.6 supports multiple active DCS installations, including different versions.  For example, some users have a release installation of DCS and another install containing the OpenBeta version.  Helios can now configure both of these.
 
 The configuration for this is "[[DCS Locations to Update]]", which is a collapsible configuration section shared by multiple configuration dialogs.  You only configure this set of locations once and it will then be used by all the interfaces and components that need to know about DCS installations.
 
@@ -75,7 +75,7 @@ You can permanently stop Helios from configuring a particular installation of DC
 ## New Feature: [[DCS Interface]] support for Capt Zeen export modules
 Demo Video: https://youtu.be/tQs6-Wi7z_M
 
-The Helios DCS interface and its associated export script have been completely re-engineered for this release.  In addition to many other changes in the UI, the DCS interface now supports export modules provided by Capt Zeen with his profiles.  This means you no longer have to switch export scripts back and forth and you can mix and match profiles that use Helios native interfaces and Capt Zeen interfaces.  Initially, Capt Zeen modules are the only supported type of non-Helios provided module formats, but others will be added in the future.
+The Helios DCS interface and its associated export script have been completely re-engineered for Helios 1.6.  In addition to many other changes in the UI, the DCS interface now supports export modules provided by Capt Zeen with his profiles.  This means you no longer have to switch export scripts back and forth and you can mix and match profiles that use Helios native interfaces and Capt Zeen interfaces.  Initially, Capt Zeen modules are the only supported type of non-Helios provided module formats, but others will be added in the future.
 
 Capt Zeen modules now can be reconfigured using the Helios UI.  For example, you can adjust the [[Export Frequency]] in order to get more updates of the Helios UI if your hardware can handle it.  You can then use the Helios Profile Editor "Setup DCS" button in the DCS Interface and it will correctly configure your exports to use those settings.  In previous versions of Helios, this step would have corrupted the export scripts because it would overwrite Capt Zeen's exports.
 
@@ -86,7 +86,7 @@ For your own profiles, you can decide to use the Helios-provided interface (defa
 ## New Feature: [[DCS Monitor Setup]]
 Demo Video: https://youtu.be/UbVGleRAXhg
 
-Helios now optionally supports the creation of Monitor Setup files and viewports directly from a profile.
+Helios 1.6 optionally supports the creation of Monitor Setup files and viewports directly from a profile.
 
 Profiles can have rectangles drawn on them using the [[Simulator Viewport]] control object from the toolbox or any of the many pre-created templates for different DCS aircraft's viewports.
 
@@ -111,7 +111,7 @@ Because Helios does not edit your DCS settings, you will have to manually follow
 ## New Feature: [[DCS Additional Viewports]]
 Demo Video: https://youtu.be/DAYDTQYwCpM
 
-Helios now optionally supports the modification of DCS installation files to add additional viewports and improve the rendering of extra viewports. 
+Helios 1.6 optionally supports the modification of DCS installation files to add additional viewports and improve the rendering of extra viewports. 
 
 By adding the "DCS Additional Viewports" interface to a profile, you can specify that Helios should ensure that all aircraft viewports that Helios knows about are "patched." Helios ships with a set of patches that will modify the DCS installed files, similar to what a mod manager such as OVGME does.  
 
@@ -203,7 +203,7 @@ There has been a complete restyling of all the text in the UI to improve clarity
 ### Blue theme
 Helios has abandoned its flames design in favor of a blue icon representing the concept of "Virtual Cockpit."  If you are an artist and you want to contribute better art for Helios, please reach out to the developers on the Capt Zeen discord or where ever the developers hang out.  An up to date link will be located near the bottom of https://github.com/HeliosVirtualCockpit/Helios.
 
-### Middle mouse panning
+### Middle mouse button panning
 Profile Editor views of the controls (Panels and Monitors) can be panned by holding down the middle mouse button or wheel and moving the mouse, similar to many graphics programs.
 
 ### Mouse wheel scroll
@@ -250,7 +250,7 @@ It would not be wrong to say this was created primarily for derammo's own use.  
 
 The first release of this control only supports rotary controls and has 4 ports (for 4 physical input devices) preconfigured, though more ports can be created by changing the profile XML if you really need to.
 
-## Changed Control: all Rotary Controls
+## Changed Control: all [[Rotary Controls|Rotary Control]]
 [video being created]
 All rotary controls have been heavily modified to factor common code and fix issues, as well as add new interaction styles.  They are intended to be fully compatible with 1.4.  As before, if you notice any incompatibilities, please file a bug and we will prioritize the bug.
 
@@ -351,7 +351,6 @@ HeliosExport16 provides the following new features:
 
 - logging
     - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```
-
 
 ## Installer Changes
 Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Docs" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
