@@ -1,6 +1,4 @@
 # Full change log
-[editor's note: all double bracket links in this document should have wiki pages created for them.  Populate each page with the text from the section in this document as a starting point]
-
 # Helios 1.6 Changes from 1.4
 
 There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
@@ -102,7 +100,7 @@ If your profile has viewports that collide with some of your other profiles, you
 
 In order to be able to rename the viewports to be unique across aircraft, Helios now also contains the ability to apply viewport mods for you.  Please see [[DCS Additional Viewports]].
 
-Alternatively, you can configure the "Advanced Options" collapsible configuration section to specify that you will take care of the viewport mods yourself using some other software.  If you do so, please consider informing the Helios developers of other projects that help you create these viewports.  Helios is already cooperating with Jabbers' "DCS Alternatative Launcher" project to ensure compatible naming, and we would like to also cooperate with any other projects helping people configure viewports.
+Alternatively, you can configure the "Advanced Options" collapsible configuration section to specify that you will take care of the viewport mods yourself using some other software.  If you do so, please consider informing the Helios developers of other projects that help you create these viewports.  Helios is already cooperating with Jabbers' "DCS Alternative Launcher" project to ensure compatible naming, and we would like to also cooperate with any other projects helping people configure viewports.
 
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to your monitors on your DCS system.  The UI will inform you of this fact.
 
