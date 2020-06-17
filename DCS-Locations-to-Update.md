@@ -1,6 +1,6 @@
 Demo Video: https://youtu.be/vNCVxp5b6vY
 
-Helios now supports multiple active DCS installations, including different versions.  For example, some users have a release installation of DCS and another install containing the OpenBeta version.  Helios can now configure both of these.
+Helios 1.6 supports multiple active DCS installations, including different versions.  For example, some users have a release installation of DCS and another install containing the OpenBeta version.  Helios can now configure both of these.
 
 The configuration for this is "DCS Locations to Update", which is a collapsible configuration section shared by multiple configuration dialogs.  You only configure this set of locations once and it will then be used by all the interfaces and components that need to know about DCS installations.
 
