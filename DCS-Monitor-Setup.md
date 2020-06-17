@@ -1,4 +1,5 @@
-Demo Video: https://youtu.be/UbVGleRAXhg
+Demo Video Part 1: https://youtu.be/UbVGleRAXhg
+Demo Video Part 2 (Combined Monitor Setup): https://youtu.be/RFMxnSyo0_M
 
 Helios now optionally supports the creation of [[Monitor Setup]] files and [[viewports|Viewport]] directly from a profile.
 
@@ -9,8 +10,6 @@ Place one of these rectangles over the area where you want the viewport mapped. 
 If you have an interface of type "DCS Monitor Setup" in the profile, then Helios will create the monitor setup for you from these rectangles.  If you use only viewports with unique names, then Helios will detect this fact and let you configure a shared Monitor Setup file that can be used for all your profiles.   
 
 In order to use any of the Monitor Setup functionality, your profile needs to be saved so that it has a name.  Additionally, "Reset Monitors" will need to be completed.  The UI will inform you of this fact and may not show all of the UI until you have done so.
-
-Demo Video for Combined Monitor Setup: https://youtu.be/RFMxnSyo0_M
 
 If your profile has viewports that collide with some of your other profiles, you can move it to the "Separate" section by clicking the "Minus" icon next to its name in the "Combined" section.  This will tell Helios to make a separate Monitor Setup and tell you the name of this setup file.  If you use this option, you will need to switch "Monitors" in DCS when you switch profiles.
 
