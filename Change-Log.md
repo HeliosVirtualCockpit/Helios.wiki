@@ -340,10 +340,7 @@ HeliosExport16 provides the following new features:
 
 - module format types
     - Capt Zeen's modules can now be loaded by the same export script that also supports Helios-generated drivers
-    - implemented new export protocol to request module types by name
-
-- automatic loading of profile
-    - allowing Control Center to load most recent matching profile when airplane/vehicle changes on DCS
+    - additions to the export protocol allow requesting a module type by name
 
 - status reporting
     - the export script tells Control Center what aircraft and module are in use, for auto loading and module type negotiation
@@ -354,6 +351,7 @@ HeliosExport16 provides the following new features:
 
 - logging
     - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```
+
 
 ## Installer Changes
 Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Docs" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
