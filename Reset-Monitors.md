@@ -1,0 +1,3 @@
+[editor's note: merge with documentation from manual once manual gets wiki-fied]
+
+Starting in Helios 1.6, you can "Reset Monitors" and convert profiles between landscape and portrait.  Helios will pick a scaling factor by choosing the larger of scaling by x or y, if it can do so while including all controls.  In previous versions it would just rescale based on the shortest dimension so controls got smaller and smaller as you reset the monitors.
