@@ -324,17 +324,19 @@ This debug assistance script was removed because:
 
 Instead, please just include the anonymized report from [[Status Report Sharing]] and any log files you are comfortable sharing.  Please note that your Windows user name may appear in some paths in the log files in the current version of Helios, since logs are not yet run through the anonymizer.
 
-## Export.lua Changes
+## DCS Export.lua Changes
 [video being created]
-The Scripts\Export.lua script for Helios is now just a simple loader, similar to the Export.lua used by Capt Zeen, DCS-BIOS, Tacview, and basically everyone else. Export.lua just contains a dofile(...) call to the main Helios export script, which in this version is called ```Scripts\Helios\HeliosExport16.lua```.   You can also configure [[DCS Interface]] to not write Scripts\Export.lua or to write it and include additional dofile(...) calls for you.
-
-In any configuration, Helios will check the validity of all the script files continuously in Profile Editor (for [[Interface Status]]) and in Control Center during [[Preflight Check]].
+The ```Scripts\Export.lua``` script for Helios is now just a simple loader, similar to the ```Scripts\Export.lua``` used by Capt Zeen, DCS-BIOS, Tacview, and basically everyone else. ```Scripts\Export.lua``` just contains a ```dofile(...)``` call to the main Helios export script, which in this version is called ```Scripts\Helios\HeliosExport16.lua```.   You can also configure [[DCS Interface]] to not write ```Scripts\Export.lua``` or to write it and include additional ```dofile(...)``` calls for you.
+In any configuration, Helios will check the validity of all the script files in Profile Editor (for [[Interface Status]]) and in Control Center during [[Preflight Check]].
 
 > NOTE: Capt Zeen export scripts Scripts\Helios\Helios*.lua are NOT used by this version.  
 >
 > You may leave them installed if you want, but don't call Scripts\Helios\HeliosExport.lua from Scripts\Export.lua.  In other words, don't actually run them.  The only Capt Zeen export files you should install are the ones in Scripts\Helios\Mods.   If you are using a properly configured profile that uses 1.6 features, then even these module files are written for you by Helios, because each Profile will carry its module inside. 
 
 HeliosExport16 provides the following new features:
+
+- supports all airplanes and profiles with one export script
+    - switching airplanes/vehicles will load the appropriate module or driver for the active vehicle and active profile
 
 - module format types
     - Capt Zeen's modules can now be loaded by the same export script that also supports Helios-generated drivers
