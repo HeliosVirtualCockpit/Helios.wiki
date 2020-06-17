@@ -13,7 +13,7 @@ DCS does not support rendering to multiple separate regions on different monitor
 
 You can use your screenshot from Step 1 to measure the size of the rectangle you need.  For example, if your left-most screen is set up lower than the other screens, you will need to include the empty space above it in the screenshot, because DCS can only do a rectangle.  Therefore, select the entire "bounding box" for all the displays you want to include.  If you don't like that concept, just go in your paint program and use the rectangle select tool to measure a rectangle that includes every screen where you want to display stuff.  The rectangle should start at the top left corner of your screen shot, even if you don't plan to put any DCS stuff there.  That's why it matters what your monitor setup is.  
 
-In DCS' System Options, select the resolution that is at least as large as the numbers that you measured.  If there isn't one that matches exactly, choose a larger one.  It has to be equal to or larger in both numbers (both width and height.)
+In DCS' System Options, select the resolution that is at least as large as the numbers that you measured.  If there isn't one that matches exactly, choose a larger one.  
 
 If you are an advanced user, go ahead and hack up the display options yourself and make whatever custom rectangle you want.  But then you are on your own.
 
