@@ -26,6 +26,8 @@ It shows a list of all interfaces in the current profile.  Interfaces can be del
 |orange|there are some warnings that require review|
 |red|configuration is invalid, it will probably not work|
 
+To configre interface, you can navigate directly to its editor by clicking on the gear icon.  Interfaces that do not support configuration will not show any gear icon.
+
 This dialog will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
 
 The detail level displayed can likewise be configured by the "Filter Details" options also located on the right side of this view.
@@ -49,6 +51,7 @@ Pressing the "Share" button displays the same [[Status Report Sharing]] view tha
 In addition to log messages, the Console also contains additional messages about the state of the connection to the export script, if you are using DCS.  
 
 ## New Feature: [[Preflight Check]]
+[video being created]
 Unless disabled in the Control Center Preferences menu, Control Center will perform a "Preflight Check" when starting a profile. This includes checking every configured feature and any modified files.  The check will enumerate a lot of status to the Console, with any warnings or errors color coded.  If any errors exist, it will not start the profile and instead provide instructions in the Console of what you need to do to get a valid configuration.  This feature is designed to prevent starting a profile and then failing to operate correctly "in the air."
 
 A failed preflight check will automatically pop up the Console on errors.
@@ -87,6 +90,7 @@ If you have an interface of type "DCS Monitor Setup" in the profile, then Helios
 
 In order to use any of the Monitor Setup functionality, your profile needs to be saved so that it has a name.  Additionally, "Reset Monitors" will need to be completed.  The UI will inform you of this fact and may not show all of the UI until you have done so.
 
+[video being created for combined monitor setup]
 If your profile has viewports that collide with some of your other profiles, you can move it to the "Separate" section by clicking the "Minus" icon next to its name in the "Combined" section.  This will tell Helios to make a separate Monitor Setup and tell you the name of this setup file.  If you use this option, you will need to switch "Monitors" in DCS when you switch profiles.
 
 In order to be able to rename the viewports to be unique across aircraft, Helios now also contains the ability to apply viewport mods for you.  Please see [[DCS Additional Viewports]].
@@ -124,19 +128,19 @@ Helios will limit itself to just patching viewports and some common "readability
 
 Helios does not replace entire files, like most mod managers do.  Instead, its patches only apply specified small changes.  This should allow Helios to avoid overwriting changes made by the DCS developers in future versions.  As long as files are not changed too much, these patches (technical: specifically, they are google diff-match-patch patches) will continue to work correclty and only change the intended lines.
 
-To keep this working, Helios will need to periodically release new patches for later versions of DCS if files change too much, which they historically have once every few years.  Helios automatically uses the patches that are intended for the currently installed DCS version.  So if Helios has multiple sets of patches available, it will choose those that cover the DCS version you have.
+To keep this working, Helios will need to periodically release new patches for later versions of DCS if files change too much, which they historically have once every few years.  Helios automatically uses the patches that are intended for the currently installed DCS version.  So if Helios has multiple sets of patches available, it will choose those that covers the DCS version you have.
 
 ### Creation of Patches
 A future release of optional Helios tools will include tools you can use to make your own patches.  For now, interested profile developers would have to compile Helios tools from source themselves if they need to add more patches to support new planes.  
 
 As mentioned above, Helios is cooperating with Jabbers' DCS Alternative Launcher to ensure compatibility going forward.  This means you would be able to use either tool to generate your viewports and they will be compatible with Helios.
 
-### Related Viewport Templates
+### Simulator Viewport Templates
 [video being created]
 Some aircraft viewports are renamed by the patches mentioned above and others are created by these patches, since they don't exist by default in DCS.  Any such named viewports won't work correctly in [[DCS Monitor Setup]]'s generated monitor setups, because the names would be wrong.  To help make this obvious, [[Simulator Viewport]] controls can be tagged as "Requires Patches."  This setting means that this viewport includes a name that requires patches or mods to be installed.  Helios comes with a large number of viewport objects in the toolbox, such as "F-16 Simulator Viewports" which are preconfigured with names matching our viewport patches.  If you use another solution, you may need to adjust the names as they won't be compatible out of the box.
 
 ## New Feature: [[Helios Plugins]]
-[video being created]
+[video to be created with release build]
 Helios now officially supports Plugins.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
 
 Helios comes preinstalled with two Plugins
@@ -152,18 +156,15 @@ In addition to the [[Control Center Console]] and [[Preflight Check]] discussed 
 ### Export.lua now reports errors
 The export script now reports errors to Control Center, so you should see a Master Caution and a message in the Console if the export script crashes or has some other error condition.
 
-### High quality bitmap scaling
-There is a new option in Control Center Preferences to use more expensive bitmap scaling for cases where bitmap noise is a problem using default linear scaling.  If your custom profile uses images that are not the correct size for how they are displayed on the screen, they may appear very blurry or noisy.  This option may correct this issue for you, at the expense of some CPU cost.
-
 ### Control Center splash screen can now be disabled in Control Center Preferences
 - Control Center can start instantly without it
 - contributors are now shown in console if splash screen is disabled
 
+### [[Profile AutoStart]]
+Unless disabled in Control Center Preferences, Control Center will now automatically load a Helios profile when you enter an aircraft in DCS.  The profile selected is the most recently started profile that matches this aircraft.  For example, you can switch planes in multiplayer and Helios will automatically show you the cockpit for the correct plane, assuming all your viewport configurations are compatible so you can use the same Monitor Setup file (see [[DCS Monitor Setup]].)
+
 ### Jettison button removed from control center
 This button could previously be used to permanently delete a Profile.  Since this is dangerous and hardly ever useful, this feature was removed.  Please delete a profile by deleting the .HPF file in your Documents\Helios\Profiles folder.  This way, it will at least go to the Windows recycling bin to be recovered later if you need to.
-
-### Command line help
-If you start ```Control Center.exe``` with the command line option ```--help``` or any invalid options, it will display a message box documenting its valid command line options.
 
 ### Additional Status
 Control Center now displays the aircraft/vehicle that is currently being run if you have DCS.  It also shows if there is a module loaded for that aircraft and what sort of module it is (Helios driver or other module format).
@@ -171,8 +172,11 @@ Control Center now displays the aircraft/vehicle that is currently being run if 
 ### Preferences Panel Rewrite
 The Control Center Preferences is now more tighly packed and the slider for [[TouchScreen 2nd Click Suppression]] is not hidden to maintain the "physical panel" look. 
 
-### [[Profile AutoStart]]
-Unless disabled in Control Center Preferences, Control Center will now automatically load a Helios profile when you enter an aircraft in DCS.  The profile selected is the most recently started profile that matches this aircraft.  For example, you can switch planes in multiplayer and Helios will automatically show you the cockpit for the correct plane, assuming all your viewport configurations are compatible so you can use the same Monitor Setup file (see [[DCS Monitor Setup]].)
+### High quality bitmap scaling
+There is a new option in Control Center Preferences to use more expensive bitmap scaling for cases where bitmap noise is a problem using default linear scaling.  If your custom profile uses images that are not the correct size for how they are displayed on the screen, they may appear very blurry or noisy.  This option may correct this issue for you, at the expense of some CPU cost.
+
+### Command line help
+If you start ```Control Center.exe``` with the command line option ```--help``` or any invalid options, it will display a message box documenting its valid command line options.
 
 ## Profile Editor UI Changes
 [video being created]
@@ -340,7 +344,7 @@ HeliosExport16 provides the following new features:
     - relevant information is now logged to the DCS log file, which is at ```Saved Games\DCS(or DCS.OpenBeta)\Logs\dcs.log```)
 
 ## Installer Changes
-Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Doc" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
+Many of the non-user files that Helios 1.4 installed to the Documents\Helios folder are now installed to the Helios installation folder.  Specifically, the licenses and documentation are located in the "Docs" folder, which is found in the installation location.  These files must not be changed by users and are therefore part of the installation.
 
 Helios Templates provided by Helios are now also located in the installation location.  Previous editions of Helios would lose all their templates if the user deleted the Documents folder or switched to a different Documents folder.  Users may create additional templates in the Documents\Helios\Templates folder as before.
 
