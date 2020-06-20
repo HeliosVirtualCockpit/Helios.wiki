@@ -2,10 +2,9 @@
 # Helios 1.6 Changes from 1.4
 
 There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
-Changes described in this document are relative to version 1.4.2020.0315.  Any versions of 1.4 after that version 
-represent a separate fork from 1.6 and may not be fully compatible with 1.6.
+Changes described in this document are relative to version 1.4.2020.0315.  Any versions of 1.4 after that version represent a separate fork and may not be fully compatible with 1.6.
 
-This document is up to date through commit: 145e3966c0f782133f90559e2d3c9128cdd01092
+This document is up to date through commit: 4f7d1f88e18bcc1ab24baad9a260b82c3d095877
 
 # Compatibility
 
@@ -156,6 +155,22 @@ Helios comes preinstalled with two Plugins
 
 As part of testing new builds of this functionality, a Helios developer may ask you to replace these files with a new build to evaluate some fixes.  Also, be on the lookout for new and crazy Helios plugins, such as from derammo.
 
+## Falcon BMS Support Features and Fixes
+
+- Helios now opens key file selection dialog to FalconPath + \user\config. (wheelchock)
+
+- Added two calculated values for HSI course and heading. This will allow for creating HSI using custom gauge control (wheelchock)
+
+- Added Focus Assist (wheelchock)
+    - option in the Falcon Interface to force the Falcon BMS window into Focus before sending callbacks. This option is not compatible with Falcon BMS extraction and other methods should be used to extract windows.
+    - can be disabled by checkbox
+
+- Disabled support for Falcon versions other than BMS (#233) (wheelchock)
+
+- Added Texture extraction for Falcon BMS profiles (wheelchock)
+
+- Added calculated bearing to beacon (wheelchock)
+
 ## Control Center UI Changes in 1.6
 Demo Video: https://youtu.be/CXJH-d2RK1w
 
@@ -185,6 +200,9 @@ There is a new option in Control Center Preferences to use more expensive bitmap
 
 ### Command line help
 If you start ```Control Center.exe``` with the command line option ```--help``` or any invalid options, it will display a message box documenting its valid command line options.
+
+### Control Center Version Check
+Control Center uses the upgrade/version check settings from Profile Editor, so silencing the check can be done via Profile Editor.  When a new upgrade is available, Control Center will provide a browser link in the [[Control Center Console]], which can be selected and followed by clicking on the "Browse" button that appears.
 
 ## Profile Editor UI Changes in 1.6
 [video being created]
@@ -239,6 +257,15 @@ In addition to the new features for [[DCS Interface]] described above, the follo
 
 ### Phantom Monitor fix configuration has been removed from the UI.
 - Please file a bug if this is a feature you were using and we will fix it and restore it to service
+
+## Profile Editor "Layers" panel now initially in a Stack
+This panel used to be tabbed with "Properties," but many users tend to immediately tear it off and stack it instead.  Stacked is now the default layout.
+
+## Version Check
+- Upgrade/Version checks are now done against all github releases
+- Version check dialog only shown from profile editor
+- Version check dialog now includes a link to release notes
+- Version check dialog is now always presented if requested from Help menu
 
 ## New Interface: [[Control Router]]
 [video being created]
@@ -313,10 +340,12 @@ To switch to verbose debug logging, you can use the --loglevel command line argu
 
 Lua exceptions are now only logged once per trigger.  In previous versions, errors in bindings that use Lua scripting would stop Control Center from being responsive while it kept throwing exceptions and logging them.  Such errors are now logged only once per binding, so profile developers can check "Control Center Problems.log" for any issues.  All problems are fixed when this file does not get created any more.
 
+When bindings are logged, the entire paths to the source and target of the binding are now logged.  This makes is much easier to locate the control(s) and interface(s) involved.
+
 Unhandled exceptions in the product no longer silently exit but instead get logged with a stack trace and an message box is presented asking the user to file a bug.  If you are the user and see such a dialog box, please file a bug and include the "* Problems.log" file or files.  If no problems logs are created due to a bug, then please screen shot the dialog box showing the exception thrown.
 
 ### removed HeliosDiag.cmd 
-This debug assistance script was removed because: 
+This diagnostic script was removed because: 
 - of privacy violations
 - the information gathered isn't usually relevant to debugging any Helios problems
 
@@ -379,6 +408,12 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Fixed a crash that could happen if starting profile while DCS is already sending updates 
 - Fixed a crash that could happen if profile was changed via Control Center UI while starting
 - Dragging and dropping an item in Profile Editor while the view is zoomed now places the item accurately (#209)
+- Helios now survives failure to load layout file (.hply)
+- DualRocker switch trigger 2 fixed
+- Helios now survives controls with 0 width and/or height
+- A-10C interface ILS volume and KHz axes switched
+    - control arguments were assigned backwards
+    - KHz range set to 0.9 based on DCS-BIOS data (needs test)
 
 ---
 ---
@@ -635,6 +670,14 @@ Helios can now run a profile that contains unsupported interfaces.  If interface
 - if a patch set is selected from My Documents, it does not pull any inherited patches from *different* versions in the application folder
 - this means you can place a full patch set into my documents for a new version of DCS and that is all that will be patched
 - if the same exact version of patches also exists in the application installed patches, patches continue to be inherited
+
+### internal: control center no longer uses version check dialog
+- version check choices require writing settings file, which control center cannot do
+- instead, a direct link to the upgrade version can be followed through browse button in console
+    
+### internal: refactored DCS Interface to allow sharing of sections
+
+### internal: added HELIOS_64BIT conditional compile setting
 
 # NOTE: Code from 1.4 Versions after 1.4.2020.0315 is not included in Helios 1.6
 
