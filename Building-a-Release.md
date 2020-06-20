@@ -31,6 +31,9 @@ This will create a tag that is the same as your build number and build the insta
 
 You can test install it by running ```install```. 
 
+# Publishing a Release
+The ```publish.cmd``` script will create a draft release on GitHub and attach the assets.  The required parameters are the tag which was built to create the installers that were built via ```build.cmd``` and a second version reference (commit-ish or tag) which identifies the previous released version.  The changes file will be initialized with all the git changes from the previous version to the current tag.
+
 # Test Build
 Instead of specifying a version number, run ```build test``` to build an installer from a dirty working directory. This build will always have the default build number but it can be installed (requires uninstalling previous versions) to test by running ```install```.
 
