@@ -2,7 +2,9 @@ Demo Video Part 1: https://youtu.be/UbVGleRAXhg
 
 Demo Video Part 2 (Combined Monitor Setup): https://youtu.be/RFMxnSyo0_M
 
-Helios now optionally supports the creation of [[Monitor Setup]] files and [[viewports|Viewport]] directly from a profile.
+Helios optionally supports the creation of [[Monitor Setup]] files and [[viewports|Viewport]] directly from a profile.
+
+> WARNING:  This functionality currently only works correctly if all your displays are set to the same DPI configured via Windows setting "Display | Scale and layout | Change the size of text, apps, and other items."  Using a different scale factor on your Helios monitor than you do on your other displays will result in incorrect placement of viewports and/or controls.
 
 Profiles can have rectangles drawn on them using the [[Simulator Viewport]] control object from the toolbox or any of the many pre-created templates for different DCS aircraft's viewports.
 
