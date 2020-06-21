@@ -9,3 +9,7 @@ Capt Zeen modules now can be reconfigured using the Helios UI.  For example, you
 Capt Zeen profiles will already come configured correctly to declare their export module format and the export module file to use. 
 
 For your own profiles, you can decide to use the Helios-provided interface (default) or select a "Module Format" in the "Profile-Specific Settings(Advanced)" collapsible section in the DCS Interface.  If you select a non-Helios format (such as Capt Zeen module Version 1), then you can directly attach the required module file (from the "Scripts\Helios\Mods" folder) into the profile, so you don't have to worry about matching these up later and installing them.  Helios will install this module file when the profile is configured via "Setup DCS" and it will also check to make sure it was installed correctly.  The module file will also be embeded in the Helios Profile (.HPF), for ease of distribution.
+
+# Notes for specific DCS Interfaces
+
+[[DCS M-2000C]]
