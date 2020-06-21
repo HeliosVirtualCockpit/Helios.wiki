@@ -38,7 +38,8 @@ The assets include
 - Helios Installers (64 bit is implied), including Helios MSI and Keypress Receiver MSI) in a zip file.
 - Helios32Bit Installers, including Helios32Bit MSI, in a zip file
 - there are no thumb prints required because we have no mirrors and delivery is via https from GitHub
- 
+- versioned setup.exe files are generated for all these but not included, because we don't seem to require visual C++ runtimes any more and in any case Microsoft's download mechanism for these is broken (in a different way than before)
+
 Currently, this script will need to be hacked up to remove references to the folder used by derammo to publish unreleased builds to google drive.
 
 # Test Build
