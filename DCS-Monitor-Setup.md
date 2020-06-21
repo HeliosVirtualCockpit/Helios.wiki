@@ -16,10 +16,10 @@ In order to use any of the Monitor Setup functionality, your profile needs to be
 
 If your profile has viewports that collide with some of your other profiles, you can move it to the "Separate" section by clicking the "Minus" icon next to its name in the "Combined" section.  This will tell Helios to make a separate Monitor Setup and tell you the name of this setup file.  If you use this option, you will need to switch "Monitors" in DCS when you switch profiles.
 
-In order to be able to rename the viewports to be unique across aircraft, Helios now also contains the ability to apply viewport mods for you.  Please see [[DCS Additional Viewports]].
+In order to be able to rename the viewports to be unique across aircraft, Helios also contains the ability to apply viewport mods for you.  Please see [[DCS Additional Viewports]].
 
-Alternatively, you can configure the "Advanced Options" collapsible configuration section to specify that you will take care of the viewport mods yourself using some other software.  If you do so, please consider informing the Helios developers of other projects that help you create these viewports.  Helios is already cooperating with Jabbers' "DCS Alternatative Launcher" project to ensure compatible naming, and we would like to also cooperate with any other projects helping people configure viewports.
+Alternatively, you can configure the "Advanced Options" collapsible configuration section to specify that you will take care of the viewport mods yourself using some other software.  If you do so, please consider informing the Helios developers of other projects that help you create these viewports.  Helios is already cooperating with Jabbers' "DCS Alternative Launcher" project to ensure compatible naming, and we would like to also cooperate with any other projects helping people configure viewports.
 
-Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to your monitors on your DCS system.  The UI will inform you of this fact.
+Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to the monitors on your DCS system.  The UI will inform you of this fact.
 
 Because Helios does not edit your DCS settings, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings.
