@@ -31,7 +31,7 @@ Status as of:
 	* Miscellaneous Panels
 	   - I don’t know how to test the Fire Warning Indicators. Does someone has a match? :-)
 	   
-# Release Helios v1.4.2019.1005    * * *
+# Release Helios v1.4.2019.1005
 ## What's new DCS M2000C
 	* Added the Fuel Panel
        - added the 7 indicators empty tanks
@@ -93,7 +93,7 @@ Status as of:
 	   - Added the 5 RWR indicators
 	   - Added the AOA needle
 
-# Release Helios v1.4.2019.0908 * * *
+# Release Helios v1.4.2019.0908
 	* Added the Caution Panel
 	   - added all the indicators
 	   - added all the switches
