@@ -30,7 +30,11 @@ This will create a tag that is the same as your build number and build the insta
 You can test install it by running ```install```. 
 
 # Publishing a Release
-The ```publish.cmd``` script will create a draft release on GitHub and attach the assets.  The required parameters are the tag which was built to create the installers that were built via ```build.cmd``` and a second version reference (commit-ish or tag) which identifies the previous released version.  The changes file will be initialized with all the git changes from the previous version to the current tag.
+The ```publish.cmd``` script will copy the built files along with change notes to a local directory for publication to developers and testers via google drive or another sharing mechanism.  
+
+The required parameters are the tag which was built to create the installers that were built via ```build.cmd``` and a second version reference (commit-ish or tag) which identifies the previous released version.  The changes file will be initialized with all the git changes from the previous version to the current tag.
+
+Unless a third parameter with the value ```nogithub``` is supplied, the script will also create a draft release on GitHub and attach the assets.  
 
 The assets include 
 - Helios Installers (64 bit is implied), including Helios MSI and Keypress Receiver MSI) in a zip file.
