@@ -10,6 +10,10 @@ This document is up to date through commit: 1.6.3044.2
 
 Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profiles will continue to work as before, without using any of the new interface-based features of course.  If you notice any compatibility issues, please file a bug and we will fix those bugs at highest priority.   The intent of this release is to replace all Helios 1.4 installations.
 
+# Videos Playlist
+
+All the videos referenced in these change notes can be viewed as a playlist at https://www.youtube.com/playlist?list=PLCiL8SHubzhyPA38GyeyL2TCLlKjhtLz6.
+
 ## New Feature: [[Interface Status]]
 Demo Video: https://youtu.be/fEe0lDSFEgQ
 
