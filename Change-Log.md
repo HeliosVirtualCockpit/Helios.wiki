@@ -4,7 +4,7 @@
 There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
 Changes described in this document are relative to version 1.4.2020.0315.  Any versions of 1.4 after that version represent a separate fork and may not be fully compatible with 1.6.
 
-This document is up to date through commit: 4f7d1f88e18bcc1ab24baad9a260b82c3d095877
+This document is up to date through commit: 1.6.3044.2
 
 # Compatibility
 
@@ -105,6 +105,33 @@ Alternatively, you can configure the "Advanced Options" collapsible configuratio
 
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to your monitors on your DCS system.  The UI will inform you of this fact.
 
+### Monitor Layout Modes
+Demo Video for Monitor Layout Modes: [TBD VIDEO]
+
+Since DCS does not allow configuration of where the DCS window is placed when running in Windowed mode, some care is required to get the expected result if a complex monitor arrangement is used.  Specficially, DCS will create a window sized according to the "Resolution" setting in the DCS settings.  This window will be placed according to certain rules regarding your existing monitors and which monitor is selected as your main/primary display.  To get the expected result, you need to select from a set of different layouts that map the DCS "Resolution" rectangle differently to the Windows desktop.  This will allow Helios to only create configurations that will do what you expect in DCS.  
+
+There are currently 4 different modes:
+
+#### 1. From Top Left Corner of Desktop
+
+This is the easiest mode to understand and configure, but it may use more of your Desktop area than you wanted.  The DCS window will be placed at the top left corner of the desktop.  If you only have two monitors, this will work fine.  However, if you have additional monitors on the left side that you don't want to use for DCS, then this mode will cause DCS to draw on those monitors also and just show a black screen.
+
+#### 2. Vertical Columnd Including Primary Display
+
+Choose this layout if you have just your main/primary display as the DCS 3D view and Helios on a screen above or below it.  Any screens to the left or right won't be included, so you can have additional monitors for Discord or other utiliies to the side, and DCS won't render on them.  This only works if your DCS view starts at the top of the desktop and is the width of your primary display.
+
+#### 3. Horizontal Row Including Primary Display
+
+If your DCS monitors form a horizontal row that is the height of your main/primary Windows display and includes that display, then DCS will place the window across all those monitors starting from the left edge of the desktop. This means you can have additional monitors above or below that aren't part of DCS and it won't render on those.   You won't be able to place viewports on those monitors above or below.  
+
+Note: If you have a "T" configuration of monitors, with a row for DCS and Helios below, then you must use the "From Top Left Corner of Desktop" mode, because DCS does not understand how to place its window in this case.
+
+#### 4. Just the Primary Display
+
+If you don't have any viewports or all viewports are on the same display as DCS, then you can choose to render DCS and its viewports on just the main/primary display.  DCS will position its window on the main/primary display if the Resolution is set to the size of that display, regardless of what other monitors are around it.
+
+### DCS Settings
+
 Because Helios does not edit your DCS settings, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings.
 
 ## New Feature: [[DCS Additional Viewports]]
@@ -121,6 +148,10 @@ Helios leaves copies of the unmodified files for your reference or for recovery 
 In normal operation, this Helios feature "just works."  It will tell you when you have to apply the patches and you click the "Install Patches" button and you are done.  However, since this is new functionality for Helios, here is a remedy that you hopefully will never need:
 
 > In case of failure, you can always revert all patches and erase all extra files by running the DCS update utility in repair mode.  Open a command prompt, navigate to the DCS installation folder, navigate to the "bin" subfolder, and run ```dcs_updater repair```.  Select "Yes" to delete all user mod files.  Finally restart Helios Profile Editor.
+
+If your DCS installation is in the default installation location, it may not be writable by your Windows user account.  In this case, Helios will execute an additional program called "HeliosPatching.exe" as administrator to apply or revert patches.  Depending on your Windows UAC settings, you will likely see a prompt from UAC asking you if it is ok for this program to make changes to your computer.  To allow Helios to write these mods as an administrator, you need to give it this permission.  If your user account is not an administrator, then Windows will prompt for a password to an administrator account that will be used to apply the changes.
+
+If anything goes wrong with this process, an additional log file called "HeliosPatching Problems.log" will be created alongside the other log files.
 
 While the viewport patching functionality is similar to a mod manager, there are some significant differences:
 
@@ -147,7 +178,7 @@ Demo Video: https://youtu.be/TCppsjaTHNM
 Some aircraft viewports are renamed by the patches mentioned above and others are created by these patches, since they don't exist by default in DCS.  Any such named viewports won't work correctly in [[DCS Monitor Setup]]'s generated monitor setups, because the names would be wrong.  To help make this obvious, [[Simulator Viewport]] controls can be tagged as "Requires Patches."  This setting means that this viewport includes a name that requires patches or mods to be installed.  Helios comes with a large number of viewport objects in the toolbox, such as "F-16 Simulator Viewports" which are preconfigured with names matching our viewport patches.  If you use another solution, you may need to adjust the names as they won't be compatible out of the box.
 
 ## New Feature: [[Helios Plugins]]
-[video to be created with release build]
+Demo Video: https://youtu.be/WpIioA1Ryo0
 
 Helios now officially supports Plugins.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
 
@@ -172,6 +203,10 @@ As part of testing new builds of this functionality, a Helios developer may ask 
 - Added Texture extraction for Falcon BMS profiles (wheelchock)
 
 - Added calculated bearing to beacon (wheelchock)
+
+- Added x,y corrdinates for ownship location (wheelchock)
+   
+- Added latitude and longitude degrees for ownship location (wheelchock)
 
 ## Control Center UI Changes in 1.6
 Demo Video: https://youtu.be/CXJH-d2RK1w
@@ -207,7 +242,8 @@ If you start ```Control Center.exe``` with the command line option ```--help``` 
 Control Center uses the upgrade/version check settings from Profile Editor, so silencing the check can be done via Profile Editor.  When a new upgrade is available, Control Center will provide a browser link in the [[Control Center Console]], which can be selected and followed by clicking on the "Browse" button that appears.
 
 ## Profile Editor UI Changes in 1.6
-[video being created]
+Demo Video: https://youtu.be/2VNVqd1yT_E
+
 In addition to the new Interfaces and features discussed above, the following User Interface changes were made to Helios Profile Editor:
 
 ### Readability
@@ -270,7 +306,6 @@ This panel used to be tabbed with "Properties," but many users tend to immediate
 - Version check dialog is now always presented if requested from Help menu
 
 ## New Interface: [[Control Router]]
-[video being created]
 This control is a "power toy" for advanced users. It can be bound to one or more (physical) input devices such as axes on controller or supported external hardware devices.  Then it will automatically control the most recently selected rotary control when the physical control is moved.  This allows for interaction styles like clicking on a brightness knob in Helios and then turning a real physical knob to move it precisely, sharing this same knob with many other functions by just clicking on them.
 
 It would not be wrong to say this was created primarily for derammo's own use.  More documentation and video will be required to fully demonstrate what this device can do, but it is included in the release as the optional interface "Control Router" so it can be used by adventurous users.  
@@ -278,7 +313,8 @@ It would not be wrong to say this was created primarily for derammo's own use.  
 The first release of this control only supports rotary controls and has 4 ports (for 4 physical input devices) preconfigured, though more ports can be created by changing the profile XML if you really need to.
 
 ## Changed Control: all [[Rotary Controls|Rotary Control]]
-[video being created]
+Demo Video: https://youtu.be/TcZHs6zIOzM
+
 All rotary controls have been heavily modified to factor common code and fix issues, as well as add new interaction styles.  They are intended to be fully compatible with 1.4.  As before, if you notice any incompatibilities, please file a bug and we will prioritize the bug.
 
 Rotary controls include:
@@ -314,8 +350,9 @@ All image controls (controls that can display an image) can now use a XAML line 
 ## Changed Control: Potentiometer T+R
 - This device is now called _Linear Potentiometer_ and its UI has been corrected 
 
-## Logging and Status Reporting Changes
-[video to be created with release build]
+## [[Logging]] and Status Reporting Changes
+Demo Video for Logging: https://youtu.be/xWqABe6hgBY
+
 All logging in Helios has been replaced with a third-party loging solution with better performance.  As a result, Helios can afford to log more useful information in case something goes wrong.
 
 Logging is now provided by the NLog library and configured via a file called ```NLog.config```.  This file can be hacked by adventurous/technical users to adjust the exact logging being done, or you might be asked to change it by a Helios developer working on a bug you reported.
@@ -354,7 +391,6 @@ This diagnostic script was removed because:
 Instead, please just include the anonymized report from [[Status Report Sharing]] and any log files you are comfortable sharing.  Please note that your Windows user name may appear in some paths in the log files in the current version of Helios, since logs are not yet run through the anonymizer.
 
 ## DCS Export.lua Changes
-[video being created]
 The ```Scripts\Export.lua``` script for Helios is now just a simple loader, similar to the ```Scripts\Export.lua``` used by Capt Zeen, DCS-BIOS, Tacview, and basically everyone else. ```Scripts\Export.lua``` just contains a ```dofile(...)``` call to the main Helios export script, which in this version is called ```Scripts\Helios\HeliosExport16.lua```.   You can also configure [[DCS Interface]] to not write ```Scripts\Export.lua``` or to write it and include additional ```dofile(...)``` calls for you.
 In any configuration, Helios will check the validity of all the script files in Profile Editor (for [[Interface Status]]) and in Control Center during [[Preflight Check]].
 
@@ -416,6 +452,12 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - A-10C interface ILS volume and KHz axes switched
     - control arguments were assigned backwards
     - KHz range set to 0.9 based on DCS-BIOS data (needs test)
+
+# Known Bugs and Limitations
+- Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile.
+- Stretching a composite visual such as the Helios-provided UFC and IFEI to a small size will cause text fields to become unreadable due to incorrect scaling.
+- After "Reset Monitors", the "Profile Preview" view may show a corrupted view of the monitors.  Selecting and then unselecting the "Full Size" option will work around this problem to reset the view. 
+- Custom controls will not maintain their aspect ratio if containing panel is resized
 
 ---
 ---
