@@ -365,6 +365,9 @@ If this file exists, then there were warning or errors reported by Helios Contro
 ### Profile Editor Problems.log
 If this file exists, then there were warning or errors reported by Helios Profile Editor.  You should probably look into it and see what is going on.  Sometimes these are just issues with a profile not finding its images or something else harmless, but sometimes these could indicate real problems.
 
+### HeliosPatching Problems.log
+If this file exists, then the HeliosPatching.exe utility failed to run as administrator in order to apply or revert viewport patches. This always indicates a bug, so you should file a bug report and attach this file.
+
 ### Log Archive
 This folder will appear in the Documents\Helios folder and contains all log files that are not the current one. Every time you run Control Center or Profile Editor, the current log file will be archived and a new one started. This means that any messages in the normal log files is from this session, or the last session that had problems in the case of the *Problems.log files.
 
