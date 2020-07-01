@@ -106,7 +106,7 @@ Alternatively, you can configure the "Advanced Options" collapsible configuratio
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to your monitors on your DCS system.  The UI will inform you of this fact.
 
 ### Monitor Layout Modes
-Demo Video for Monitor Layout Modes: [TBD VIDEO]
+Demo Video for Monitor Layout Modes: https://youtu.be/ioC2TlrWYH8
 
 Since DCS does not allow configuration of where the DCS window is placed when running in Windowed mode, some care is required to get the expected result if a complex monitor arrangement is used.  Specficially, DCS will create a window sized according to the "Resolution" setting in the DCS settings.  This window will be placed according to certain rules regarding your existing monitors and which monitor is selected as your main/primary display.  To get the expected result, you need to select from a set of different layouts that map the DCS "Resolution" rectangle differently to the Windows desktop.  This will allow Helios to only create configurations that will do what you expect in DCS.  
 
