@@ -1,4 +1,5 @@
-[video being created]
+Demo Video: https://youtu.be/TcZHs6zIOzM
+
 Rotary controls include:
 - Rotary Switch
 - Rotary Encoder
