@@ -1,4 +1,4 @@
-[video to be created with release build]
+Demo Video: https://youtu.be/WpIioA1Ryo0
 
 Helios officially supports Plugins starting at Helios 1.6.  Plugins can be installed into the "Plugins" subfolder of the Helios installation folder.  Plugins cannot be loaded from the Documents folder, so they continue to require administrative privileges to install.
 
