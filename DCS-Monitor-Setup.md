@@ -23,5 +23,3 @@ Alternatively, you can configure the "Advanced Options" collapsible configuratio
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to the monitors on your DCS system.  The UI will inform you of this fact.
 
 Because Helios does not edit your DCS settings, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings.
-
-> NOTE: This feature currently does not work correctly if you use different display scaling (DPI) across your multiple monitors.  If display scaling (Windows "change the size of text, apps, and other items" setting in Windows 10) is used, then it must be the same across all monitors.  This limitation will be removed in a future version.
