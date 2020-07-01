@@ -12,6 +12,10 @@ In normal operation, this Helios feature "just works."  It will tell you when yo
 
 > In case of failure, you can always revert all patches and erase all extra files by running the DCS update utility in repair mode.  Open a command prompt, navigate to the DCS installation folder, navigate to the "bin" subfolder, and run ```dcs_updater repair```.  Select "Yes" to delete all user mod files.  Finally restart Helios Profile Editor.
 
+If your DCS installation is in the default installation location, it may not be writable by your Windows user account.  In this case, Helios will execute an additional program called "HeliosPatching.exe" as administrator to apply or revert patches.  Depending on your Windows UAC settings, you will likely see a prompt from UAC asking you if it is ok for this program to make changes to your computer.  To allow Helios to write these mods as an administrator, you need to give it this permission.  If your user account is not an administrator, then Windows will prompt for a password to an administrator account that will be used to apply the changes.
+
+If anything goes wrong with this process, an additional log file called ```HeliosPatching Problems.log``` will be created alongside the other log files.
+
 While the viewport patching functionality is similar to a mod manager, there are some significant differences:
 
 #### 1. Helios is not a general purpose mod manager
