@@ -4,7 +4,7 @@
 There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
 Changes described in this document are relative to version 1.4.2020.0315.  Any versions of 1.4 after that version represent a separate fork and may not be fully compatible with 1.6.
 
-This document is up to date through commit: 1.6.3044.2
+This document is up to date through commit: 1.6.3045.0
 
 # Compatibility
 
