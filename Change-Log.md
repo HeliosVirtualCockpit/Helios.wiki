@@ -300,7 +300,7 @@ In addition to the new features for [[DCS Interface]] described above, the follo
 ### Phantom Monitor fix configuration has been removed from the UI.
 - Please file a bug if this is a feature you were using and we will fix it and restore it to service
 
-## Profile Editor "Layers" panel now initially in a Stack
+### Profile Editor "Layers" panel now initially in a Stack
 This panel used to be tabbed with "Properties," but many users tend to immediately tear it off and stack it instead.  Stacked is now the default layout.
 
 ## Version Check
@@ -438,7 +438,7 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Windows 64-bit
 - or Windows 32-bit using 32 bit installer (almost no testing is done on the 32-bit build)
 
-# Bug Fixes and Resolved Issues
+# Bug Fixes and Resolved Issues in 1.6
 - CustomGaugeRenderer now survives missing image
 - Prevent crashes when DCS aircraft does not match profile
 - Saved layouts are now discarded when upgrading to a new version of Helios that adds new UI panels instead of losing access to new panel
@@ -483,7 +483,7 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 # Implementation / Internal Changes
 The remainder of these notes are for Helios developers regarding additional changes made in the code base for 1.6. 
 
-## internal: Unsupported Interfaces
+### internal: Unsupported Interfaces
 Helios can now run a profile that contains unsupported interfaces.  If interfaces from plugins or later versions of Helios are not found, they are replaced with a dummy interface that preserves the XML and bindings in the profile, while doing nothing.  This permits editing and saving a profile without dropping all unknown interfaces.
  
 ### internal: AvalonDock
