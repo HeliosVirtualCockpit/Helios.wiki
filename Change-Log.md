@@ -442,7 +442,6 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - CustomGaugeRenderer now survives missing image
 - Prevent crashes when DCS aircraft does not match profile
 - Saved layouts are now discarded when upgrading to a new version of Helios that adds new UI panels instead of losing access to new panel
-- UI panels can now be recovered from View menu even after loading saved layout (#216)
 - Touch screen delay slider was always enabled on control center start
 - Unhandled exceptions on main dispatcher now logged and displayed before program exit
 - Control Center no longer overwrites settings changes from Profile Editor and vice versa
@@ -452,13 +451,25 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Lua exceptions only logged once per trigger to prevent Helios from becoming unresponsive
 - Fixed a crash that could happen if starting profile while DCS is already sending updates 
 - Fixed a crash that could happen if profile was changed via Control Center UI while starting
-- Dragging and dropping an item in Profile Editor while the view is zoomed now places the item accurately (#209)
 - Helios now survives failure to load layout file (.hply)
 - DualRocker switch trigger 2 fixed
 - Helios now survives controls with 0 width and/or height
 - A-10C interface ILS volume and KHz axes switched
     - control arguments were assigned backwards
     - KHz range set to 0.9 based on DCS-BIOS data (needs test)
+- licenses and manual _Documents installed to user files [#219](../../issues/219) (derammo)
+- files installed in Documents folder [#218](../../issues/218) (derammo)
+- UI panels can now be recovered from View menu even after loading saved layout [#216](../../issues/216) (derammo)
+- update notification problems [#215](../../issues/215) (derammo)
+- ProfileEditor Drag and Drop drops in the wrong place if scaled [#209](../../issues/209) (derammo)
+- help for command line options [#191](../../issues/191) (derammo)
+- logging performance [#188](../../issues/188) (derammo)
+- Deserializers intolerant of unrecognised attributes in profile [#125](../../issues/125) (derammo)
+- FC2 Exports.lua has been truncated [#110](../../issues/110) (derammo)
+- MiG21 Exports File corrupted [#109](../../issues/109) (derammo)
+- Restructure Export.Lua framework [#108](../../issues/108) (derammo)
+- 32-bit Control Center does not exist [#90](../../issues/90) (derammo)
+- Export.Lua chaining for multiple interfaces [#86](../../issues/86) (derammo)
 
 # Known Bugs and Limitations
 - Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile. (#239)
