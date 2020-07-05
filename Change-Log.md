@@ -438,7 +438,7 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Windows 64-bit
 - or Windows 32-bit using 32 bit installer (almost no testing is done on the 32-bit build)
 
-# Bug Fixes
+# Bug Fixes and Resolved Issues
 - CustomGaugeRenderer now survives missing image
 - Prevent crashes when DCS aircraft does not match profile
 - Saved layouts are now discarded when upgrading to a new version of Helios that adds new UI panels instead of losing access to new panel
@@ -461,10 +461,10 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
     - KHz range set to 0.9 based on DCS-BIOS data (needs test)
 
 # Known Bugs and Limitations
-- Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile.
-- Stretching a composite visual such as the Helios-provided UFC and IFEI to a small size will cause text fields to become unreadable due to incorrect scaling.
-- After "Reset Monitors", the "Profile Preview" view may show a corrupted view of the monitors.  Selecting and then unselecting the "Full Size" option will work around this problem to reset the view. 
-- Custom controls will not maintain their aspect ratio if containing panel is resized
+- Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile. (#239)
+- Stretching a composite visual such as the Helios-provided UFC and IFEI to a small size will cause text fields to become unreadable due to incorrect scaling. (#230)
+- After "Reset Monitors", the "Profile Preview" view may show a corrupted view of the monitors.  Selecting and then unselecting the "Full Size" option will work around this problem to reset the view. (#240)
+- Custom controls will not maintain their aspect ratio if containing panel is resized (#241)
 
 ---
 ---
