@@ -1,0 +1,3 @@
+- .NET Framework 4.7.2
+- Windows 64-bit
+- or Windows 32-bit using 32 bit installer (almost no testing is done on the 32-bit build)
