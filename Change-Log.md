@@ -741,6 +741,10 @@ Helios can now run a profile that contains unsupported interfaces.  If interface
 
 ### internal: added HELIOS_64BIT conditional compile setting
 
+### internal: repo to check for new versions is now only built in or from "Repo" setting
+
+There is a Helios setting called "Repo" in group "Helios" that can be added to HeliosSettings.xml (there is no UI) to override the repo from which releases are downloaded.  This can be used in the future to jumpstart the process if the built-in repo is wrong.
+
 # NOTE: Code from 1.4 Versions after 1.4.2020.0315 is not included in Helios 1.6
 
 # 1.4.2020.0315 Release
