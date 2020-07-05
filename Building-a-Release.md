@@ -67,6 +67,13 @@ Holding a release as a "draft" means it is available to team members for testing
 
 Rebuilding a prior release for bug fixes can therefore also be done by building this branch.  If the branch is eventually cleaned up, the build tag of the last release in the appropriate build number range can be used to recreate an equivalent branch.
 
+# Change Notes
+
+Change notes / release notes are now only on the wiki and do not ship with the product.  Update the change notes at [[Change Log]] before release.  The product will have a link to this wiki page in the Profile Editor Help menu.
+
+
 An example for creating the "resolved bugs" section for the change notes, using https://github.com/github/hub:
 
-```hub issue -M Release1630 -f "%t [%i](../../issues/%I) (%as)%n"```
+```hub issue -M Release1630 -f "- %t [%i](../../issues/%I) (%as)%n"```
+
+Edit the titles in this list so they can be understood by users.
