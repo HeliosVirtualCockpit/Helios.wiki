@@ -472,10 +472,10 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Export.Lua chaining for multiple interfaces [#86](../../issues/86) (derammo)
 
 # Known Bugs and Limitations
-- Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile. (#239)
-- Stretching a composite visual such as the Helios-provided UFC and IFEI to a small size will cause text fields to become unreadable due to incorrect scaling. (#230)
-- After "Reset Monitors", the "Profile Preview" view may show a corrupted view of the monitors.  Selecting and then unselecting the "Full Size" option will work around this problem to reset the view. (#240)
-- Custom controls will not maintain their aspect ratio if containing panel is resized (#241)
+- Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile. [#239](../../issues/239)
+- Stretching a composite visual such as the Helios-provided UFC and IFEI to a small size will cause text fields to become unreadable due to incorrect scaling. [#230](../../issues/230)
+- After "Reset Monitors", the "Profile Preview" view may show a corrupted view of the monitors.  Selecting and then unselecting the "Full Size" option will work around this problem to reset the view. [#240](../../issues/240)
+- Custom controls will not maintain their aspect ratio if containing panel is resized [#241](../../issues/241)
 
 ---
 ---
