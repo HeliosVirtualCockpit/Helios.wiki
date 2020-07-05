@@ -64,3 +64,5 @@ Each release should also have a release candidate branch called "rc1630" and so 
 Holding a release as a "pre-release" means it is available for the public but won't get pushed.
 
 Holding a release as a "draft" means it is available to team members for testing but not to the public.  It can later become a pre-release or a release or it can get discarded.
+
+Rebuilding a prior release for bug fixes can therefore also be done by building this branch.  If the branch is eventually cleaned up, the build tag of the last release in the appropriate build number range can be used to recreate an equivalent branch.
