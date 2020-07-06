@@ -192,7 +192,7 @@ Helios comes preinstalled with two Plugins
 
 As part of testing new builds of this functionality, a Helios developer may ask you to replace these files with a new build to evaluate some fixes.  Also, be on the lookout for new and crazy Helios plugins, such as from derammo.
 
-## Falcon BMS Support Features and Fixes
+## Falcon BMS Support Features and Fixes in 1.6
 
 - Helios now opens key file selection dialog to FalconPath + \user\config. (wheelchock)
 
