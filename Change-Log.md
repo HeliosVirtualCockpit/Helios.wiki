@@ -470,6 +470,7 @@ Note: It is our hope that Gadroc will join this team if he ever decides to come 
 - Restructure Export.Lua framework [#108](../../issues/108) (derammo)
 - 32-bit Control Center does not exist [#90](../../issues/90) (derammo)
 - Export.Lua chaining for multiple interfaces [#86](../../issues/86) (derammo)
+- Correction to the FA-18C export script to correctly handle 16 segment displays in the UFC [#213](../../issues/213) (BlueFinBima)
 
 # Known Bugs and Limitations
 - Interface Status for ProfileInterface will shown images as missing even if these images are no logner referenced.  This list is only cleared on Profile Editor restart or change/reload of profile. [#239](../../issues/239)
