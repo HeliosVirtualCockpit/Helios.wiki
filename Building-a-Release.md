@@ -72,7 +72,7 @@ Rebuilding a prior release for bug fixes can therefore also be done by building 
 Change notes / release notes are now only on the wiki and do not ship with the product.  Update the change notes at [[Change Log]] before release.  The product will have a link to this wiki page in the Profile Editor Help menu.
 
 
-An example for creating the "resolved bugs" section for the change notes, using https://github.com/github/hub:
+An example for creating the "resolved bugs" section for the change notes, using https://github.com/github/hub: 
 
 ```hub issue -s open -s closed --include-pulls -M Release1630 -f "- %t [%i](https://github.com/HeliosVirtualCockpit/Helios/issues/%I) (%as)%n"```
 
