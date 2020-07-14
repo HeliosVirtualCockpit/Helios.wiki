@@ -74,7 +74,10 @@ Change notes / release notes are now only on the wiki and do not ship with the p
 
 An example for creating the "resolved bugs" section for the change notes, using https://github.com/github/hub: 
 
-```hub issue -s open --include-pulls -M Release1630 -f "- %t [%i](https://github.com/HeliosVirtualCockpit/Helios/issues/%I) (%as)%n"```
-```hub issue -s closed --include-pulls -M Release1630 -f "- %t [%i](https://github.com/HeliosVirtualCockpit/Helios/issues/%I) (%as)%n"```
+```
+hub issue -s open --include-pulls -M Release1630 -f "- %t [%i](https://github.com/HeliosVirtualCockpit/Helios/issues/%I) (%as)%n"
+
+hub issue -s closed --include-pulls -M Release1630 -f "- %t [%i](https://github.com/HeliosVirtualCockpit/Helios/issues/%I) (%as)%n"
+```
 
 Edit the titles in this list so they can be understood by users.
