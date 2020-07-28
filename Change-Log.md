@@ -8,7 +8,15 @@ This document is up to date through commit: 1.6.3045.0
 
 # Compatibility
 
-Helios 1.6 is fully backwards compatible with Helios 1.4.  Any Helios 1.4 profiles will continue to work as before, without using any of the new interface-based features of course.  If you notice any compatibility issues, please file a bug and we will fix those bugs at highest priority.   The intent of this release is to replace all Helios 1.4 installations.
+Helios 1.6 is backwards compatible with Helios 1.4.  Any Helios 1.4 profiles may be used, without using any of the new interface-based features of course.  If you notice any compatibility issues, please file a bug and we will fix those bugs at highest priority.   The intent of this release is to replace all Helios 1.4 installations.
+
+Please see this video for required steps to tell Helios 1.6 what export scripts to use for your existing Helios 1.4 profile:
+https://youtu.be/ihi49-qHFvk
+
+# Prebuilt Profiles
+
+If you are a Capt Zeen profile user, please upgrade to the Helios 1.6 version of each profile provided by Capt Zeen.  These use all the new features to help you successfully install export scripts, viewports, and monitor setup. 
+http://www.captzeen.com/helios/downloads.asp
 
 # Videos Playlist
 
