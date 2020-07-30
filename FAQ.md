@@ -22,3 +22,12 @@ http://www.captzeen.com/helios/downloads.asp
 If you have the Windows display scaling (search "DPI" from the Start menu) set to different values for different screens, Helios will get confused about the coordinates and can't generate your monitor setup correctly.   Configure all screens to have the same scaling factor, preferably 100%.  If you have large resolution screens, maybe 150% across all screens.   Running different values will eventually be supported.  See https://github.com/HeliosVirtualCockpit/Helios/issues/151.   There have been reports of having to reboot Windows 10 after changing the DPI values in order for Helios to correctly retrieve the DPI value.  So please reboot after making such changes.
 
 It is also possible that certain monitor arrangements / sizes only work with 100% scaling on all screens, so try that first.
+
+# DCS Additional Viewports fails with message "please install a newer Helios distribution"
+
+This message can be misleading.  Currently, it is very likely you just have modified the DCS files in some other way (by installing mods manually or via OVGME) and so it does not recognize the files.  To fix this, please 
+
+1) disable any viewport mods from other sources, such as OVGME 
+2) temporarily disable other mods that don't do viewports
+3) run DCS repair to clean up the files (```bin\dcs_updater.exe repair``` from the command line in the DCS installation folder)
+4) turn your non-viewport mods back on if you want to use them
