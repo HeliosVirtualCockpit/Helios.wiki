@@ -20,3 +20,5 @@ http://www.captzeen.com/helios/downloads.asp
 # I have multiple screens, but Helios is drawing my second screen content on part of my first screen
 
 If you have the Windows display scaling (search "DPI" from the Start menu) set to different values for different screens, Helios will get confused about the coordinates and can't generated your monitor setup.   Configure all screens to have the same scaling factor, preferably 100%.  If you have large resolution screens, maybe 150% across all screens.   Running different values will eventually be supported.  See https://github.com/HeliosVirtualCockpit/Helios/issues/151.   There have been reports of having to reboot Windows 10 after changing the DPI values in order for Helios to correctly retrieve the DPI value.  So please reboot after making such changes.
+
+It is also possible that certain monitor arrangements / sizes only work with 100% scaling on all screens, so try that first.
