@@ -35,7 +35,7 @@ These are some checks that need to be done manually for release candidates, beca
 1. Check all File Versions.  
 The quickest way is to just enable that column in Windows Explorer while looking at the installed build.
 
-2a. Install on (PC of VM) with Windows built-in anti virus
+2a. Install on (PC or VM) with Windows built-in anti virus
 
 2b. Install on (PC or VM) with AVG
 
