@@ -35,17 +35,19 @@ These are some checks that need to be done manually for release candidates, beca
 1. Check all File Versions.  
 The quickest way is to just enable that column in Windows Explorer while looking at the installed build.
 
-2a. Install on (PC or VM) with Windows built-in anti virus
+2. Install on (PC or VM) with Windows built-in anti virus
 
-2b. Install on (PC or VM) with AVG
+3. Pick one:
 
-2c. Install on (PC or VM) with BitDefender
+3a. Install on (PC or VM) with AVG
 
-2d. Install on (PC or VM) with MalwareBytes
+3b. Install on (PC or VM) with BitDefender
 
-3. Confirm files are created in correct Documents folder
+3c. Install on (PC or VM) with MalwareBytes
 
-4. Uninstall
+4. Confirm files are created in correct Documents folder
+
+5. Uninstall
 
 # Publishing a Release
 The ```publish.cmd``` script will copy the built files along with change notes to a local directory for publication to developers and testers via google drive or another sharing mechanism.  
