@@ -29,6 +29,24 @@ This will create a tag that is the same as your build number and build the insta
 
 You can test install it by running ```install```. 
 
+# Release Candidate Checklist
+These are some checks that need to be done manually for release candidates, because we don't have automation for them.
+
+1. Check all File Versions.  
+The quickest way is to just enable that column in Windows Explorer while looking at the installed build.
+
+2a. Install on (PC of VM) with Windows built-in anti virus
+
+2b. Install on (PC or VM) with AVG
+
+2c. Install on (PC or VM) with BitDefender
+
+2d. Install on (PC or VM) with MalwareBytes
+
+3. Confirm files are created in correct Documents folder
+
+4. Uninstall
+
 # Publishing a Release
 The ```publish.cmd``` script will copy the built files along with change notes to a local directory for publication to developers and testers via google drive or another sharing mechanism.  
 
