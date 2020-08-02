@@ -20,7 +20,7 @@ The Helios Profile Editor UI for configuring DCS interfaces helps you with this 
 |------|----------|
 |Update file if possible|This is the default mode.  Helios will scan your Export.lua and try to fix it.  It will tell you what it is about to do or if it cannot figure it out.|
 |Always overwrite file|This mode is similar to the old Helios 1.4 "Setup DCS" button.  It always overwrites the file.  This allows the use of the Helios UI to define additional dofiles to call in the script.  Editing the Export.lua when in this mode is not allowed, and Helios will complain if you do.|
-|User will manage this file|This mode just means Helios won't do anything with this file.  You are responsible for editing it and making sure you generate the right exports, using by calling "Scripts\Helios\HeliosExport16.lua", but you might have your own totally separate solution.   Helios won't check the file.|
+|User will manage this file|This mode just means Helios won't do anything with this file.  You are responsible for editing it and making sure you generate the right exports, usually by calling "Scripts\Helios\HeliosExport16.lua", but you might have your own totally separate solution.   Helios won't check the file.|
 
 In all modes, Helios will back up your Export.lua file before making changes.  Backup files will be in the same folder as Export.lua and will have the date as part of the name.  If you created multiple backups in the same day, they will have ".1", ".2" and so on appended to their dates.  If you create 11 or more backups in one day, Helios will not create any new ones and just overwrite the last backup, assuming this is some sort of testing or bug.
 
