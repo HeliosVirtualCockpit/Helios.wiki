@@ -68,6 +68,14 @@ The assets include
 
 Currently, this script will need to be hacked up to remove references to the folder used by derammo to publish unreleased builds to google drive.
 
+# Release Checklist
+
+1. No open issues on milestone https://github.com/HeliosVirtualCockpit/Helios/milestone/2
+
+2. No closed issues on milestone that still have tags indicating they require documentation or verification https://github.com/HeliosVirtualCockpit/Helios/milestone/2?closed=1
+
+3. User-readable release notes have been copied from draft release to wiki https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log
+
 # Test Build
 Instead of specifying a version number, run ```build test``` to build an installer from a dirty working directory. This build will always have the default build number but it can be installed (requires uninstalling previous versions) to test by running ```install```.
 
