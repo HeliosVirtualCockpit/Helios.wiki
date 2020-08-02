@@ -45,6 +45,8 @@ The quickest way is to just enable that column in Windows Explorer while looking
 
 3c. Install on (PC or VM) with MalwareBytes
 
+3d. Install on (PC or VM) running international Windows with different number format (commas instead of periods.)
+
 4. Confirm files are created in correct Documents folder
 
 5. Uninstall
