@@ -49,7 +49,9 @@ The quickest way is to just enable that column in Windows Explorer while looking
 
 5. Confirm files are created in correct Documents folder
 
-6. Uninstall
+6. Ensure no files from Plugins are duplicated to main install location or similar file placement issues
+
+7. Uninstall
 
 # Publishing a Release
 The ```publish.cmd``` script will copy the built files along with change notes to a local directory for publication to developers and testers via google drive or another sharing mechanism.  
