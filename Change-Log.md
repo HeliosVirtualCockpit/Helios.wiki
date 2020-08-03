@@ -1,4 +1,77 @@
 # Full change log
+
+# Release 1.6.3104.0 
+
+## Known Issues / Cautions
+
+### Do not install Helios 1.6 yet if you are a DCS World Steam Edition User
+
+  - Steam installs lack the autoupdate.cfg file that we need to configure many of the features of Helios 1.6.   If you are highly motivated you can hack your own file and place it in the right location.
+  - This issue is tracked as https://github.com/HeliosVirtualCockpit/Helios/issues/295
+
+### Upgrading can cause Antivirus Action
+
+  - Helios 1.6 moves the Helios files to a different installation location, so antiviruses will think they are new executables.  You may need to give them permission to write the "Documents" folder and open network ports.  
+
+## Helios Core Changes
+
+- no longer writing Documents folder from Installer
+  - Documents folders are created on first Helios launch instead
+  - this improves folder ownership and should also help with the
+  - installer thinking it owns our files
+
+- DCS Additional Viewports now handles lack of relevant modules
+  - if no DCS modules are installed for which we have patches,
+  - the UI now correctly reflects this fact instead of presenting an error
+   
+- improved logging for HeliosPatching
+  - also added a message box to show if program is run by curious user
+
+- now ordering helios monitor numbers  
+
+  - this means monitors will always be ordered left to right and top to bottom
+  - this change results in more reproducible test cases and less moving around of
+  - content if displays are reordered by windows (such as on reboot)
+
+- monitor setup improvements
+
+  - no longer sometimes auto assigns the main and UI views during reset
+  - all work now held until monitor layout is valid
+
+## Falcon BMS Support Features and Fixes (wheelchock)
+
+- Updated value description for readability and user info when in the Profile Editor
+- Added Ownship Ground Speed
+- Added radar alt bindings  
+- Added code for access and validating the radar altitude values
+- Added function for rounding values to nearest ten's
+- Added SetValue for GroundSpeed binding
+- Fixed bullseye heading having negative numbers. Padded heading with leading zeros
+- Added reciprocal heading to bullseye from ownship
+
+## Bug Fixes and Resolved Issues
+
+- incorrect "Add at least one enabled DCS installation location" message [#303](https://github.com/HeliosVirtualCockpit/Helios/issues/303) (derammo)
+- fixed reset monitors with multiple identically sized displays out of order [#300](https://github.com/HeliosVirtualCockpit/Helios/issues/300) (derammo)
+- ElevatedProcess logging and status reporting improvements [#299](https://github.com/HeliosVirtualCockpit/Helios/issues/299) (derammo)
+- better intelligence for export.lua overwrite  [#298](https://github.com/HeliosVirtualCockpit/Helios/issues/298) (derammo)
+- additional info for interface status reporting [#297](https://github.com/HeliosVirtualCockpit/Helios/issues/297) (derammo)
+- reset monitors for systems with multiple identically sized displays out of order [#294](https://github.com/HeliosVirtualCockpit/Helios/issues/294) (derammo)
+- DCS export.lua update rate broken by DCS update [#288](https://github.com/HeliosVirtualCockpit/Helios/issues/288) (derammo)
+  
+  - DCS exports now done on frame timer
+  - high priority items updated according to configured rate from UI
+  - low priority items updated at fixed 5 fps
+
+- BMS calculations to determine ownship X,Y coordinates relative to bullseye as well as distance and heading from bullseye [#285](https://github.com/HeliosVirtualCockpit/Helios/issues/285) (wheelchock)  
+- IAS Gauge on KA50 incorrect values [#284](https://github.com/HeliosVirtualCockpit/Helios/issues/284) (CaptZeen)
+- Helios Files in Use - Installer Blocked by GIMP [#280](https://github.com/HeliosVirtualCockpit/Helios/issues/280) (derammo)
+- Helios prevents image files from being updated externally [#277](https://github.com/HeliosVirtualCockpit/Helios/issues/277) (derammo)
+- Custom Gauge hit test is performed on rectangular bounding box of all drawn objects instead of control base rectangle [#276](https://github.com/HeliosVirtualCockpit/Helios/issues/276) 
+- DirectXInput GUID in profile won't match on another machine [#231](https://github.com/HeliosVirtualCockpit/Helios/issues/231) and [#235](https://github.com/HeliosVirtualCockpit/Helios/issues/235) (BlueFinBima)
+- corrections in custom gauge renderer code by inspection
+- avoiding crash on configured DCS location that no longer exists
+
 # Helios 1.6 Changes from 1.4
 
 There is no Helios 1.5, as this version number is historically reserved for use by Gadroc.
