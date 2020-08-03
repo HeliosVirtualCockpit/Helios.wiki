@@ -2,7 +2,7 @@
 
 # Export.lua generation
 
-[Demo Video: TBD]
+Demo Video: https://youtu.be/bkP-f7uWkO4
 
 Export.lua is a script file executed by DCS to allow third party programs to export data from DCS.  Helios has a script file (currently called "Scripts\Helios\HeliosExport16.lua") that needs to be executed from this so-called stub file.  In a properly configured installation, this file will contain a number of "dofile" lines to call various scripts provided by the third party software makers, including Helios.
 
