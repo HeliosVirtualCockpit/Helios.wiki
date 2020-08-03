@@ -17,8 +17,7 @@
 
 - no longer writing Documents folder from Installer
   - Documents folders are created on first Helios launch instead
-  - this improves folder ownership and should also help with the
-  - installer thinking it owns our files
+  - this improves folder ownership and should also help with the nstaller thinking it owns our files
 
 - DCS Additional Viewports now handles lack of relevant modules
   - if no DCS modules are installed for which we have patches,
@@ -30,8 +29,7 @@
 - now ordering helios monitor numbers  
 
   - this means monitors will always be ordered left to right and top to bottom
-  - this change results in more reproducible test cases and less moving around of
-  - content if displays are reordered by windows (such as on reboot)
+  - this change results in more reproducible test cases and less moving around of content if displays are reordered by windows (such as on reboot)
 
 - monitor setup improvements
 
