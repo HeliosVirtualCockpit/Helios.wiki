@@ -67,7 +67,7 @@
 - IAS Gauge on KA50 incorrect values [#284](https://github.com/HeliosVirtualCockpit/Helios/issues/284) (CaptZeen)
 - Helios Files in Use - Installer Blocked by GIMP [#280](https://github.com/HeliosVirtualCockpit/Helios/issues/280) (derammo)
 - Helios prevents image files from being updated externally [#277](https://github.com/HeliosVirtualCockpit/Helios/issues/277) (derammo)
-- Custom Gauge hit test is performed on rectangular bounding box of all drawn objects instead of control base rectangle [#276](https://github.com/HeliosVirtualCockpit/Helios/issues/276) 
+- Custom Gauge hit test is performed on rectangular bounding box of all drawn objects instead of control base rectangle [#276](https://github.com/HeliosVirtualCockpit/Helios/issues/276) (derammo)
 - DirectXInput GUID in profile won't match on another machine [#231](https://github.com/HeliosVirtualCockpit/Helios/issues/231) and [#235](https://github.com/HeliosVirtualCockpit/Helios/issues/235) (BlueFinBima)
 - corrections in custom gauge renderer code by inspection
 - avoiding crash on configured DCS location that no longer exists
