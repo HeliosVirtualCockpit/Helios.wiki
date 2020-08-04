@@ -15,9 +15,15 @@
 
 ## Helios Core Changes
 
+- New feature: Export.lua generation modes
+  - Demo Video: https://youtu.be/bkP-f7uWkO4
+  - improves upgrade experience
+  - allows user to edit Export.lua while still having Helios check it, depending on mode
+  - https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS-Interface#exportlua-generation
+
 - no longer writing Documents folder from Installer
   - Documents folders are created on first Helios launch instead
-  - this improves folder ownership and should also help with the nstaller thinking it owns our files
+  - this improves folder ownership and should also help with the installer thinking it owns our files
 
 - DCS Additional Viewports now handles lack of relevant modules
   - if no DCS modules are installed for which we have patches,
@@ -26,12 +32,12 @@
 - improved logging for HeliosPatching
   - also added a message box to show if program is run by curious user
 
-- now ordering helios monitor numbers  
+- now ordering Helios monitor numbers  
 
   - this means monitors will always be ordered left to right and top to bottom
   - this change results in more reproducible test cases and less moving around of content if displays are reordered by windows (such as on reboot)
 
-- monitor setup improvements
+- DCS Monitor Setup improvements
 
   - no longer sometimes auto assigns the main and UI views during reset
   - all work now held until monitor layout is valid
@@ -66,7 +72,8 @@
 - Helios Files in Use - Installer Blocked by GIMP [#280](https://github.com/HeliosVirtualCockpit/Helios/issues/280) (derammo)
 - Helios prevents image files from being updated externally [#277](https://github.com/HeliosVirtualCockpit/Helios/issues/277) (derammo)
 - Custom Gauge hit test is performed on rectangular bounding box of all drawn objects instead of control base rectangle [#276](https://github.com/HeliosVirtualCockpit/Helios/issues/276) (derammo)
-- DirectXInput GUID in profile won't match on another machine [#231](https://github.com/HeliosVirtualCockpit/Helios/issues/231) and [#235](https://github.com/HeliosVirtualCockpit/Helios/issues/235) (BlueFinBima)
+- 
+DirectXInput GUID in profile won't match on another machine [#231](https://github.com/HeliosVirtualCockpit/Helios/issues/231) and [#235](https://github.com/HeliosVirtualCockpit/Helios/issues/235) (BlueFinBima)
 - corrections in custom gauge renderer code by inspection
 - avoiding crash on configured DCS location that no longer exists
 
