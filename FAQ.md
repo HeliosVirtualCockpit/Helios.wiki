@@ -31,3 +31,18 @@ This message can be misleading.  Currently, it is very likely you just have modi
 2) temporarily disable other mods that don't do viewports
 3) run DCS repair to clean up the files (```bin\dcs_updater.exe repair``` from the command line in the DCS installation folder)
 4) turn your non-viewport mods back on if you want to use them
+
+# When I click on my touch screen, it acts like the buttons are clicked twice
+
+1) Most of the time, this can be prevented by changing a windows setting:
+
+- https://www.top-password.com/blog/turn-on-off-press-and-hold-for-right-clicking-in-windows-10/
+- There are some drivers / touch screens where this option either cannot be disabled or does not work properly.  For these situations:
+
+2) Use the Helios feature:
+
+ - In Helios Control Center, open the Preferences ("Prefs") panel.  
+ - Toggle the "Touchscreen 2nd Click Suppression" option to "ON"
+ - Move the attached slider all the way to the right 
+ - Restart Control Center and see if the problem is gone
+ - You can now move the slider back towards the left somewhat to fine tune the suppression delay to your liking
