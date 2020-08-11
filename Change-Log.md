@@ -1,8 +1,10 @@
 # Full change log
 
-# Release 1.6.3105.0 (optional patch release to support external developers)
+# Release 1.6.3105.0 
 
-User can now provide their own HeliosExport16.lua
+## (optional patch release to support external developers)
+
+### User can now provide their own HeliosExport16.lua
     
 -  for development purposes, users can place a copy of ```HeliosExport16.lua``` into  ```Documents\Helios\Scripts\Helios\``` and Helios will use that as the master copy of the file instead of its internally generated one
 
