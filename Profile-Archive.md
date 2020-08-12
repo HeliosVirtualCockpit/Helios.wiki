@@ -1,6 +1,6 @@
 A Profile Archive is a compressed file containing some Helios profiles and their associated files, mainly images.
 
-The current file format is .helios16, which is a zip archive with folders inside.  Contents for Helios need to be located at relative paths ```Helios/Profiles/```, ```Helios/Images/``` etc. or alternatively with one arbitrary directory path above them, for example: ```MyProfileName/Helios/Profiles/```, ```MyProfileName/Helios/Images/``` etc.
+The current file format is ```.helios16```, which is a zip archive with folders inside.  Contents for Helios need to be located at relative paths ```Helios/Profiles/```, ```Helios/Images/``` etc. or alternatively with one arbitrary directory path above them, for example: ```MyProfileName/Helios/Profiles/```, ```MyProfileName/Helios/Images/``` etc.
 
 A json file called ```Profile16.json``` should be placed at the root of the zip archive as a manifest.  This file has the following format, by example:
 
