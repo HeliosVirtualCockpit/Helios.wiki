@@ -34,6 +34,8 @@ Add these files to the master list of viewport modifications in
 
 ```C:\Program Files\Helios Virtual Cockpit\Helios\Tools\ToolsCommon\Data\Viewports\ViewportTemplates.json```
 
+Note: This file is also shared with at least one other open source project working on DCS tools.  Some of the information in there isn't actually used by Helios (such as the default locations,) so not all of it is always populated.  This is a living document.
+
 You can also add any viewports that exist without requiring patches to 
 
 ```C:\Program Files\Helios Virtual Cockpit\Helios\Tools\ToolsCommon\Data\Viewports\ExistingViewportTemplates.json```
