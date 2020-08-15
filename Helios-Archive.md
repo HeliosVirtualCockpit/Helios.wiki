@@ -34,3 +34,5 @@ Files for ```Helios/Profiles``` are never overwritten, as new versions of profil
 Other files are overwritten only if they are marked as "read only" in the file system.  Non-profile files installed by the Profile Archive installation process are marked as "read only" after extraction.  This way, if the user edits some files, they won't get replaced.
 
 When an archive is installed over files that are writable (more than 10% of overwritten files do not have the 'read only' file system attribute) then the user is prompted whether they want to overwrite all files.  This allows for migration from copying files from non-archives to using archives and resetting all the files to a clean state.
+
+Finally, installation of a Helios Archive may trigger [[Profile Installation Mode]].
