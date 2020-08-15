@@ -7,7 +7,7 @@ current donations link available.
 
 Version 1.6 was created mainly by derammo, who also provides fixes and features for 1.4.  derammo
 does not need your money, but if you are rich and you really want to give something, 
-here is a link:  https://patreon.com/derammo
+here is a link:  https://patreon.com/derammo.  If you would like to make a charitable donation instead, derammo's charity of choice is http://childsplaycharity.org/.
 
 All the beautiful profiles and some of the code in Helios were created by Capt Zeen.  His donations link is on his own site http://captzeen.com
  
