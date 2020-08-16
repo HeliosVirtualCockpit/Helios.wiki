@@ -46,3 +46,13 @@ This message can be misleading.  Currently, it is very likely you just have modi
  - Move the attached slider all the way to the right 
  - Restart Control Center and see if the problem is gone
  - You can now move the slider back towards the left somewhat to fine tune the suppression delay to your liking
+
+# I get write permission errors from Control Center, Profile Editor, or the HeliosPatching helper application
+
+These can look like an exception with a message like "Access to.... denied" or various error dialog boxes, based on what build of Helios you have.  In most cases, there will have been an anti virus popup in the notification area previously.  A newly installed program writing to your "Documents\Helios" folder (even though it owns it!) is now considered a risk by modern anti virus software.  It is trying to prevent ransom-ware programs from writing your Documents, but it is isn't smart enough to understand that these files are written and owned by Helios.  So you will likely have to find the popup message to click on it and give permission or go into your anti virus software configuration and give permission to the following applications to write the "Documents\Helios" folder:
+
+- Profile Editor.exe
+- Control Center.exe
+- HeliosPatching.exe (this is helper program that patches DCS files as an administrator if you don't have write permission to DCS' folders)
+
+If you previously gave permission to Helios 1.4, you still need to give permission again for Helios 1.6, because the programs are moved to a new location and so the anti virus software does not consider them the same thing.
