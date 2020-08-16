@@ -62,3 +62,5 @@ Where you do this exactly depends on the anti virus software you use.  Here are 
 - various "Application Firewall"
 
 If you previously gave permission to Helios 1.4, you still need to give permission again for Helios 1.6, because the programs are moved to a new location and so the anti virus software does not consider them the same thing.
+
+If you switch anti virus (for example, if you uninstall AVG or something like that, causing Windows to activate its Defender) then you lose all your anti virus configuration, and you will have to give Helios permissions again (all three programs listed above.)   
