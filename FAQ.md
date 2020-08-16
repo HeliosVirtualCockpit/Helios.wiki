@@ -55,4 +55,10 @@ These can look like an exception with a message like "Access to.... denied" or v
 - Control Center.exe
 - HeliosPatching.exe (this is helper program that patches DCS files as an administrator if you don't have write permission to DCS' folders)
 
+Where you do this exactly depends on the anti virus software you use.  Here are some of the possibilities:
+
+- Windows built-in "Controlled Folder Access"
+- various "Ransomware Protection"
+- various "Application Firewall"
+
 If you previously gave permission to Helios 1.4, you still need to give permission again for Helios 1.6, because the programs are moved to a new location and so the anti virus software does not consider them the same thing.
