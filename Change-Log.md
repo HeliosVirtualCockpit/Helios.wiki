@@ -1,5 +1,109 @@
 # Full change log
 
+# Release 1.6.3213.0
+
+## Patches for DCS 2.5.6.53756
+    
+Viewport patches for the latest DCS release are now included without requiring a hotfix.       
+
+## Support for DCS Steam Edition installations
+    
+DCS World Steam Editition users can now browse for their DCS installation location by navigating to ```DCS.exe``` instead of ```autoupdate.cfg``` (because the latter does not exist on Steam.)   The DCS version will then be read from the executable instead.  
+
+> If you were previously using the "fake autoupdate.cfg" workaround for Steam, please rename that file so Helios won't read out of date information from it.   Please note carefully: If you are not using the Steam Edition of DCS, never ever touch that file!
+
+## M-2000C viewports contributed by Biluf
+
+Thanks to a contribution from Helios user "Biluf", Helios now has viewports and viewport patches for the M-2000C.      
+
+## DCS FC2/FC3 interface exports rewritten
+    
+The native Flaming Cliffs 3 interface in Helios (called "Flaming Cliffs 2") is once again operational.  This interface is 
+not used by Capt Zeen profiles, which use their own FC3 code.  However, this interface can be used to build your own profiles
+for FC3 aircraft.
+
+## Uninstall of Export.lua hooks
+
+If you completely uninstall Helios (rather than upgrade), the uninstaller will try to remove the calls from various Export.lua
+that you have configured, so that the Helios exporter does not keep running in DCS.  If you do not want this to happen, use the 
+"DCS Locations to Updatee" UI to remove all DCS locations before you uninstall.
+
+## Profile Interface Editor
+    
+Now profile interface has a "gear icon" editor in the Interface Status.  Thanks to Kelso for pointing out this 
+was missing.  This means you can resolve issues shown in the "Profile Interface" section of the "Interface Status" by clicking
+on the gear icon.  Initially, its capabilities include doing the "Reset Monitors" action just like from the menu, and configuring
+the current profile to ignore all missing image warnings.  The latter is pretty helpful if you use a third party profile and you 
+really don't want to fix their image errors.
+      
+## Now passively checking DCS options.lua
+    
+Helios now checks options.lua settings such as your 'Resolution' and 'Monitors' settings and tells you
+if they don't match the settings required to make Helios work correctly.  It does not do this configuration
+for you, since changing those files directly is not something we want to do and you might know better what the
+best values are for your setup.
+      
+## Message displayed on write failure
+    
+If Helios is being policed by some anti virus or application firewall into not being able to write its files, it now presents a hopefully much clearer message to this effect.      
+
+## ProfileInterface is now in warning state on unsaved changes
+    
+This feature helps users remember to save the profile before starting up Control Center and then being surprised that things they configured do not work because the file was not saved.
+      
+## Interface configuration actions now display status reports
+    
+ - failed and caution responses include dialogs showing all details
+ - results can be shared like interface status via Share Report button      
+      
+## Start/Stop/Reset triggers to Profile interface
+
+The Profile Interface now has triggers you can use to do things in the profile when it starts, stops, or is reset.  
+    Profile interface can NO LONGER launch external programs for security reasons. 
+
+## Simple support for configuring Helios when it is not on the DCS machine
+    
+DCS Locations to Update can now be set to know that this is a remote Helios machine and not the one running DCS.   This disables configuration checks and dialogs that do not apply in such a scenario.  This option is global in Helios settings  and applies to all profiles on the local machine.
+    
+## Archive Installer
+    
+This capability will allow us to package Helios profiles or patches and their associated files in a single zip archive that automatically gets installed into Helios when you open it.  This helps overcome any confusion regarding where files are to be placed.  At the time of this release, there are no archives available for existing profiles, but shipping this feature enables the profile developers to do so.
+
+https://github.com/HeliosVirtualCockpit/Helios/wiki/Helios-Archive
+
+https://github.com/HeliosVirtualCockpit/Helios/wiki/Profile-Installation-Mode
+      
+## User can now provide their own HeliosExport16.lua
+    
+For development purposes, power users and profile developers can place a copy of HeliosExport16.lua into Documents\Helios\Scripts\Helios\ and Helios will use that as the master copy of the file instead of its internally generated one.
+    
+## Process Control plugin
+    
+This is a "power toy" with no documentation and limited support.  It is a Helios interface that you can add to a profile to give it the capability of starting and stopping (killing) external processes.
+    
+Actual code that does the work is from BlueFinBima.  The interface, wrapping, and config are by derammo.  Support is probably by nobody.   Seriously, it is scary.
+
+To use this functionality, add the optional "Process Control" interface and give it explicit permission to do things via its configuration window.
+    
+## BMS Changes and Bug Fixes 
+
+- Added ATF NOT ENGAGED Caution Light (wheelchock)
+
+## Bug Fixes and Resolved Issues
+
+- monitor reset does not update the list of monitors shown in the profile explorer [#324](https://github.com/HeliosVirtualCockpit/Helios/issues/324) (derammo)
+- check options.lua for correct settings [#322](https://github.com/HeliosVirtualCockpit/Helios/issues/322) (derammo)
+- integrate M-2000C viewports contributed by Biluf [#317](https://github.com/HeliosVirtualCockpit/Helios/issues/317) (derammo)
+- Profile Interface should  have an editor [#314](https://github.com/HeliosVirtualCockpit/Helios/issues/314) (derammo)
+- keyboard thread crashes on thread interrupted exception [#311](https://github.com/HeliosVirtualCockpit/Helios/issues/311) (derammo)
+- need clean uninstall including Export.lua hook removal [#310](https://github.com/HeliosVirtualCockpit/Helios/issues/310) (derammo)
+- DCS Additional Viewports must log source file on failure [#305](https://github.com/HeliosVirtualCockpit/Helios/issues/305) (derammo)
+- DCS World Steam Edition requires a workaround for Helios 1.6 [#295](https://github.com/HeliosVirtualCockpit/Helios/issues/295) (derammo)
+- FC2 Exports.lua has been truncated. [#110](https://github.com/HeliosVirtualCockpit/Helios/issues/110) (derammo)
+- Fix for AV-8B crashes during aircraft switch due to parse failures (unreported) (derammo and BlueFinBima)
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log
+
 # Release 1.6.3105.0 
 
 ## (optional patch release to support external developers)
