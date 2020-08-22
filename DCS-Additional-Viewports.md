@@ -34,3 +34,11 @@ To keep this working, Helios will need to periodically release new patches for l
 A future release of optional Helios tools will include tools you can use to make your own patches.  For now, interested profile developers would have to compile Helios tools from source themselves if they need to add more patches to support new planes.  
 
 As mentioned above, Helios is cooperating with Jabbers' DCS Alternative Launcher to ensure compatibility going forward.  This means you would be able to use either tool to generate your viewports and they will be compatible with Helios.
+
+### Using Customized Patch Sets
+#### Use Case: User wants to modify some settings in a file we don't patch
+#### Use Case: User wants to modify some settings in a file we do patch, but in a different area of the file
+#### Use Case: User wants to manage a specific file themselves
+#### Use Case: User wants to change just part of the changes we make to a specific files
+
+This will not be supported.  In this scenario, the user will have to follow instructions for [managing the entire file](#Use-Case:-User-wants-to-manage-a specific-file-themselves)
