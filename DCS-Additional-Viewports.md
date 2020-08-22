@@ -41,4 +41,4 @@ As mentioned above, Helios is cooperating with Jabbers' DCS Alternative Launcher
 #### Use Case: User wants to manage a specific file themselves
 #### Use Case: User wants to change just part of the changes we make to a specific files
 
-This will not be supported.  In this scenario, the user will have to follow instructions for [managing the entire file](#use-case-user-wants-to-manage-a specific-file-themselves)
+This will not be supported.  In this scenario, the user will have to follow instructions for [managing the entire file](#use-case-user-wants-to-manage-a-specific-file-themselves)
