@@ -3,9 +3,9 @@
 
 ![](https://i.imgur.com/AbR0p0D.png)
 
-This is a diferent template of the [Caution Indicator](https://github.com/BlueFinBima/Helios/wiki/Caution-Indicator) 
+This is a diferent template of the [Caution Indicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Caution-Indicator) 
 
-See [Caution Indicator](https://github.com/BlueFinBima/Helios/wiki/Caution-Indicator)  for reference
+See [Caution Indicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Caution-Indicator)  for reference
 
 
 ..
