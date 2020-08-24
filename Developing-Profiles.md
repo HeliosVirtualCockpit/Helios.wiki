@@ -1,36 +1,36 @@
 ### Indicators
-* [Caution Indicator](https://github.com/BlueFinBima/Helios/wiki/Caution-Indicator)
-* [Anunciator](https://github.com/BlueFinBima/Helios/wiki/Anunciator)
-* [Green Light](https://github.com/BlueFinBima/Helios/wiki/Green-Light)
-* [Indicator - Square](https://github.com/BlueFinBima/Helios/wiki/Indicator-Square)
+* [Caution Indicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Caution-Indicator)
+* [Anunciator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Anunciator)
+* [Green Light](https://github.com/HeliosVirtualCockpit/Helios/wiki/Green-Light)
+* [Indicator - Square](https://github.com/HeliosVirtualCockpit/Helios/wiki/Indicator-Square)
 
 ### Panel decorations
-* [Label](https://github.com/BlueFinBima/Helios/wiki/Panel-Decorations-Label)
-* [Translucent Image](https://github.com/BlueFinBima/Helios/wiki/Translucent-Image)
-* [User Image](https://github.com/BlueFinBima/Helios/wiki/User-Image)
+* [Label](https://github.com/HeliosVirtualCockpit/Helios/wiki/Panel-Decorations-Label)
+* [Translucent Image](https://github.com/HeliosVirtualCockpit/Helios/wiki/Translucent-Image)
+* [User Image](https://github.com/HeliosVirtualCockpit/Helios/wiki/User-Image)
 * [KneeBoard](https://github.com/HeliosVirtualCockpit/Helios/wiki/Kneeboard)
-* [Rectangle Fill](https://github.com/BlueFinBima/Helios/wiki/rectangle-Fill)
-* [Rectangle](https://github.com/BlueFinBima/Helios/wiki/rectangle)
-* [line](https://github.com/BlueFinBima/Helios/wiki/line)
+* [Rectangle Fill](https://github.com/HeliosVirtualCockpit/Helios/wiki/rectangle-Fill)
+* [Rectangle](https://github.com/HeliosVirtualCockpit/Helios/wiki/rectangle)
+* [line](https://github.com/HeliosVirtualCockpit/Helios/wiki/line)
 
 ### Panels
-* [Generic Bezel](https://github.com/BlueFinBima/Helios/wiki/Generic-Bezel)
-* [Empty Panel](https://github.com/BlueFinBima/Helios/wiki/Empty-panel)
-* [Generic Backplate](https://github.com/BlueFinBima/Helios/wiki/Generic-Backplate)
-* [Generic Screws](https://github.com/BlueFinBima/Helios/wiki/Generic-Screws)
+* [Generic Bezel](https://github.com/HeliosVirtualCockpit/Helios/wiki/Generic-Bezel)
+* [Empty Panel](https://github.com/HeliosVirtualCockpit/Helios/wiki/Empty-panel)
+* [Generic Backplate](https://github.com/HeliosVirtualCockpit/Helios/wiki/Generic-Backplate)
+* [Generic Screws](https://github.com/HeliosVirtualCockpit/Helios/wiki/Generic-Screws)
 
 ### Potentiometers
-* [Endless Potentiometer](https://github.com/BlueFinBima/Helios/wiki/Endless-Potentiometer)
-* [Potentiomter Trans & Rot](https://github.com/BlueFinBima/Helios/wiki/Potentiometer-Trans-Rot)
-* [Potentiometer-Knob 1](https://github.com/BlueFinBima/Helios/wiki/Potentiometer)
+* [Endless Potentiometer](https://github.com/HeliosVirtualCockpit/Helios/wiki/Endless-Potentiometer)
+* [Potentiomter Trans & Rot](https://github.com/HeliosVirtualCockpit/Helios/wiki/Potentiometer-Trans-Rot)
+* [Potentiometer-Knob 1](https://github.com/HeliosVirtualCockpit/Helios/wiki/Potentiometer)
 
 ### Rockers
-* [Kneeboard Switch](https://github.com/BlueFinBima/Helios/wiki/Kneeboard-Switch)
+* [Kneeboard Switch](https://github.com/HeliosVirtualCockpit/Helios/wiki/Kneeboard-Switch)
 
 ### Miscellaneous
-* [Guard Empty](https://github.com/BlueFinBima/Helios/wiki/Guard-Empty)
-* [Custom Drum](https://github.com/BlueFinBima/Helios/wiki/Custom-Drum)
-* [Custom Tape](https://github.com/BlueFinBima/Helios/wiki/Custom-Tape)
-* [Custom Gauge](https://github.com/BlueFinBima/Helios/wiki/Custom-Gauge)
-* [Screen Replicator](https://github.com/BlueFinBima/Helios/wiki/Screen-Replicator)
+* [Guard Empty](https://github.com/HeliosVirtualCockpit/Helios/wiki/Guard-Empty)
+* [Custom Drum](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Drum)
+* [Custom Tape](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Tape)
+* [Custom Gauge](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge)
+* [Screen Replicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Screen-Replicator)
 
