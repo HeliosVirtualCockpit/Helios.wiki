@@ -1,10 +1,10 @@
-[back to Developing Profiles](https://github.com/BlueFinBima/Helios/wiki/developing-Profiles)
+[back to Developing Profiles](https://github.com/HeliosVirtualCockpit/Helios/wiki/developing-Profiles)
 
 ![](https://i.imgur.com/B1dtZ46.png)
 
 With this control you can create a collection of images, and then only one of them will be visible. Using the binging you can select the page to view.
 
-Can be used in combination of the [Kneeboard Switch](https://github.com/BlueFinBima/Helios/wiki/Kneeboard-Switch) to control the pages flow
+Can be used in combination of the [Kneeboard Switch](https://github.com/HeliosVirtualCockpit/Helios/wiki/Kneeboard-Switch) to control the pages flow
 
 In this example the control is used to create a Kneeboard with diferent airport charts:
 ![](https://i.imgur.com/dB3IHRN.png)
