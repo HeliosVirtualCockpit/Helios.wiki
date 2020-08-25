@@ -53,6 +53,8 @@ If the file is changed too much, then the DCS Additional Viewports interface wil
 [unimplemented]
 The DCS Additional Viewports interface editor (gear icon) shows the files that will be patched on the local machine.  Individual files can be removed from the files to be patched.  These files must then be managed by the user to ensure they contain the changes Helios requires (mostly viewport names.)
 
-#### Use Case: User wants to change just part of the changes we make to a specific files
+#### Use Case: User wants to change just part of the changes we make to a specific file
+
+For example, Helios changes the line width of something and the user wants to change just that but let Helios patch the rest of the file.
 
 This will not be supported.  In this scenario, the user will have to follow instructions for [managing the entire file](#use-case-user-wants-to-manage-a-specific-file-themselves)
