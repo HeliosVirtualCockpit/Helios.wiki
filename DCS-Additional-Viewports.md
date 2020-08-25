@@ -37,8 +37,22 @@ As mentioned above, Helios is cooperating with Jabbers' DCS Alternative Launcher
 
 ### Using Customized Patch Sets
 #### Use Case: User wants to modify some settings in a file we don't patch
+
+In this scenario, the user should just go ahead and edit the files they want to change, either by hand or with a mod manager.  Changes to files we don't touch do not affect Helios Patching at all.
+
 #### Use Case: User wants to modify some settings in a file we do patch, but in a different area of the file
+
+In this case, a mod manager cannot be used safely.  Mod managers usually write the entire file, so they will destroy our changes and then Helios will wan t to patch again, indicating to the mod manager that the file is changed, and so on.  The changes must be made by hand.
+
+Most changes that users want to make are just changing some numbers such as colors, rendering settings, or line widths.  These sort of changes can be made in the same file that Helios patches also.  However, changes should be made in place and no lines of comments added, so that the file is changed as little as possible.  The alignment of our patches in the file needs to stay as close as possible, so adding lines of comments just changes the size of the file and makes it harder for the patch to line up.  So users are encouraged to just change the numbers they want to change and leave the rest of the file contents alone.
+
+If the file is changed too much, then the DCS Additional Viewports interface will show the section of Lua that could not be matched.  At that point, the user can change the structure of their changes to leave that portion of the file unchanged or they can transition to excluding the file and making the changes themselves.  In that case, they should apply Helios patches to a clean file and then remove the file from Helios' ownership, so that the Helios required changes will be in it (at least for that version of DCS.)
+
 #### Use Case: User wants to manage a specific file themselves
+
+[unimplemented]
+The DCS Additional Viewports interface editor (gear icon) shows the files that will be patched on the local machine.  Individual files can be removed from the files to be patched.  These files must then be managed by the user to ensure they contain the changes Helios requires (mostly viewport names.)
+
 #### Use Case: User wants to change just part of the changes we make to a specific files
 
 This will not be supported.  In this scenario, the user will have to follow instructions for [managing the entire file](#use-case-user-wants-to-manage-a-specific-file-themselves)
