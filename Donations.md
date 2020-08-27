@@ -1,4 +1,4 @@
-Helios was created by Gadroc.  Version 1.3 was the last version produced by the man himself.
+Helios was created by Gadroc.  Version 1.3 was the last version produced by the man himself in 2016.
 Gadroc left a donation page link in the software.  We think it probably still works.
 https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2MMREAY3KDXJ6
 
