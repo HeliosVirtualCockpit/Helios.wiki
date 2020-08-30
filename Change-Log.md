@@ -1,5 +1,56 @@
 # Full change log
 
+# Release 1.6.3302.0 
+
+## Kneeboard image refresh from disk (wheelchock)
+
+The kneeboard control now has an option to allow source image files to be automatically reloaded when they change on disk.
+
+## All DCS interfaces using Helios driver now provide basic telemetry
+    
+This is the basic LoGet... information that provides data directly from the simulation, regardless of the cockpit instruments.
+
+These values are returned as "Simulator Telemetry" device in all interfaces.
+   
+## Patching Exclusions
+
+DCS Additional Viewports patches can now be disabled on a per-file basis in the DCS Additional Viewports view.  Disabling any patch allows advanced users to take over responsibility for a file and make their own changes.  If you take over a file in this way, you are responsible for maintaining any changes in that file that are required for Helios.
+
+## Bindings Panel in Profile Editor improved
+
+Bindings now correctly show the name of the bound controls.   Hover text / tooltip will show source name and full path to bound items.
+   
+## Quarter screen demo mode
+
+Both monitor layout mode and reset monitors scaling mode now support quarter screen scaling so Helios can be demonstrated on one monitor.
+      
+## Friendlier driver name reporting in Control Center
+
+Messages from export are now somewhat closer to human language.
+
+## *.hpf File Extension
+    
+This file association is now associated with Profile Editor by default.
+      
+## Minor improvement to kneeboard UI in Profile Editor  
+
+Cosmetic improvements made to the Kneeboard control UI used to configure that control in Profile Editor.
+
+## Bug Fixes and Resolved Issues
+
+- MiG21 Interface - 3 duplicate function definitions. [#73](https://github.com/HeliosVirtualCockpit/Helios/issues/73) (derammo)
+- Full fix for Black Shark and MiG21 Interface duplicate functions [#74](https://github.com/HeliosVirtualCockpit/Helios/issues/74) (derammo)
+- Profile Preview shows corrupted view immediately after Reset Monitors [#240](https://github.com/HeliosVirtualCockpit/Helios/issues/240) (derammo)
+- DCS vehicle common data [#268](https://github.com/HeliosVirtualCockpit/Helios/issues/268) (derammo)
+- helios16 archive needs minimum Helios version requirements [#320](https://github.com/HeliosVirtualCockpit/Helios/issues/320) (derammo)
+- when Patching selects a patch cluster from Documents, it will ignore higher numbered clusters from Program Files [#328](https://github.com/HeliosVirtualCockpit/Helios/issues/328) (derammo)
+- DCS Monitor Setup showing incorrect state in UI (only) after reset [#329](https://github.com/HeliosVirtualCockpit/Helios/issues/329) (derammo)
+- Crash from Kneeboard control in Profile Editor [#335](https://github.com/HeliosVirtualCockpit/Helios/issues/335) (derammo)
+- performance: fixed CustomGauge to no longer reload images on every frame (unreported) (derammo)
+- fixed crash on shutdown in FalconTextureDisplay (BMS) (unreported) (derammo)
+- removed extra copies of Ka-50 simulator viewports with incorrect names (unreported) (derammo)
+- fixed DCS Locations to Update not auto expanding (unreported) (derammo)
+
 # Release 1.6.3214.0
 # ~~Release 1.6.3213.0~~
 
