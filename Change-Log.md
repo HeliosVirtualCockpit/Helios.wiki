@@ -1,5 +1,15 @@
 # Full change log
 
+# Release 1.6.3303.0 
+
+## Minor reordering of DCS Monitor Setup UI 
+
+Moved Monitor Layout Mode to the top to clarify its function as an overall setting that controls how everything in that section happens.
+
+## Bug Fixes and Resolved Issues
+
+- Fixed crash when selecting monitor layout mode that excludes all current Main or UI screens [#341](https://github.com/HeliosVirtualCockpit/Helios/issues/341) (derammo)
+
 # Release 1.6.3302.0 
 
 ## Kneeboard image refresh from disk (wheelchock)
