@@ -1,5 +1,13 @@
 # Full change log
 
+# Release 1.6.3304.0
+
+## Bug Fixes and Resolved Issues
+
+Fixed archive install prompt that offers user to overwrite all files (unreported bug in new feature).  This fix is required to install a .helios16 archive which includes files that may already be present.
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log
+
 # Release 1.6.3303.0 
 
 ## Minor reordering of DCS Monitor Setup UI 
