@@ -1,5 +1,10 @@
 # Full change log
 
+# Release 1.6.3306.0 
+
+## Bug Fixes and Resolved Issues
+- fixed helios16 archive to be able to install files other than Images (unreported)
+
 # Release 1.6.3305.0 
 
 ## Bug Fixes and Resolved Issues
