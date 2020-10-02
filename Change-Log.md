@@ -1,5 +1,11 @@
 # Full change log
 
+# Release 1.6.3305.0 
+
+## Bug Fixes and Resolved Issues
+
+- fixed elevated patching of DCS files if user name has punctuation or spaces in it [#358](https://github.com/HeliosVirtualCockpit/Helios/issues/358) (derammo)
+
 # Release 1.6.3304.0
 
 ## Bug Fixes and Resolved Issues
