@@ -34,3 +34,7 @@
 * [Custom Gauge](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge)
 * [Screen Replicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Screen-Replicator)
 
+### Profile Distribution
+* Best Practises
+* [Archive Format](https://github.com/HeliosVirtualCockpit/Helios/wiki/Helios-Archive)
+
