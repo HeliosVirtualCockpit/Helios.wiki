@@ -1,5 +1,11 @@
 # Full change log
 
+# Release 1.6.3307.0 
+
+## Bug Fixes and Resolved Issues
+
+fixed DCS Additional Viewports crashing on certain patch files
+
 # Release 1.6.3306.0 
 
 ## Bug Fixes and Resolved Issues
