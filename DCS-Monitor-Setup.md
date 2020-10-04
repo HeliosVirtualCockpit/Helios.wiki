@@ -12,13 +12,6 @@ Place one of these rectangles over the area where you want the viewport mapped. 
 
 If you have an interface of type "DCS Monitor Setup" in the profile, then Helios will create the monitor setup for you from these rectangles.  If you use only viewports with unique names, then Helios will detect this fact and let you configure a shared Monitor Setup file that can be used for all your profiles.   
 
-The name of the combined monitor setup file is normally ```Helios.lua``` because it is the monitor setup for all the profiles in ```Documents\Helios\Profiles```.
-If you have another Helios documents folder like ```Documents\Helios2...``` and run with a command line argument to start Helios there, then it would be called ```Helios2.lua``` to match the name of the folder that contains all the profiles that share it.
-
-When selecting the "Monitors" in DCS Options, the name shown is actually not the file name, but the "name" attribute inside the file.  Helios sets this to the same name to avoid confusion.  The [[Interface Status]] view will tell you the name to select for the DCS "Monitors" option if it is not set correctly.
-
-> WARNING: You should not create any monitor setups yourself that are called "Helios" or you will create problems
-
 In order to use any of the Monitor Setup functionality, your profile needs to be saved so that it has a name.  Additionally, "Reset Monitors" will need to be completed.  The UI will inform you of this fact and may not show all of the UI until you have done so.
 
 If your profile has viewports that collide with some of your other profiles, you can move it to the "Separate" section by clicking the "Minus" icon next to its name in the "Combined" section.  This will tell Helios to make a separate Monitor Setup and tell you the name of this setup file.  If you use this option, you will need to switch "Monitors" in DCS when you switch profiles.
@@ -28,6 +21,16 @@ In order to be able to rename the viewports to be unique across aircraft, Helios
 Alternatively, you can configure the "Advanced Options" collapsible configuration section to specify that you will take care of the viewport mods yourself using some other software.  If you do so, please consider informing the Helios developers of other projects that help you create these viewports.  Helios is already cooperating with Jabbers' "DCS Alternative Launcher" project to ensure compatible naming, and we would like to also cooperate with any other projects helping people configure viewports.
 
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to the monitors on your DCS system.  The UI will inform you of this fact.
+
+### Monitor Setup Files Generated
+The name of the combined monitor setup file is normally ```Helios.lua``` because it is the monitor setup for all the profiles in ```Documents\Helios\Profiles```.
+
+If you have another Helios documents folder like ```Documents\Helios2...``` and run with a command line argument to start Helios there, then it would be called ```Helios2.lua``` to match the name of the folder that contains all the profiles that share it.
+
+When selecting the "Monitors" in DCS Options, the name shown is actually not the file name, but the "name" attribute inside the file.  Helios sets this to the same name to avoid confusion.  The [[Interface Status]] view will tell you the name to select for the DCS "Monitors" option if it is not set correctly.
+
+> WARNING: You should not create any monitor setups yourself that are called "Helios" or you will create problems
+
 ### Monitor Layout Modes
 Demo Video for Monitor Layout Modes: https://youtu.be/ioC2TlrWYH8
 
