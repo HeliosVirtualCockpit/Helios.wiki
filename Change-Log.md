@@ -1,5 +1,20 @@
 # Full change log
 
+# Release 1.6.3308.0 
+
+## Bug Fixes and Resolved Issues
+
+- Fixed patching of DCS files duplicated via hard link
+    
+    DCS uses hard links to alias identical files that appear multiple times in the DCS mods tree.
+    This currently only happens if those files are not installed at the same time; it appears to be an 
+    updater functionality.   So if a user (like normal) installs A-10C II after having installed A-10C, then the
+    common files will actually be hard links to avoid duplicating files.  However, this broke the patching
+    system before this fix.
+
+    With this fix, when we patch a file that is common in two locations, we unlink it so 
+    the patch does not affect additional copies.  The patched copy becomes a separate file.
+    
 # Release 1.6.3307.0 
 
 ## Bug Fixes and Resolved Issues
