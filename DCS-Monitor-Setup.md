@@ -22,15 +22,6 @@ Alternatively, you can configure the "Advanced Options" collapsible configuratio
 
 Note: Because Helios cannot open all your profiles at the same time, you will need to open each profile and reconfigure the monitor setup if you make changes to the monitors on your DCS system.  The UI will inform you of this fact.
 
-### Monitor Setup Files Generated
-The name of the combined monitor setup file is normally ```Helios.lua``` because it is the monitor setup for all the profiles in ```Documents\Helios\Profiles```.
-
-If you have another Helios documents folder like ```Documents\Helios2...``` and run with a command line argument to start Helios there, then it would be called ```Helios2.lua``` to match the name of the folder that contains all the profiles that share it.
-
-When selecting the "Monitors" in DCS Options, the name shown is actually not the file name, but the "name" attribute inside the file.  Helios sets this to the same name to avoid confusion.  The [[Interface Status]] view will tell you the name to select for the DCS "Monitors" option if it is not set correctly.
-
-> WARNING: You should not create any monitor setups yourself that are called "Helios" or you will create problems
-
 ### Monitor Layout Modes
 Demo Video for Monitor Layout Modes: https://youtu.be/ioC2TlrWYH8
 
@@ -56,6 +47,15 @@ Note: If you have a "T" configuration of monitors, with a row for DCS and Helios
 
 If you don't have any viewports or all viewports are on the same display as DCS, then you can choose to render DCS and its viewports on just the main/primary display.  DCS will position its window on the main/primary display if the Resolution is set to the size of that display, regardless of what other monitors are around it.
 
-### DCS Settings
+### DCS Options
 
-Because Helios does not edit your DCS settings, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings.
+Because Helios does not edit your DCS Options, you will have to manually follow its instructions that will be shown both in the DCS Monitor Setup UI and in the [[Interface Status]] Details view.  Specifically, you will have to configure the DCS "Resolution" and "Monitors" settings that appear in the System section of the Options UI in DCS.
+
+### Monitor Setup File Name
+The name of the combined monitor setup file is normally ```Helios.lua``` because it is the monitor setup for all the profiles in ```Documents\Helios\Profiles```.
+
+If you have another Helios documents folder like ```Documents\Helios2...``` and run with a command line argument to start Helios there, then it would be called ```Helios2.lua``` to match the name of the folder that contains all the profiles that share it.
+
+When selecting the "Monitors" in DCS Options, the name shown is actually not the file name, but the "name" attribute inside the file.  Helios sets this to the same name to avoid confusion.  The [[Interface Status]] view will tell you the name to select for the DCS "Monitors" option if it is not set correctly.
+
+> WARNING: You should not create any monitor setups yourself that are called "Helios" or you will create problems
