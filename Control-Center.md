@@ -13,3 +13,5 @@ To get your Control Center view back to either change things, run another profil
 ## Settings
 
 Control Center reads some settings that are set by Profile Editor.  However, these settings are simply written to an XML file and there is no mechanism for Control Center to find out that settings have changed.  Even if Control Center did re-read the settings file, the design of Helios precludes the affected components finding out that their settings are changed.  Therefore, Control Center must always be started after configuration in Profile Editor is completed.
+
+[[[Command Line Options]]
