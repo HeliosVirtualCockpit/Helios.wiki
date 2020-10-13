@@ -12,7 +12,9 @@ A "Share Report" button in the [[Interface Status]] view allows you to export an
 
 The "File a Bug" button exports this information to a file and opens a browser window to create a bug against the Helios repo.  Please use this function responsibly.
 
-Fill in all available information, give it a descriptive title and then **check for duplicates** as github will try to show you problem reports that have similar terms.  If you do a good job of describing your problem with keywords, you will likely find any existing entries.  Attach the file that was exported containing your status report, which will also have been made anonymous.  Helios will have opened a Windows Explorer window to the temporary folder where this file was written, so you can easily find it.
+Open a browser to https://github.com/HeliosVirtualCockpit/Helios/issues and put in a few keywords to search if this issue has already been reported.
+
+If the issue is not already reported, then click "File a Bug" in Helios to go ahead and create a new issue.  Fill in all available information and give your newly created issue a descriptive title.  Attach the file that was exported containing your status report, which will also have been made anonymous.  Helios will have opened a Windows Explorer window to the temporary folder where this file was written, so you can easily find it.
 
 Drag and drop this file to the GitHub browser window where it says to do so.  
 
