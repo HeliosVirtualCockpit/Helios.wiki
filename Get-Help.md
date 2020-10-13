@@ -2,7 +2,7 @@ Helios consists of some software that creates a toolbox.  Profile developers the
 
 Please work down this list:
 
-### 1) Did you download a profile from Capt Zeen and have not been able to run it?
+### 1) Did you download a profile from Capt Zeen or another profile developer and have not been able to run it?
 
 If so, please head to [[Get Help with Profiles]]
 
