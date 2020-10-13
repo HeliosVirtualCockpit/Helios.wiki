@@ -30,3 +30,6 @@ Most of the time, this can be fixed in the profile.  The profile developer needs
 
 Head to [[Get Help with Helios Software]]
 
+### 6) I have hit an obvious bug/crash/failure that probably needs a software fix
+
+Head to [[Get Help with Helios Software]]
