@@ -1,3 +1,9 @@
+# Help!
+
+Helios isn't trivial to use, and it is even harder to create new profiles for it.  Please carefully read the instructions on how to get help:
+
+[[Get Help]]
+
 # Lots of images shown in the Profile Interface status
 
 If you see lots of messages that say "An image used in this Profiles' controls could not be loaded from …" then you do not have the required files installed into the Images folder.
