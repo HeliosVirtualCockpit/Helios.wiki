@@ -25,5 +25,7 @@ If you are confident this is an obvious bug, go ahead and open your Helios Profi
 
 If you are not sure if this is a bug, [[Ask derammo]] or another developer.
 
+### 3) I updated DCS and the patches are failing
 
+If you have already followed the instructions in [[Get Help|Get-Help#3-apply-patches-fails-with-an-error-saying-the-patches-dont-fit-this-version-of-dcs-and-to-get-new-ones]], then please [[Ask derammo]].  If the DCS patch was released today or yesterday, the new patches are probably just not available yet.  But please head to derammo's Discord and see if you are the first person to find this.  Thanks!
 
