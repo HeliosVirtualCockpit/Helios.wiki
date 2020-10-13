@@ -1,0 +1,29 @@
+Helios isn't paid commercial software.  So there isn't a support organization standing by in a call center to help you 😄 
+
+However, there are some resources you can use if you have found a problem with Helios.  Please follow the instructions below:
+
+### 1) There is an error message being shown on the screen  
+
+Read the message:
+
+##### 1a) It is talking about an exception or unhandled error.  There are no buttons on the window except "Ok".
+
+Please [[File a Bug]].   You must include a screenshot of this window or otherwise include the "Control Center Problems.log" and/or "Profile Editor Problems.log" files from your Documents\Helios folder.   Attach these to the bug you file so developers can see the exception.
+
+##### 1b) There is a "Share Details" button and the message talks about an exception.  There is an exception trace shown.
+
+Click the "Share Details" button and select "File a Bug."  Follow the instructions to [[File a Bug]].
+
+##### 1c) There is a "Share Details" button and the message is talking about Helios was unable to do something or some operation failed, but no exception is mentioned.
+
+- Read the message.  Usually there is a "Recommendation" attached that tells you what to do.
+- If the instructions are insufficient or impossible to follow, then you can [[Ask derammo]].
+
+### 2) There is no error message but Helios is malfunctioning
+
+If you are confident this is an obvious bug, go ahead and [[File a Bug]].
+
+If you are not sure if this is a bug, [[Ask derammo]] or another developer.
+
+
+
