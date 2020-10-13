@@ -14,7 +14,7 @@ Please manually create an issue on https://github.com/HeliosVirtualCockpit/Helio
 
 Click the "Share Details" button and select "File a Bug."  Follow the instructions to [[File a Bug|Status-Report-Sharing#file-a-bug]].
 
-##### 1c) There is a "Share Details" button and the message is talking about Helios was unable to do something or some operation failed, but no exception is mentioned.
+##### 1c) There is a "Share Details" button and the message says Helios was unable to do something or some operation failed, but no exception is mentioned.
 
 - Read the message.  Usually there is a "Recommendation" attached that tells you what to do.
 - If the instructions are insufficient or impossible to follow, then you can [[Ask derammo]].
