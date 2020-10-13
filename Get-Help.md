@@ -2,6 +2,8 @@ Helios consists of some software that creates a toolbox.  Profile developers the
 
 Please work down this list:
 
+### 0) Check the [[FAQ]] for an answer
+
 ### 1) Did you download a profile and have not been able to run it?
 
 If so, please head to [[Get Help with Profiles]]
