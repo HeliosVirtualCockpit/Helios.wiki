@@ -1,6 +1,7 @@
 ### Resources
-* [[Change Log|Change-Log]]
+* [[Support]]
 * [[FAQ]]
+* [[Change Log|Change-Log]]
 * [[Using Helios|Information-for-Users]]
 * [[Developing Profiles|Developing-Profiles]]
 * [[Developing Helios|Information-for-Helios-Developers]]
