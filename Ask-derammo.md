@@ -14,5 +14,5 @@ You won't be able to get an answer without including information.  The bare mini
 
 Here is the link to the discord.  Note you have to read and accept the conditions before you can post:
 
-[derammo's Discord](https://discord.gg/Ypj7aUR)
+[derammo's Discord](https://discord.gg/g6DMhaz)
 
