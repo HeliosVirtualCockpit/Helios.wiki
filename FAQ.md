@@ -67,4 +67,4 @@ If you switch anti virus (for example, if you uninstall AVG or something like th
 
 # I don't see any exported viewports on my second screen (MFDs, RWR, that sort of thing) but everything is configured
 
-If all your status in [[Interface Status]] view of Profile Editor is green check marks, but you still can't see any viewports when you are running a pre-made profile, you likely did not follow the instructions in the [[Interface Status]] view.  If there is a "Recommendation" shown telling you what resolution to set in DCS options, then this means this resolution isn't set already.  As a result, you may not be rendering DCS on your second screen at all, leading to missing viewports.
+If your status in [[Interface Status]] view of Profile Editor is all green check marks, but you still can't see any viewports when you are running a pre-made profile, you likely did not follow the instructions in the [[Interface Status]] view.  If there is a "Recommendation" shown telling you what resolution to set in DCS options, then this means this resolution isn't set already.  As a result, you may not be rendering DCS on your second screen at all, leading to missing viewports.
