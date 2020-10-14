@@ -4,11 +4,11 @@ Please work down this list:
 
 ### 0) Check the [[FAQ]] for an answer
 
-### 1) Did you download a profile and have not been able to run it?
+### 1) If you downloaded a profile and have not been able to run it:
 
 If so, please head to [[Get Help with Profiles]]
 
-### 2) Did you update your DCS to a newer version and something stopped working?
+### 2) If you updated your DCS to a newer version and something stopped working:
 
 After every update, you have to go to Helios Profile Editor and "Apply Patches" in the "DCS Additional Viewports" interface.  The status of this interface will be shown red and it will tell you what to do in the "Recommendations."  If you try to use the profiles in Control Center without installing the patches, "Preflight Check" will fail.  If you disable that preflight check, then most of the exported viewports will not work (you may see missing RWR, MFDs, etc.)
 
@@ -16,7 +16,7 @@ To resolve this, keep your "Preflight Check" enabled in Control Center Preferenc
 
 If "Apply Patches" fails, see below:
 
-### 3) "Apply Patches" fails with an error saying the patches don't fit this version of DCS and to get new ones?
+### 3) If "Apply Patches" fails with an error saying the patches don't fit this version of DCS and to get new ones:
 
 - Run "Repair DCS World" from the start menu or from the command line.   Select the "slow" method of "check all files."
 - Restart Helios Profile Editor and open your profile again
@@ -24,14 +24,14 @@ If "Apply Patches" fails, see below:
 - If it still fails, check for an update to Helios, as this may have already been fixed: https://github.com/HeliosVirtualCockpit/Helios/releases
 - If there is no new release, head to [[Get Help with Helios Software]]
 
-### 4) Something in the Helios Cockpit doesn't work
+### 4) If some display or control in the Helios Cockpit doesn't work:
 
 Most of the time, this can be fixed in the profile.  The profile developer needs to figure out if this is actually a bug in Helios or a profile issue.  If Helios is actually broken, then the profile developer will figure that out, so please start with [[Get Help with Profiles]]
 
-### 5) I am the profile developer and a feature in Helios is broken
+### 5) If you are the profile developer and a feature in Helios is broken:
 
 Head to [[Get Help with Helios Software]]
 
-### 6) I have hit an obvious bug/crash/failure that probably needs a software fix
+### 6) If you have hit an obvious bug/crash/failure that probably needs a software fix:
 
 Head to [[Get Help with Helios Software]]
