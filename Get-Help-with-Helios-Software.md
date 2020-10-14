@@ -29,3 +29,6 @@ If you are not sure if this is a bug, [[Ask derammo]] or another developer.
 
 If you have already followed the instructions in [[Get Help|Get-Help#3-apply-patches-fails-with-an-error-saying-the-patches-dont-fit-this-version-of-dcs-and-to-get-new-ones]], then please [[Ask derammo]].  If the DCS patch was released today or yesterday, the new patches are probably just not available yet.  But please head to derammo's Discord and see if you are the first person to find this.  Thanks!
 
+### 4) If you have technical questions about the Helios software:
+
+Go ahead and [[Ask derammo]].
