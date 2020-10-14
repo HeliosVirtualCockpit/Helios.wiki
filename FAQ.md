@@ -64,3 +64,7 @@ Where you do this exactly depends on the anti virus software you use.  Here are 
 If you previously gave permission to Helios 1.4, you still need to give permission again for Helios 1.6, because the programs are moved to a new location and so the anti virus software does not consider them the same thing.
 
 If you switch anti virus (for example, if you uninstall AVG or something like that, causing Windows to activate its Defender) then you lose all your anti virus configuration, and you will have to give Helios permissions again (all three programs listed above.)   
+
+# I don't see any exported viewports on my second screen (MFDs, RWR, that sort of thing) but everything is configured
+
+If all your status in [[Interface Status]] view of Profile Editor is green check marks, but you still can't see any viewports when you are running a pre-made profile, you likely did not follow the instructions in the [[Interface Status]] view.  If there is a "Recommendation" shown telling you what resolution to set in DCS options, then this means this resolution isn't set already.  As a result, you may not be rendering DCS on your second screen at all, leading to missing viewports.
