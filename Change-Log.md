@@ -1,5 +1,11 @@
 # Full Change Log
 
+# Release 1.6.3309.0 
+
+## Bug Fixes and Resolved Issues
+
+- Control Center crashes on Windows 7 with Aero Desktop disabled [#365](https://github.com/HeliosVirtualCockpit/Helios/issues/365) (BlueFinBima)
+
 # Release 1.6.3308.0 
 
 ## Bug Fixes and Resolved Issues
