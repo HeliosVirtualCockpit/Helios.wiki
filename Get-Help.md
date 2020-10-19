@@ -35,3 +35,8 @@ Head to [[Get Help with Helios Software]]
 ### 6) If you have hit an obvious bug/crash/failure that probably needs a software fix:
 
 Head to [[Get Help with Helios Software]]
+
+### 7) If you need help because you can't figure out how to do something in Helios:
+
+Helios is a community effort.  Please try to research the answer yourself first.  Google and also search this wiki.  Head to the [[Capt Zeen Discord|Get-Help-with-Profiles#capt-zeen]] where most of the users hang out.  Maybe another user can help you along if you have tried everything you can do on your own.  Please always keep in mind that nobody is getting paid from this.   Also keep in mind that Helios is an advanced tool and it is a bit more complicated and difficult to use than basic software.  Set your expectations accordingly.
+
