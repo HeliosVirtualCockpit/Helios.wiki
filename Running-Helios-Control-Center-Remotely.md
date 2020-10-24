@@ -10,12 +10,15 @@ The general principles for how Helios Control Center runs on a second computer a
 * * The next step is to run Helios Profile Editor on the machine where DCS runs and load the profile you intend to run.  
 
 * * Go to the interface page for the aircraft which your profile is using.  On the page for that interface, you will put the IP address found above into the IP Address field.
+
 [[https://github.com/HeliosVirtualCockpit/Pages/blob/master/docs/DCS%20Interface%20Export%20Option.png|DCS Interface Network Setting]]
 
 * * Helios will then warn you that there is a problem because by typing in the new IP address, file *HeliosExport16* no longer matches the configuration.
+
 [[https://github.com/HeliosVirtualCockpit/Pages/blob/master/docs/Network%20Config%201.png|HeliosExport16 Does Not Match Configuration]]
 
 * * Press the settings / cog icon at the top right of the screen and you will be returned to the Interface panel, and this time you will be able to press the *Setup DCS*
+
 [[https://github.com/HeliosVirtualCockpit/Pages/blob/master/docs/SetupDCS.png|Setup DCS]]
 
 * Different monitor configurations
