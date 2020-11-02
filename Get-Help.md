@@ -40,7 +40,7 @@ Head to [[Get Help with Helios Software]]
 
 Helios is a community effort.  Please try to research the answer yourself first.  Google and also search this wiki.  
 
-For all the features that were introduced in Helios 1.6, there are [[videos|Video-Resources-for-Helios]] available that demonstrate how to use them:  
+For all the features that were introduced in Helios 1.6, there are [[videos|Video-Resources-for-Helios]] available that demonstrate how to use them.  
 
 Head to the [[Capt Zeen Discord|Get-Help-with-Profiles#capt-zeen]] where most of the users hang out.  Maybe another user can help you along if you have tried everything you can do on your own.  Please always keep in mind that nobody is getting paid from this.   Also keep in mind that Helios is an advanced tool and it is a bit more complicated and difficult to use than basic software.  Set your expectations accordingly.
 
