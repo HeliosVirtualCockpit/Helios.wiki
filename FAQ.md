@@ -83,6 +83,8 @@ Yes.
 
 They just need to be set to the same DPI, which has to be 100% (96dpi) in the current Helios version.  "DPI" refers to the display scaling value set in windows.  Having different screen resolutions is totally fine. You just have to set them all to 100%.  
 
+![](https://images.idgesg.net/images/article/2018/07/scalingwindows10-100764460-large.jpg)
+
 If you are seeing a performance hit when you add another display, then something else is wrong.   For example, if one of your monitors isn't a real graphics card (like you have a laptop and one of the screens is being drawn by the CPU not a GPU.)
 
 When you use Helios with exported viewports (like MFDs) on another screen, then DCS has to render on that screen also.  Therefore, it needs to be just as fast as your main screen or performance goes to hell.  You can't really use onboard graphics or screens connected over the network and expect DCS to still go fast.  Make sure all the screens you use for DCS and any exported viewports are connected to the same GPU.  Additional Helios screens for panels that don't include view ports can go on any device, they don't really care much about performance.
