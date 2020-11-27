@@ -76,3 +76,13 @@ There is no reason to ever run Helios 1.6 as admin.   If you find one, please fi
 There is a tiny and very carefully reviewed program "HeliosPatching.exe" included in Helios and Helios runs that as an admin when it needs to.  This way, no third party code we don't trust is ever executed as admin.   That's why you get a Windows popup asking you if it is ok for HeliosPatching to write to your machine to edit the DCS files.  This only happens if you installed DCS in the default installation location of "Program Files," because users are not allowed to write those files.  If DCS has been moved or installed else where then Helios detects that it can write those files as the user, to avoid running as admin if possible.
 
 Unfortunately, in the 1.4 time frame, this wasn't solved properly. That's why some old FAQs and lore on the forums still tell you to run as admin.
+
+# Can I use screens of different sizes?
+
+Yes.
+
+They just need to be set to the same DPI, which has to be 100% (96dpi) in the current Helios version.  "DPI" refers to the display scaling value set in windows.  Having different screen resolutions is totally fine. You just have to set them all to 100%.  
+
+If you are seeing a performance hit when you add another display, then something else is wrong.   For example, if one of your monitors isn't a real graphics card (like you have a laptop and one of the screens is being drawn by the CPU not a GPU.)
+
+When you use Helios with exported viewports (like MFDs) on another screen, then DCS has to render on that screen also.  Therefore, it needs to be just as fast as your main screen or performance goes to hell.  You can't really use onboard graphics or screens connected over the network and expect DCS to still go fast.  Make sure all the screens you use for DCS and any exported viewports are connected to the same GPU.  Additional Helios screens for panels that don't include view ports can go on any device, they don't really care much about performance.
