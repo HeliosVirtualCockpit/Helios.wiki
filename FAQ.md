@@ -81,7 +81,9 @@ Unfortunately, in the 1.4 time frame, this wasn't solved properly. That's why so
 
 Yes.
 
-They just need to be set to the same DPI, which has to be 100% (96dpi) in the current Helios version.  "DPI" refers to the display scaling value set in windows.  Having different screen resolutions is totally fine. You just have to set them all to 100%.  
+They just need to be set to the same DPI.  "DPI" refers to the display scaling value set in windows.  Having different screen resolutions is totally fine. You just have to set them all to the same DPI.
+
+In the current Helios version, 100% (96dpi) works best, but you may have success with other values, as long as all displays are set to the same value.    
 
 ![](https://images.idgesg.net/images/article/2018/07/scalingwindows10-100764460-large.jpg)
 
