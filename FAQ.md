@@ -68,3 +68,11 @@ If you switch anti virus (for example, if you uninstall AVG or something like th
 # I don't see any exported viewports on my second screen (MFDs, RWR, that sort of thing) but everything is configured
 
 If your status in [[Interface Status]] view of Profile Editor is all green check marks, but you still can't see any viewports when you are running a pre-made profile, you likely did not follow the instructions in the [[Interface Status]] view.  If there is a "Recommendation" shown telling you what resolution to set in DCS options, then this means this resolution isn't set already.  As a result, you may not be rendering DCS on your second screen at all, leading to missing viewports.  Set the recommended resolution in DCS.
+
+# Should I run Helios as admin?
+
+There is no reason to ever run Helios 1.6 as admin.   If you find one, please file a bug to let us know.
+
+There is a tiny and very carefully reviewed program "HeliosPatching.exe" included in Helios and Helios runs that as an admin when it needs to.  This way, no third party code we don't trust is ever executed as admin.   That's why you get a Windows popup asking you if it is ok for HeliosPatching to write to your machine to edit the DCS files.  This only happens if you installed DCS in the default installation location of "Program Files," because users are not allowed to write those files.  If DCS has been moved or installed else where then Helios detects that it can write those files as the user, to avoid running as admin if possible.
+
+Unfortunately, in the 1.4 time frame, this wasn't solved properly. That's why some old FAQs and lore on the forums still tell you to run as admin.
