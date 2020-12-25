@@ -1,5 +1,133 @@
 # Full Change Log
 
+# Release 1.6.3424.0
+
+## DCS export script using non blocking receive
+    
+This will reduce the DCS FPS impact of using Helios, in some cases dramatically.  Thanks to Helios user @charlestytler for the code change suggestion.
+
+## Various Fixes not filed as Issues:
+      
+- Support for P-51D-30-NA (derammo)
+- Added Inlet Icing BMS 4.35 (wheelchock)
+- Added FLCS channel lamps indicatios BMS 4.35 (wheelchock)
+- Added Gear Handle solenoid status BMS 4.35 (wheelchock)
+      
+## Bug Fixes and Resolved Issues
+
+- FPS limiting from processInput() [#373](https://github.com/HeliosVirtualCockpit/Helios/issues/373) (derammo)
+- Incorrect Glideslope and Localizer Bar Values [#380](https://github.com/HeliosVirtualCockpit/Helios/issues/380) (wheelchock)
+
+# Release 1.6.3423.0
+
+## A-10C II Support (BlueFinBima and team)
+
+- Support for DCS A-10C II interface natively in Helios (BlueFinBima, derammo)
+- A-10C II Cockpit Controls: Scorpion HMCS Control Panel (BlueFinBima)
+- A-10C II Simulator Viewports and Patches (derammo)
+
+## A-10C (I and II) Native Controls (BlueFinBima)
+
+Several cockpit controls are now provided as Helios native controls.  This means they can be used in profiles without requiring a rendered viewport from DCS.  This release includes the following controls:
+
+- CMSC
+- CMSP
+- Digital Clock
+- UHF Radio
+- UHF Repeater 
+
+## Profile Editor: Layers Panel (derammo)
+
+Improvements were made to the Layers Panel in Profile Editor.  You can now select multiple layers in two ways:
+
+- ctrl-click to select/deselect an additional layer
+- click one layer and then shift-click another layer to select a range of layers
+
+You can apply any of these new actions that are represented by new icons shown directly on the Layers panel:
+
+- move all selected items up without having to select editor
+- move all selected items down without having to select editor
+- move all selected items all the way up to the top
+- move all selected items all the way down
+- toggle hide/show for all selected item
+- toggle lock for all selected items
+- toggle snap target on/off for all selected items
+- lock all items (no selection required)
+- unlock all items (no selection required)
+
+## Profile Editor Defaults (derammo)
+
+Please review the options below carefully.  Some of the defaults for newly created items in Profile Editor have been changed.  This will not affect existing items in existing profiles.
+
+Profile Editor now has a Tools | Options menu item, where some behaviors of the editor can be configured.  The initially available options include:
+
+- bindings cascade triggers by default (changed to default disabled, opposite of previous Profile Editor behavior)
+- secondary monitors filled in by default (changed to default disabled, opposite of previous Profile Editor behavior)
+- all monitors in new profile set to always on top (default is enabled as before)
+
+## Timer Panel  (wheelchock)
+
+There is a new "Timer Panel" control in the "Panels" toolbox that can be configured to automatically close/hide a configurable number of seconds after it is opened.
+This allows for implementation of side panels that automatically go away if they are not used for a few seconds.
+      
+## Customized Composite Control Backgrounds (derammo)
+
+Many of the complex controls provided by Helios can now be "skinned."   For example, you can use the built-in F/A-18C UFC but change its background image to something that more closely matches you cockpit design.  You can also remove the background image entirely if you just want the buttons for cockpit builds.
+      
+## Helios private fonts (derammo)
+
+Helios no longer installs its fonts into the Windows system fonts.  You might have noticed the UFC and similar fonts were listed in your Windows fonts, to be used in word processing programs and the like.  These are now accessed directly from Helios' installation directory without installing them system-wide.
+
+> Technical Detail: All fonts located in Helios\Fonts are loaded and used ahead of installed system fonts.
+    
+## Control Router Improvements (derammo)
+
+The Control Router interface can now optionally deliver pulses directly to rotary switches so that input devices with detents can be mapped to rotary switch detents.  In other words, if an input device delivers one "pulse" it can move a rotary switch exactly by one detent, regardless of the angles involved.
+
+## Calibration Filter Control (derammo)
+
+This control is a utility object for profile developers located in the "Miscellaneous" toolbox.  It is not shown in the cockpit at run time.  It contains a calibration curve that can be configured in the Profile Editor, and it translates its input to an output using that curve.  It can be used to translate a numeric input value from an interface (or any other source) to an output value and optionally assign a unit.
+
+For example, if you have a raw value from the simulator available somewhere and it has the values 0 .. 1.0, but you know it really reprsents knots in some other range, you can translate these values using a "Calibration Filter" control.  You would assign the unit of "knots" and create calibration points to map a few values in the input range to the correct amount of knots they represent.  
+
+Then the output of the control will interpolate between these mappings and give you the actual "knots" value you can use in an IAS control.
+
+## Helios Developer Tools Improvements (derammo)
+
+Helios Profile Developers with access to private builds now have access to additional tools, including detection of bindings "feedback" and elimination thereof.  These tools should increase the quality of released profiles.   
+
+## Various fixes not filed as Issues:
+- added BMS IFF Backup digits for M1/M3 (wheelchock)
+- fixed illegal format strings for DCS A-10C controls (these probably did not cause any errors)
+ (derammo)
+    - Canopy Jettison Lever Unlock Button
+    - Canopy jettison lever
+- fixed illegal format for DCS A-10C TACAN channel arg 266 (derammo)      
+
+## Bug Fixes and Resolved Issues
+
+- Add Tools Options dialog [#370](https://github.com/HeliosVirtualCockpit/Helios/issues/370) (derammo)
+- Hornet UFC Doesn't display "ERROR" [#369](https://github.com/HeliosVirtualCockpit/Helios/issues/369) (BlueFinBima)
+- Auto close panels [#367](https://github.com/HeliosVirtualCockpit/Helios/issues/367) (wheelchock)
+- Adding a border to a rectangle fill corrupts the profile [#364](https://github.com/HeliosVirtualCockpit/Helios/issues/364) (derammo)
+- DCS Generic interface allows incorrect attached module file name [#363](https://github.com/HeliosVirtualCockpit/Helios/issues/363) (derammo)
+- Installation Mode is not a dialog that can be restored from layout [#362](https://github.com/HeliosVirtualCockpit/Helios/issues/362) (derammo)
+- editing monitors info in profile XML by hand can crash monitor setup [#360](https://github.com/HeliosVirtualCockpit/Helios/issues/360) (derammo)
+- incorrect message (Lua related) in binding type warning [#359](https://github.com/HeliosVirtualCockpit/Helios/issues/359) (derammo)
+- PE - Unhandled Error When Saving profile to an existing file 1.6.3405.3 [#355](https://github.com/HeliosVirtualCockpit/Helios/issues/355) (derammo)
+- AV-8B 3-Way Toggles not changing position in Control Center when changed in DCS [#354](https://github.com/HeliosVirtualCockpit/Helios/issues/354) (BlueFinBima)
+- IFEI Nozzle Position Needles for F/A-18C Hornet do not function [#349](https://github.com/HeliosVirtualCockpit/Helios/issues/349) (BlueFinBima)
+- DCS Monitor Setup combined monitor setup file now named based on Helios documents folder [#348](https://github.com/HeliosVirtualCockpit/Helios/issues/348) (derammo)
+
+    If Helios Profile Editor and Control Center are run with --documents AnotherName to use an alternate documents folder, the combined monitor setup is also renamed, in this case to AnotherName.lua instead of Helios.lua
+
+- Falcon HSI: course deviation value is wrong [#347](https://github.com/HeliosVirtualCockpit/Helios/issues/347) (wheelchock)
+
+    Thanks to user @ertiyu for helping figure this one out. The course needle now behaves as expected in relation to BMS HSI
+
+- F/A-18C UFC Option Cueing showing incorrect characters [#346](https://github.com/HeliosVirtualCockpit/Helios/issues/346) (BlueFinBima)
+- Falcon BMS interface fails to initialize if BMS is not found [#345](https://github.com/HeliosVirtualCockpit/Helios/issues/345) (wheelchock)
+
 # Release 1.6.3309.0 
 
 ## Bug Fixes and Resolved Issues
