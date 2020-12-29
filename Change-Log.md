@@ -1,5 +1,11 @@
 # Full Change Log
 
+# Release 1.6.3425.0 
+
+## Bug Fixes and Resolved Issues
+
+- new Layers Panel icons take focus away from editor [#387](https://github.com/HeliosVirtualCockpit/Helios/issues/387) (derammo)
+
 # Release 1.6.3424.0
 
 ## DCS export script using non blocking receive
