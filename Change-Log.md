@@ -1,5 +1,12 @@
 # Full Change Log
 
+# Release 1.6.3426.4 
+
+##  Bug Fixes and Resolved Issues
+
+- Helios Control Center background [#392](https://github.com/HeliosVirtualCockpit/Helios/issues/392) (derammo)
+- Helios Control Center does not successfully "Start Minimized"  [#368](https://github.com/HeliosVirtualCockpit/Helios/issues/368) (derammo)
+
 # Release 1.6.3425.0 
 
 ## Bug Fixes and Resolved Issues
