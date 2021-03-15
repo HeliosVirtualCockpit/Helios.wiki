@@ -8,7 +8,8 @@ current donations link available.
 Version 1.6 was created mainly by derammo, who also provided fixes and features for 1.4 before 
 we retired that project.
 
-* donations: https://paypal.me/derammo  
+* donations: https://paypal.me/derammo
+* donations: https://paypal.me/wheelchock  
 * patronage: https://patreon.com/derammo  
 * charity: http://childsplaycharity.org
 
