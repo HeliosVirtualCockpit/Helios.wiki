@@ -1,5 +1,22 @@
 # Full Change Log
 
+# Release 1.6.3504.1 
+
+* Added binding to CustomTape gauge to refresh the tape image when set to true. Fixes issue #396 (wheelchock)
+* Fixed startup size issues with dialogs in Control Center (derammo)
+* dev tools: Fixed a bug that caused simulated monitors to retain configuration changes and propagate to other profiles (derammo)
+* dev tools:  Simulate monitor layout stored in current profile. This can be used to reset profiles to a reference configrations. (derammo)
+* Fixed conditional bindings no longer mistaken for binding loops (derammo)
+
+## BMS Interface
+* Text on trim AddValues were wrong (wheelchock)
+* RWR under Falcon Simulator not displaying all contacts #404 (wheelchock)
+* Added Interface check to report missing Falcon BMS key file callbacks in existing bindings #225 (wheelchock)
+* Changed Falcon Interface Editor - No longer will we set the File Picker Dialog to the Existing KeyFileName.
+* Added function to parse the Falcon Version number in the profile to a proper Version object (for future use)
+* Added support for Multiple BMS Versions in Falcon Interface. Newest Falcon Version should be the first item in the Version selection ComboBox rather than the last. (wheelchock)
+* Removed OpenFalcon and AlliedForces Interfaces
+
 # Release 1.6.3426.4 
 
 ##  Bug Fixes and Resolved Issues
