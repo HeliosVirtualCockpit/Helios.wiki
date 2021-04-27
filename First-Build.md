@@ -56,6 +56,6 @@ The following build configurations are valid:
 
 See [[Build Configurations]] for more details.
 
-The installers are build as part of the Solution, but not completely.  The IDE will always build an installer for the default development version (currently 1.6.1000.0) and will not execute the post-build script to adjust the installer. The actual version number and other changes are only done by the [[command line build|Building a Release]].
+The installers are built as part of the Solution, but not completely.  The IDE will always build an installer for the default development version (currently 1.6.1000.0) and will not execute the post-build script to adjust the installer. The actual version number and other changes are only done by the [[command line build|Building a Release]].
 
 At the same time, the installers must not be permanently removed from the solution file, because they require access to the solution to find the other projects from which they take the output and content files.
