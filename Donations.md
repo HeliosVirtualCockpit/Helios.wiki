@@ -9,9 +9,12 @@ Version 1.6 was created mainly by derammo, who also provided fixes and features 
 we retired that project.
 
 * donations: https://paypal.me/derammo
-* donations: https://paypal.me/wheelchock  
 * patronage: https://patreon.com/derammo  
 * charity: http://childsplaycharity.org
+
+Version 1.6 BMS support is primarily developed by wheelchock.
+
+* donations: https://paypal.me/wheelchock  
 
 All the beautiful profiles and some of the code in Helios were created by Capt Zeen.  His donations link is on his own site http://captzeen.com
  
