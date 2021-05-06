@@ -4,6 +4,8 @@ For background, see https://sushihangover.github.io/nuget-and-msbuild-targets/
 
 In practice, you may find that Visual Studio does not copy the native libraries to the build output on the first try, so nothing with native binaries will run correctly.  This problem was previously observed with the Lua53.dll in various cases.  
 
+Please note that the Helios solution files include projects for the installers.  You don't need to build the installers to run the product from the IDE or command line, but if you want to build them, then you need to install the optional support for projects of this type (see [[Building a Release]]).   If you choose not to install this support into Visual Studio, then you will get error messages the first time you open the solution, because the installer projects will be of an unsupported type.  You can just ignore these messages and keep the installer projects unloaded from then on.
+
 ## Case 1: Using nuget.exe from the command line:
 Note: you can get command line NuGet here: https://www.nuget.org/downloads
 
