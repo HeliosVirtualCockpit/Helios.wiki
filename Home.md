@@ -2,7 +2,7 @@
 
 Helios is a Virtual Cockpit Simulator primarily for use with DCS and BMS.
 
-This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[BMS]]. This repository is for core and module developers use.  Some of the information is useful for users as well, but this is not a product manual.
+This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[Falcon BMS|BMS]]. This repository is for core and module developers use.  Some of the information is useful for users as well, but this is not a product manual.
 
 Downloads of releases for end users are located at https://github.com/HeliosVirtualCockpit/Helios/releases
 and user documentation is currently very limited.  There are some pages in this wiki that are created in response to user questions, but there is no entirely up to date user information available here.  The user manual is mostly updated to Version 1.4 and is available as a PDF in the Docs folder of the installation directory where you chose to install Helios.  If your Helios installation is missing this file, you can get the latest version of it from its [GitHub location.](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Docs/Helios%20Release%201.4%20Users%20Guide.pdf)
