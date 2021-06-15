@@ -1,0 +1,1 @@
+Falcon Simulator [[Control]]'s are specifically written controls that interface with Falcon BMS Shared Memory. Currently the only control in this category is the RWR which is based on an F-16 Block 50/52 RWR.
