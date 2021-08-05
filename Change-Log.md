@@ -1,5 +1,46 @@
 # Full Change Log
 
+# Release 1.6.3603.0 
+
+## General Features and Changes
+
+- Addded Fuel Detotalizer Switch to the DCS M-2000C Fuel Panel (norsetto)
+- Removed buttons from DCS M-2000C interface that are no longer present in the simulation (norsetto)
+- Added VTB Panel for M-2000C, both as gauge and DCS interface (norsetto)
+- A-10C IAS gauge now has working airspeed limit needle (talbotmcinnis)
+- Added A-10C IAS limiting speed in knots to interface (derammo)
+- Tuning of A-10C IAS curves both for interface and the native IAS gauge (derammo)
+- Implemented text resizing for RotarySwitch and PushButton (#230) (derammo)
+- Control Router additional bindable status and pulse mode enhancements (derammo)
+- Added support for reloading CustomTape images (wheelchock)
+
+## BMS Interface
+
+- Added RTT Client configuration and control from Helios (wheelchock, derammo)
+- Added MapControl and MapViewer to provide moving maps, waypoints and pre-planned threats (linknet)
+- Added TheaterName (wheelchock)
+- Added NavPoints to Falcon Interface (wheelchock)
+
+## Bug Fixes and Resolved Issues
+
+- Simulator Viewport was not invalidating the config if the patches flag or viewport name changed [unreported] (derammo)
+- Improve failed patch installation reporting [#432](https://github.com/HeliosVirtualCockpit/Helios/issues/432) (derammo)
+- "DCS Vehicles" options for F14A [#429](https://github.com/HeliosVirtualCockpit/Helios/issues/429) (derammo)
+- Helios should handle failure to parse autoupdate.cfg  [#428](https://github.com/HeliosVirtualCockpit/Helios/issues/428) (derammo)
+- Force Falcon BMS to use Helios profile key file [#425](https://github.com/HeliosVirtualCockpit/Helios/issues/425) (wheelchock)
+- DCS Monitor Setup should check for full screen option [#421](https://github.com/HeliosVirtualCockpit/Helios/issues/421) (derammo)
+- Resolution is coming up with incorrect values [#420](https://github.com/HeliosVirtualCockpit/Helios/issues/420) (derammo)
+- A-10C-HSI: red flags for From/To and Course not available [#410](https://github.com/HeliosVirtualCockpit/Helios/issues/410) (wheelchock)
+- Adding interface location causing crash [#409](https://github.com/HeliosVirtualCockpit/Helios/issues/409) (derammo)
+- FC2 backward compatibility [#378](https://github.com/HeliosVirtualCockpit/Helios/issues/378) (derammo)
+- Preflight Check fails to detect viewports for current profile not in monitor setup [#344](https://github.com/HeliosVirtualCockpit/Helios/issues/344) (derammo)
+- Profile Editor could do a better job at displaying other controls being bound [#321](https://github.com/HeliosVirtualCockpit/Helios/issues/321) (derammo)
+- Windows scaling tactile control issue [#287](https://github.com/HeliosVirtualCockpit/Helios/issues/287) (derammo)
+- simulator viewport extents do not work inside panels [#283](https://github.com/HeliosVirtualCockpit/Helios/issues/283) (derammo)
+- internal: remove Dispatcher from HeliosProfile [#258](https://github.com/HeliosVirtualCockpit/Helios/issues/258) (derammo)
+- internal: eliminate profile writing thread [#252](https://github.com/HeliosVirtualCockpit/Helios/issues/252) (derammo)
+- Font sizes not adjusted by reset monitors [#230](https://github.com/HeliosVirtualCockpit/Helios/issues/230) (derammo)
+
 # Release 1.6.3504.1 
 
 * Added binding to CustomTape gauge to refresh the tape image when set to true. Fixes issue #396 (wheelchock)
