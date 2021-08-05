@@ -4,22 +4,25 @@
 
 ## General Features and Changes
 
-- Addded Fuel Detotalizer Switch to the DCS M-2000C Fuel Panel (norsetto)
-- Removed buttons from DCS M-2000C interface that are no longer present in the simulation (norsetto)
 - Added VTB Panel for M-2000C, both as gauge and DCS interface (norsetto)
+- Addded Fuel Detotalizer Switch to the M-2000C Fuel Panel (norsetto)
 - A-10C IAS gauge now has working airspeed limit needle (talbotmcinnis)
-- Added A-10C IAS limiting speed in knots to interface (derammo)
-- Tuning of A-10C IAS curves both for interface and the native IAS gauge (derammo)
+- Tuning of A-10C IAS curves both for native IAS gauge and DCS interface (derammo)
 - Implemented text resizing for RotarySwitch and PushButton (#230) (derammo)
 - Control Router additional bindable status and pulse mode enhancements (derammo)
 - Added support for reloading CustomTape images (wheelchock)
+
+## DCS Interface
+
+- Removed buttons from DCS M-2000C interface that are no longer present in the simulation (norsetto)
+- Added A-10C IAS limiting speed in knots to interface (derammo)
 
 ## BMS Interface
 
 - Added RTT Client configuration and control from Helios (wheelchock, derammo)
 - Added MapControl and MapViewer to provide moving maps, waypoints and pre-planned threats (linknet)
 - Added TheaterName (wheelchock)
-- Added NavPoints to Falcon Interface (wheelchock)
+- Added NavPoints to Falcon Interface in support of MapControl (wheelchock)
 
 ## Bug Fixes and Resolved Issues
 
