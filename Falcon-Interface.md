@@ -33,21 +33,21 @@ Use a simple grid pattern for the RWR RTT viewport.
 ### Frames Per Second
 How often should the client poll the RTT area to check for changes? The higher the value, the more GPU/CPU load you generate. Note that this value does NOT affect the smoothness of the display animations. The display can not draw more frames than BMS is currently exporting to RTT (which by default is BMS FPS / 2). This setting is only available when Networked is disabled
 
-### Process Control
-## Allow
+## Process Control
+### Allow
 This is a Helios global setting that must be checked the first time the profile user wants to use a profile that has RTT Enabled defined within it.
 
-## Start RTT Client Automatically
+### Start RTT Client Automatically
 Start the RTT Client automatically when the Helios profile starts.
 
-## Stop RTT Client Automatically
+### Stop RTT Client Automatically
 Stop the RTT Client automatically when the Helios profile stops.
 
-### Network Configuration Options
-## IP Address
+## Network Configuration Options
+### IP Address
 The IP Address of the remote RTT server.
 
-## Port
+### Port
 The remote port of the RTT server.
 
 ## Shared Memory Mirroring
