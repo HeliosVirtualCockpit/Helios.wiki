@@ -15,3 +15,5 @@ To configure an interface, you can navigate directly to its editor by clicking o
 The Interface Status view will by default be displayed automatically if any interfaces in the profile report warnings.  This behavior can be changed by configuring the "Show this View" pull down on the right side of this view.
 
 The detail level displayed can likewise be configured by the "Filter Details" options also located on the right side of this view.
+
+This view also includes a button to [[share|Status Report Sharing]] this report, via the clipboard or as a bug.
