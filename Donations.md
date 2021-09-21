@@ -9,7 +9,6 @@ Version 1.6 was created mainly by derammo, who also provided fixes and features 
 we retired that project.
 
 * donations: https://paypal.me/derammo
-* patronage: https://patreon.com/derammo  
 * charity: http://childsplaycharity.org
 
 Version 1.6 BMS support is primarily developed by wheelchock.
