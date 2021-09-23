@@ -17,18 +17,14 @@ Click the "Share Details" button and select "File a Bug."  Follow the instructio
 ##### 1c) If there is a "Share Details" button and the message says Helios was unable to do something or some operation failed, but no exception is mentioned:
 
 - Read the message.  Usually there is a "Recommendation" attached that tells you what to do.
-- If the instructions are insufficient or impossible to follow, then you can [[Ask derammo]].
+- If the instructions are insufficient or impossible to follow, then you can ask on Discord.
 
 ### 2) If there is no error message but Helios is malfunctioning:
 
 If you are confident this is an obvious bug, go ahead and open your Helios Profile Editor [[Interface Status]] view and follow the instructions to  [[File a Bug|Status-Report-Sharing#file-a-bug]].
 
-If you are not sure if this is a bug, [[Ask derammo]] or another developer.
+If you are not sure if this is a bug, ask on Discord.
 
 ### 3) If you updated DCS and the patches are failing:
 
-If you have already followed the instructions in [[Get Help|Get-Help#3-apply-patches-fails-with-an-error-saying-the-patches-dont-fit-this-version-of-dcs-and-to-get-new-ones]], then please [[Ask derammo]].  If the DCS patch was released today or yesterday, the new patches are probably just not available yet.  But please head to derammo's Discord and see if you are the first person to find this.  Thanks!
-
-### 4) If you have technical questions about the Helios software:
-
-Go ahead and [[Ask derammo]].
+If you have already followed the instructions in [[Get Help|Get-Help#3-apply-patches-fails-with-an-error-saying-the-patches-dont-fit-this-version-of-dcs-and-to-get-new-ones]], then please ask on Discord.  If the DCS patch was released today or yesterday, the new patches are probably just not available yet.  
