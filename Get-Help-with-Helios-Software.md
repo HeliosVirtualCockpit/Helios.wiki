@@ -1,6 +1,8 @@
 Helios isn't paid commercial software.  So there isn't a support organization standing by in a call center to help you 😄 
 
-However, there are some resources you can use if you have found a problem with Helios.  Please work through the following list and find a section that applies to your situation:
+However, there are some resources you can use if you have found a problem with Helios.  Helios users and developers hang out on [Capt Zeen's Profile Support Discord](https://discord.gg/S63KqxC).
+
+Please work through the following list and find a section that applies to your situation:
 
 ### 1) If there is an error message being shown on the screen:
 
