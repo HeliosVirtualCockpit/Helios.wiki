@@ -1,3 +1,46 @@
+Helios 1.6.5100.0 
+
+# Release 1.6.5100.0 
+## User Notes 
+This release contains some minor updates to Helios, DCS, and the Falcon plugin.
+
+## Developer Notes 
+
+### Helios Panels Updates
+* Fix for interactions on template based panels - by linknetx
+* Fixes issue #334 The mouse click crosses the panel images. A control beneath the panel could possibly be invoked even though it was covered by the panel above it. - by linknetx
+
+### Helios Viewports Updates
+* Fixed issue #446 where a viewport could be masked by the monitor if it utillized a fill background - by wheelchock
+
+### Profile Editor Updates
+* Added Profile Explorer Toolbar with Branch Expand/Collapse and Item Open Buttons - by linknetx
+* Added double mouse click to Add Interface dialog box - by wheelchock
+* Added patches for DCS version 2.7.6.13436 - by Matt Cahill
+
+### Falcon BMS Updates
+* Added Falcon HUD Transparency and Texture Refresh Rate Improvement - by linknetx
+* Falcon Interface fix reset behaviour plus add Current Theater update timer. - by linknetx    
+
+### Added Control Features
+* Added Memory Wire control. This is essentially a piece of wire with memory, simply sends any value on its input side to its output side and on a resend request sends any last values entered on its input side to its output side. - by linknetx
+* ImageTranslucent Control - Added Allow Interaction with underlying controls. This allows a user to click through to a control beneath the ImageTranslucent control. - by linknetx / wheelchock
+    
+    **Usecase:** Since the ImageTranslucent control has an opacity binding it can be tied to a rotary control and the opacity can be dialed up or down to reduce brightness of a monitor during night ops and still allow the user to click through to controls beneath the Image Translucent control
+    
+### Helios Core Updates
+* Fix for image caching to reload images if changed externally - by linknetx
+* implemented keyboard input via DirectX DirectInput. Adds modifier key usage without having to know or write lua code. - by derammo
+* Interface History is now included in notes - by derammo
+* Added quoting in project files to allow building from paths with spaces. - by Byron Roosa
+* Added HUD viewports for existing modules - by Matt Cahill
+* Moveed template definitions to versioned file - by Matt Cahill
+
+### F/A-18 Updates
+* manually fixed F18 HUD patch, had wrong line endings - by derammo
+* fixed up templates generator. Now picks up viewports that only appear in versioned files - by derammo
+* bring FA-18 templates up to date - by Matt Cahill
+
 # Full Change Log
 
 # Release 1.6.5013.0 
