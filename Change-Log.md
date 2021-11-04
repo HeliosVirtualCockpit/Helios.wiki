@@ -41,8 +41,6 @@ This release contains some minor updates to Helios, DCS, and the Falcon plugin.
 * fixed up templates generator. Now picks up viewports that only appear in versioned files - by derammo
 * bring FA-18 templates up to date - by Matt Cahill
 
-# Full Change Log
-
 # Release 1.6.5013.0 
 
 ## Summary
