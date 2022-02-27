@@ -1,4 +1,9 @@
-Helios 1.6.5100.0 
+# Release 1.6.5102.0 
+## Summary
+This release provides latest viewport patches for DCS
+ 
+Updated viewport patches compatible with DCS 2.7.10.19473 - derammo
+Includes restoration of F/A-18C readability patches missing in previous patch cluster for 2.7 - derammo
 
 # Release 1.6.5100.0 
 ## User Notes 
