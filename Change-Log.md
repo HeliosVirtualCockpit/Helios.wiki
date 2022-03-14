@@ -1,3 +1,21 @@
+# Release 1.6.5200.1 
+## User Notes 
+This release is specific to Falcon BMS that includes some nice toys to make life a bit easier for the Falcon BMS community that use and support Helios.
+
+## Gauges Added
+ADI, Airspeed, Altimeter, AOA, Clock, EHSI, EPU, FTIT, Fuel, Fuel Flow, Hydraulic Pressure, Nozzle, Oil Pressure, RPM, Standby ADI, VVI
+### Features
+- Input auto binding from Falcon BMS to drive the needles and drums. No work is needed set them up, just put them in your profile and they just work. 
+- Back lighting, When the console lights enabled in game the gauges will also change to match the gauge illumination
+
+## Controls Added
+ICP, MFDs
+#### Note: The controls still require manual binding of the output bindings but that is all you have to do
+### Feature
+- Back lighting, When the console lights enabled in game the gauges will also change to match the gauge illumination
+
+A big thanks goes out to linknetx for 80% of the codework that went into this effort and the willingness to tackle it.
+
 # Release 1.6.5102.0 
 ## Summary
 This release provides latest viewport patches for DCS
