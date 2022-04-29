@@ -22,7 +22,7 @@ Functions are still written in C# code.  The JSON file just instantiates these f
 
 A dedicated C# class still exists, so it is still possible to create a custom UI by overriding the interface editor.
 
-However, since all the functions are instantiated from JSON, fixes to the interface can be made in the field by power users and without recompilation.  It is also possible to instantiate some functions from code and some from JSON, if not all functions can be represented by JSON.
+However, since all the functions are instantiated from JSON, fixes to the interface can be made in the field by power users and without recompilation.  It is also possible to instantiate some functions from code and some from JSON, if not all functions can be represented by JSON.  The intention of this functionality was that a Helios profile in a .helios16 archive could contain its own interface definition JSON.   This would ensure that the profile is always run with the same exact interface definition against which it was developed and tested.
 
 In order to convert an interface in Style 1 to Style 2, run ```ProfileEditor.exe``` with the -g switch and it will write JSON equivalent to the current C# code.  Then you can delete the C# code and replace it with a call to ```LoadFunctionsFromJson```.  Then you check the JSON into the [interfaces repo](https://github.com/HeliosVirtualCockpit/HeliosInterfaces).
 
