@@ -1,0 +1,39 @@
+# Network Functions
+
+All DCS interfaces are collections of network functions.  These are instances of descendants of the ```DCSFunction``` class that implement a particular set of { device ID, function ID/argument } pairs and some set of { device ID, command ID, command argument }.  There are many existing generic classes that implement normal use cases like "a button implemented by sending and receiving 0 and 1" and so on.  You can find many of these classes here:
+
+[[https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/FunctionsClassDiagram.png]]
+
+# DCS Interface Implementations
+
+There are currently 3 types of DCS interfaces in Helios:
+
+## Style 1: Native-only C# interface
+
+In this interface implementation style, all functionality is written in C#, just like the original Helios interface (A-10C) and many other interfaces created before JSON capabilities were added.   
+
+All network functions are written in code and instantiated in a C# class that inherits from ```DCSInterface```.  Because a specific C# class exists for such an interface, it can optionally have a customized UI by specifying something other than the generic ```DCSInterfaceEditor``` as its editor in the ```HeliosInterfaceAttribute``` decoration.
+
+## Style 2: Native C# interface with JSON
+
+In this style, the large function in the interface class that instantiates all the functions is replaced with a load from a JSON file.  For an example, see [the F/A-18C interface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/FA18C/FA18CInterface.cs)
+
+Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 did.
+
+A dedicated C# class still exists, so it is still possible to create a custom UI by overriding the interface editor.
+
+However, since all the functions are instantiated from JSON, fixes to the interface can be made in the field by power users and without recompilation.  It is also possible to instantiate some functions from code and some from JSON, if not all functions can be represented by JSON.
+
+In order to convert an interface in Style 1 to Style 2, run ```ProfileEditor.exe``` with the -g switch and it will write JSON equivalent to the current C# code.  Then you can delete the C# code and replace it with a call to ```LoadFunctionsFromJson```.  Then you check the JSON into the [interfaces repo](https://github.com/HeliosVirtualCockpit/HeliosInterfaces).
+
+Interface files for Style 2 are hif.json files of type ```Existing``` as seen [here](https://github.com/HeliosVirtualCockpit/HeliosInterfaces/blob/ec8a7c56e358dc7db0540b4fb5baaf4bfdfa25b6/Helios.FA18C.hif.json#L5).
+
+## Style 3: SoftInterface using only JSON
+
+Interfaces can also be created using only JSON. These consist only of a hif.json file of type ```DCS```.  On startup, Helios enumerates all such files and creates interfaces from them.  Custom lua is also loaded from associated hif.lua files, if any.   
+
+Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 and Style 2 did.
+
+Because there is no custom C# class, it is not currently possible to provide a customized UI for interfaces of this type.  They all use the same class [SoftInterface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/Soft/SoftInterface.cs) and its associated interface editor.
+
+If, during a transition period, interfaces for the same aircraft exist in JSON form and in native form, they should be named differently.  They will be shown in the same list in the "Add Interface..." dialog.  Longer term, only the more accurate interface should be retained.
