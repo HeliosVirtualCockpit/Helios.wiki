@@ -9,6 +9,7 @@ Concepts relevant to Helios Developers include:
 - [[Helios Profile]]s
 - [[Helios Monitor]]s
 - [[Helios Interface]]s
+- [[Developing DCS Interface]]s
 - [[Helios Plugin]]s
 - [[Helios Control]]s
 - [[Status Report Items]]
