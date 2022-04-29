@@ -16,7 +16,7 @@ All network functions are written in code and instantiated in a C# class that in
 
 ## Style 2: Native C# interface with JSON
 
-In this style, the large function in the interface class that instantiates all the functions is replaced with a load from a JSON file.  For an example, see [the F/A-18C interface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/FA18C/FA18CInterface.cs)
+In this style, the large function in the interface class that instantiates all the functions is replaced with a load from a JSON file.  For an example, see [the F/A-18C interface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/FA18C/FA18CInterface.cs).  At the time of this writing, the F/A-18C interface still also contains the C# code, but it isn't used if the JSON file is found.  This is a transitional state, as the team had to decided to switch all interfaces over to JSON at the time.
 
 Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 did.
 
