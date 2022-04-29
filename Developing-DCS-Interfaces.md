@@ -18,7 +18,7 @@ All network functions are written in code and instantiated in a C# class that in
 
 In this style, the large function in the interface class that instantiates all the functions is replaced with a load from a JSON file.  For an example, see [the F/A-18C interface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/FA18C/FA18CInterface.cs).  At the time of this writing, the F/A-18C interface still also contains the C# code, but it isn't used if the JSON file is found.  This is a transitional state, as the team had to decided to switch all interfaces over to JSON at the time.
 
-Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 did.  In order to support both the legacy code style of C# constructor calls with a bunch of parameters (instead of property initializers) and also make the classes serializable.  The code in these functions is written in a very specific and somewhat ugly style.  Take extreme care to follow the pattern to preserve the dual use as long as there are still Style 1 interfaces in Helios.
+Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 did.  In order to support both the legacy code style of C# constructor calls with a bunch of parameters (instead of property initializers) and also make the classes serializable, the code in these functions is written in a very specific and ugly style.  Take extreme care to follow the pattern to preserve the dual use as long as there are still Style 1 interfaces in Helios.
 
 A dedicated C# class still exists, so it is still possible to create a custom UI by overriding the interface editor.
 
