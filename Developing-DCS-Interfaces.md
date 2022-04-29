@@ -30,7 +30,7 @@ Interface files for Style 2 are hif.json files of type ```Existing``` as seen [h
 
 ## Style 3: SoftInterface using only JSON
 
-Interfaces can also be created using only JSON. These consist only of a hif.json file of type ```DCS```.  On startup, Helios enumerates all such files and creates interfaces from them.  Custom lua is also loaded from associated hif.lua files, if any.   
+Interfaces can also be created using only JSON. These consist only of a hif.json file of type ```DCS```.  On startup, Helios enumerates all such files and creates interfaces from them.  Custom export Lua is also loaded from associated hif.lua files, if any.   
 
 Functions are still written in C# code.  The JSON file just instantiates these functions with parameters, just like the code in Style 1 and Style 2 did.
 
