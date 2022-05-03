@@ -37,3 +37,17 @@ Functions are still written in C# code.  The JSON file just instantiates these f
 Because there is no custom C# class, it is not currently possible to provide a customized UI for interfaces of this type.  They all use the same class [SoftInterface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/Soft/SoftInterface.cs) and its associated interface editor.
 
 If, during a transition period, interfaces for the same aircraft exist in JSON form and in native form, they should be named differently.  They will be shown in the same list in the "Add Interface..." dialog.  Longer term, only the more accurate interface should be retained.
+
+## Style 4: GenericInterface with Lua on both sides
+
+Before the JSON interface functionality existed, there was no way to create an interface for new DCS aircraft without writing C# code and waiting for a Helios release to make it available.  Specifically, CaptZeen was always ahead of Helios development, creating profiles for aircraft without any support from Helios coders.  To solve this problem, the [GenericInterface](https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/DCS/Generic/GenericInterface.cs) was added to Helios.  This interface has a large bank of network functions of various types, with generic names.  
+
+To implement an interface for a new aircraft, an export Lua file is written by hand, sending and receiving all the various codes of the aircraft as these generic arguments.  The developer needs to keep a database or spreadsheet to record the mappings of which generic argument represents what aircraft function.
+
+On the profile side, the interface just has generic names.  The profile developer then needs the mapping information spreadsheet to tie the interface functions to the correct controls in the profile.  This worked fine in the past, since the interface developer was always the profile developer (CaptZeen.)
+
+Sometimes the ```GenericInterface``` does not have enough values or the correct types available.  In these cases, scripting was used on BOTH sides: in the export script to package things up and on the profile side to unpack things.
+
+The JSON Style 3 interface solves all these shortcomings.  In fact, it was created specifically to CaptZeen's requirements and also to the requirements of derammo's DCS-BIOS interface importing work. 
+
+Unfortunately, there is a large body of documentation on the web that directs people to develop interfaces in this style.  If a contributor would create documentation on how to develop a JSON interface from scratch instead, this would represent a great step forward.
