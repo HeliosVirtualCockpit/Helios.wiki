@@ -1,3 +1,59 @@
+# Release 1.6.5305.0 
+## User Notes 
+This release contains auto-binding gauges & an interface to support DCS AH-64D Apache; an alpha version of a plugin for OpenMacroPad/Stream Deck integration with Helios; further BMS Falcon improvements; new Helios controls; some bug fixes; and command line support for the KeyPressReceiver. 
+
+## What's New / Changed
+* HeliosMacroBoard integration as a plugin (#562) - Alpha Version, and **needs a developer**
+_Co-authored-by:  Byron Roosa <byron.roosa@gmail.com>_
+    * Initial prototype for OpenMacroPad/Stream Deck support
+    * Current Streamdeck sizes supported are (standard 3x5, XL 4x8)
+    * A Virtual MacroBoard is also included as a separate Window process that can be put on an additional screen.
+    * Supports one image per button and two output bindings per button (press, release)
+    * ported HeliosMacroBoard to plugin
+    * published as zip for alpha testing
+
+>This functionality is in alpha state. It runs and can support simple scenarios of using a Stream Deck in a Helios profile. A C# developer will be needed to advance this project any further, since nobody is currently working on it. Support is available from @derammo for anyone who wants to take this on.
+
+* Profile Editor
+    * fixed binding definitions for macro buttons in ProfileEditor  this allows the default binding of TriggerValue to work correctly
+    * Added BackgroundImageEnabled to XML Serialize/Deserialize
+    * BackgroundImageEnabled is now set to true by default
+  
+* Falcon Interface
+    * Added MapViewer IsHidden Binding in https://github.com/HeliosVirtualCockpit/Helios/pull/546
+    * Added Swipe Option for ICP Wheels in https://github.com/HeliosVirtualCockpit/Helios/pull/548
+    *  Fix for Hydraulic Pressure Gauges A & B #569
+    * Updated Map Controls Korea Map in https://github.com/HeliosVirtualCockpit/Helios/pull/560
+
+* DCS AH-64D Apache Interface & Gauges
+  * Multiple changes for Apache AH-64D  profile exploitation in https://github.com/HeliosVirtualCockpit/Helios/pull/564
+    * Helios interface (Helios.AH64D) - [sample profile](https://github.com/BlueFinBima/DCS-AH-64D-Profile/releases) using this interface is available on GitHub and showcased on [YouTube](https://youtu.be/d1wWuct7lRg)
+  * Multiple auto-binding visual components eg TEDAC, Keyboard Units, EUFD, MFD, CMWS 
+![image](https://user-images.githubusercontent.com/18526232/173547052-acbbbacd-df30-4765-9728-9b137341f298.png)
+
+* New or Improved Controls
+  * Rocker With Label Control in https://github.com/HeliosVirtualCockpit/Helios/pull/556
+  * Linear Potentiometer featuring detents, animation and transparency detection for PNGs 
+![image](https://user-images.githubusercontent.com/18526232/173547341-99007e33-7e7e-461e-8717-0ab5bd330619.png)
+  * Pushbutton control with dual indicators 
+![image](https://user-images.githubusercontent.com/18526232/173548032-1b98af68-b982-4dc2-a0b4-bbdeeef0d541.png)
+
+* DCS Interface Changes
+  * `incrementalPulseValue` property added to the `DCS.Common.Switch` allowing interfaces to communicate with DCS rotary switch devices which expect to receive pulses to move clockwise / anti-clockwise.  
+
+* KeyPressReceiver 
+  * Accepts command line arguments for Server IP address and Server TCP port. #570
+*  Fix for AV-8B MFD Rocker problem https://github.com/HeliosVirtualCockpit/Helios/issues/568
+*  Minor changes to the Helios AV-8B and Helios FA-18C JSON interfaces to resolve mainly switch issues.
+*  FA18C interface devices SLAM_INTERFACE, ASPJ, BCN, KNEEBOARD, LINK4 added and switch corrections made as per  https://github.com/HeliosVirtualCockpit/HeliosInterfaces/pull/3/commits/8f09c00bb2b0198bebc66739270c22b1b6509d5c  https://github.com/MedievalBunny/HeliosInterfaces/commits?author=MedievalBunny
+*  Improvements to A-10C_ALQ_213 font and associated adjustments for gauges which use it.
+*  Fix for an internal Exception. Duplicate control names.
+
+## Developer Notes 
+**Full Changelog**: https://github.com/HeliosVirtualCockpit/Helios/compare/1.6.5200.0...1.6.5305.0
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log 
+
 # Release 1.6.5200.1 
 ## User Notes 
 This release is specific to Falcon BMS that includes some nice toys to make life a bit easier for the Falcon BMS community that use and support Helios.
