@@ -1,3 +1,24 @@
+# Release 1.6.5305.2 
+
+## Changes in the 1.6.5305.2 HotFix which is based on 1.6.5305.0.
+
+* Patches created at 2.7.15.26783 to arrest the propagation of problems with duplicate lines appearing in several patches installed by earlier releases of Helios.  Previous patches to the files below will need to be fully removed as they are unlikely to be fully corrected by a Helios *Revert Patches* operation.  A Slow Repair (see [How to repair/cleanup or update DCS World](https://www.digitalcombatsimulator.com/en/support/faq/repair/)) will reset the affected files.  (#579)
+> _Manually removing the errant lines is not advised because it will not necessarily result in a file which can have future patches applied to it._  
+
+```
+F14/Cockpit/Scripts/HeadUpDisplay/Indicator/init.lua
+F14/Cockpit/Scripts/RWR/Indicator/Pilot/init.lua
+F14/Cockpit/Scripts/RWR/Indicator/RIO/init.lua
+FA-18C/Cockpit/Scripts/Multipurpose_Display_Group/HUD_AVQ32/indicator/AVQ32_init.lua
+FA-18C/Cockpit/Scripts/TEWS/indicator/RWR_ALR67_init.lua
+```
+* Fix for incorrect ICS Mode switch in the AH-64D interface.
+* Partial fix to correct viewport positions in Monitor Setup Interface for Viewports which are not directly on the monitor (#583).
+* Addition of minimum value trigger for the Linear Potentiometer with Detent.
+* Capability for viewports within embedded gauges to be suppressed. 
+* Fix for Timer Panels not working when profile is stopped and restarted (#588)
+* Fix for AH-64D Keyboard Unit scratchpad displays being truncated at a colon character (#586)
+
 # Release 1.6.5305.0 
 ## User Notes 
 This release contains auto-binding gauges & an interface to support DCS AH-64D Apache; an alpha version of a plugin for OpenMacroPad/Stream Deck integration with Helios; further BMS Falcon improvements; new Helios controls; some bug fixes; and command line support for the KeyPressReceiver. 
