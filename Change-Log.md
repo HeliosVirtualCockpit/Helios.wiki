@@ -1,3 +1,83 @@
+# Release 1.6.5305.3 
+
+## Changes in the 1.6.5305.3 HotFix which is based on 1.6.5305.0.
+
+* Patches created at 2.7.16.28111 to arrest the propagation of problems with duplicate lines appearing in several patches installed by earlier releases of Helios.  Previous patches to the files below will need to be fully removed as they are unlikely to be fully corrected by a Helios *Revert Patches* operation.  A Slow Repair (see [How to repair/cleanup or update DCS World](https://www.digitalcombatsimulator.com/en/support/faq/repair/)) will reset the affected files.  (#579)
+> _Manually removing the errant lines is not advised because it will not necessarily result in a file which can have future patches applied to it._  
+
+```
+F14/Cockpit/Scripts/HeadUpDisplay/Indicator/init.lua
+F14/Cockpit/Scripts/RWR/Indicator/Pilot/init.lua
+F14/Cockpit/Scripts/RWR/Indicator/RIO/init.lua
+FA-18C/Cockpit/Scripts/Multipurpose_Display_Group/HUD_AVQ32/indicator/AVQ32_init.lua
+FA-18C/Cockpit/Scripts/TEWS/indicator/RWR_ALR67_init.lua
+```
+### Hotfix 2
+* Fix for incorrect ICS Mode switch in the AH-64D interface.
+* Partial fix to correct viewport positions in Monitor Setup Interface for Viewports which are not directly on the monitor (#583).
+* Addition of minimum value trigger for the Linear Potentiometer with Detent.
+* Capability for viewports within embedded gauges to be suppressed. 
+* Fix for Timer Panels not working when profile is stopped and restarted (#588)
+* Fix for AH-64D Keyboard Unit scratchpad displays being truncated at a colon character (#586)
+### Hotfix 3
+* Fix for corruption of MonitorSetup file when a Viewport is defined in a panel or embedded within a control (#589)  
+* New patch set for 2.7.16.28111 to address issue caused by the patches for the AH-64D MFDs no longer applying (#592)
+      
+## User Notes 
+This release contains auto-binding gauges & an interface to support DCS AH-64D Apache; an alpha version of a plugin for OpenMacroPad/Stream Deck integration with Helios; further BMS Falcon improvements; new Helios controls; some bug fixes; and command line support for the KeyPressReceiver. 
+
+## What's New / Changed
+* HeliosMacroBoard integration as a plugin (#562) - Alpha Version, and **needs a developer**
+_Co-authored-by:  Byron Roosa <byron.roosa@gmail.com>_
+    * Initial prototype for OpenMacroPad/Stream Deck support
+    * Current Streamdeck sizes supported are (standard 3x5, XL 4x8)
+    * A Virtual MacroBoard is also included as a separate Window process that can be put on an additional screen.
+    * Supports one image per button and two output bindings per button (press, release)
+    * ported HeliosMacroBoard to plugin
+    * published as zip for alpha testing
+
+>This functionality is in alpha state. It runs and can support simple scenarios of using a Stream Deck in a Helios profile. A C# developer will be needed to advance this project any further, since nobody is currently working on it. Support is available from @derammo for anyone who wants to take this on.
+
+* Profile Editor
+    * fixed binding definitions for macro buttons in ProfileEditor  this allows the default binding of TriggerValue to work correctly
+    * Added BackgroundImageEnabled to XML Serialize/Deserialize
+    * BackgroundImageEnabled is now set to true by default
+  
+* Falcon Interface
+    * Added MapViewer IsHidden Binding in https://github.com/HeliosVirtualCockpit/Helios/pull/546
+    * Added Swipe Option for ICP Wheels in https://github.com/HeliosVirtualCockpit/Helios/pull/548
+    *  Fix for Hydraulic Pressure Gauges A & B #569
+    * Updated Map Controls Korea Map in https://github.com/HeliosVirtualCockpit/Helios/pull/560
+
+* DCS AH-64D Apache Interface & Gauges
+  * Multiple changes for Apache AH-64D  profile exploitation in https://github.com/HeliosVirtualCockpit/Helios/pull/564
+    * Helios interface (Helios.AH64D) - [sample profile](https://github.com/BlueFinBima/DCS-AH-64D-Profile/releases) using this interface is available on GitHub and showcased on [YouTube](https://youtu.be/d1wWuct7lRg)
+  * Multiple auto-binding visual components eg TEDAC, Keyboard Units, EUFD, MFD, CMWS 
+![image](https://user-images.githubusercontent.com/18526232/173547052-acbbbacd-df30-4765-9728-9b137341f298.png)
+
+* New or Improved Controls
+  * Rocker With Label Control in https://github.com/HeliosVirtualCockpit/Helios/pull/556
+  * Linear Potentiometer featuring detents, animation and transparency detection for PNGs 
+![image](https://user-images.githubusercontent.com/18526232/173547341-99007e33-7e7e-461e-8717-0ab5bd330619.png)
+  * Pushbutton control with dual indicators 
+![image](https://user-images.githubusercontent.com/18526232/173548032-1b98af68-b982-4dc2-a0b4-bbdeeef0d541.png)
+
+* DCS Interface Changes
+  * `incrementalPulseValue` property added to the `DCS.Common.Switch` allowing interfaces to communicate with DCS rotary switch devices which expect to receive pulses to move clockwise / anti-clockwise.  
+
+* KeyPressReceiver 
+  * Accepts command line arguments for Server IP address and Server TCP port. #570
+*  Fix for AV-8B MFD Rocker problem https://github.com/HeliosVirtualCockpit/Helios/issues/568
+*  Minor changes to the Helios AV-8B and Helios FA-18C JSON interfaces to resolve mainly switch issues.
+*  FA18C interface devices SLAM_INTERFACE, ASPJ, BCN, KNEEBOARD, LINK4 added and switch corrections made as per  https://github.com/HeliosVirtualCockpit/HeliosInterfaces/pull/3/commits/8f09c00bb2b0198bebc66739270c22b1b6509d5c  https://github.com/MedievalBunny/HeliosInterfaces/commits?author=MedievalBunny
+*  Improvements to A-10C_ALQ_213 font and associated adjustments for gauges which use it.
+*  Fix for an internal Exception. Duplicate control names.
+
+## Developer Notes 
+**Full Changelog**: https://github.com/HeliosVirtualCockpit/Helios/compare/1.6.5200.0...1.6.5305.3
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log 
+
 # Release 1.6.5305.2 
 
 ## Changes in the 1.6.5305.2 HotFix which is based on 1.6.5305.0.
