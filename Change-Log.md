@@ -106,13 +106,6 @@ F14/Cockpit/Scripts/RWR/Indicator/RIO/init.lua
 FA-18C/Cockpit/Scripts/Multipurpose_Display_Group/HUD_AVQ32/indicator/AVQ32_init.lua
 FA-18C/Cockpit/Scripts/TEWS/indicator/RWR_ALR67_init.lua
 ```
-### Hotfix 2
-* Fix for incorrect ICS Mode switch in the AH-64D interface.
-* Partial fix to correct viewport positions in Monitor Setup Interface for Viewports which are not directly on the monitor (#583).
-* Addition of minimum value trigger for the Linear Potentiometer with Detent.
-* Capability for viewports within embedded gauges to be suppressed. 
-* Fix for Timer Panels not working when profile is stopped and restarted (#588)
-* Fix for AH-64D Keyboard Unit scratchpad displays being truncated at a colon character (#586)
 ### Hotfix 3
 * Fix for corruption of MonitorSetup file when a Viewport is defined in a panel or embedded within a control (#589)  
 * New patch set for 2.7.16.28111 to address issue caused by the patches for the AH-64D MFDs no longer applying (#592)
