@@ -66,15 +66,12 @@ _Co-authored-by:  Byron Roosa <byron.roosa@gmail.com>_
 * DCS AH-64D Apache Interface & Gauges
   * Multiple changes for Apache AH-64D  profile exploitation in https://github.com/HeliosVirtualCockpit/Helios/pull/564
     * Helios interface (Helios.AH64D) - [sample profile](https://github.com/BlueFinBima/DCS-AH-64D-Profile/releases) using this interface is available on GitHub and showcased on [YouTube](https://youtu.be/d1wWuct7lRg)
-  * Multiple auto-binding visual components eg TEDAC, Keyboard Units, EUFD, MFD, CMWS 
-![image](https://user-images.githubusercontent.com/18526232/173547052-acbbbacd-df30-4765-9728-9b137341f298.png)
+  * Multiple auto-binding visual components eg TEDAC, Keyboard Units, EUFD, MFD, CMWS
 
 * New or Improved Controls
   * Rocker With Label Control in https://github.com/HeliosVirtualCockpit/Helios/pull/556
   * Linear Potentiometer featuring detents, animation and transparency detection for PNGs 
-![image](https://user-images.githubusercontent.com/18526232/173547341-99007e33-7e7e-461e-8717-0ab5bd330619.png)
   * Pushbutton control with dual indicators 
-![image](https://user-images.githubusercontent.com/18526232/173548032-1b98af68-b982-4dc2-a0b4-bbdeeef0d541.png)
 
 * DCS Interface Changes
   * `incrementalPulseValue` property added to the `DCS.Common.Switch` allowing interfaces to communicate with DCS rotary switch devices which expect to receive pulses to move clockwise / anti-clockwise.  
