@@ -1,3 +1,15 @@
+# Release 1.6.5308.0
+
+### Hotfix to address an issue with 1.6.5307.9
+
+Viewport patches updated to resolve issue [#614](https://github.com/HeliosVirtualCockpit/Helios/issues/614) which was the inability to install the following patches
+1. Mods\\aircraft\\M-2000C\\Cockpit\\PCN\\PCN_BR_init.lua
+1. Mods\\aircraft\\M-2000C\\Cockpit\\PCN\\PCN_UR_init.lua
+1. Mods\\aircraft\\M-2000C\\Cockpit\\VTB\\VTB_init.lua
+1. Mods\\aircraft\\M-2000C\\Cockpit\\VTH\\HUD_init.lua
+
+The patches are based on DCS World 2.7.17.29140.
+
 # Release 1.6.5307.9 
 
 ## Changes in the 1.6.5307.9 HotFix which is based on 1.6.5306.4.
