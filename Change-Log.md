@@ -8,6 +8,8 @@ Viewport patches updated to resolve issue [#614](https://github.com/HeliosVirtua
 1. Mods\\aircraft\\M-2000C\\Cockpit\\VTB\\VTB_init.lua
 1. Mods\\aircraft\\M-2000C\\Cockpit\\VTH\\HUD_init.lua
 
+New viewport patch to fix clipping by the collimator borders on the Ka-50's HUD[#615](https://github.com/HeliosVirtualCockpit/Helios/issues/615) (Lord-Mustang).
+
 Previous patches to the files above will need to be fully removed as they may not be fully corrected by a Helios *Revert Patches* operation.  A Slow Repair (see [How to repair/cleanup or update DCS World](https://www.digitalcombatsimulator.com/en/support/faq/repair/)) will reset the affected files. 
  The new patches are based on DCS World 2.7.17.29140.
 
