@@ -2,6 +2,8 @@
 
 ### Hotfix to address an issue with 1.6.5307.9
 
+Change to the M-2000C viewport patches to correctly patch the VTB and VCN/RWR as a result of changes to the DCS module.
+
 Viewport patches updated to resolve issue [#614](https://github.com/HeliosVirtualCockpit/Helios/issues/614) which was the inability to install the following patches
 1. Mods\\aircraft\\M-2000C\\Cockpit\\PCN\\PCN_BR_init.lua
 1. Mods\\aircraft\\M-2000C\\Cockpit\\PCN\\PCN_UR_init.lua
