@@ -1,3 +1,65 @@
+# Release 1.6.5400.2 
+## User Notes 
+
+### In this Release    
+
+#### General Changes    
+* Text Scaling options added to the Indicator ,IndicatorPushbutton, DualIndicatorPushbutton, and TextDecoration / Label  controls
+* Timer Panel - Timer Panel control now has actions to set the default interval, and another for a temporary interval to be used until the panel hides.
+* A new Bar Gauge control has been added which allows for segmented displays such as LEDs
+
+#### UH-60L Blackhawk Addition
+
+* Early (minimally tested) Interface for the [UH-60L Blackhawk Mod](https://github.com/Kinkkujuustovoileipa/uh-60l/releases/latest)
+* Helios gauges for Center Display Unit, PDU, RadAlt, IAS, Chronometer and a few more with some being autobinding.
+![image](https://user-images.githubusercontent.com/18526232/196356212-828dfa6d-435f-4768-a491-18e7b0e3758c.png)
+
+#### Notes
+1. There is currently no Blackhawk Helios profile which uses this interface or associated components
+2. The interface is likely to have a few bugs, however these should be able to be fixed in the supplied JSON file. **No G|itHub Issues Will be Accepted for Problems with this Interface ** however if you make corrections, please submit a PR to the [Helios Interfaces Project](https://github.com/HeliosVirtualCockpit/HeliosInterfaces).  
+	
+#### AV-8B Changes
+
+* Height scaling for text used by the AV-8B Indicator Panel
+* MPCDs size change to make the aperture (and hence the viewport) have a 1:1 aspect
+
+#### Mirage 2000C Changes
+    
+* TACAN drum changes so that it has leading spaces instead of leading zeros
+* Textual display options added to panels for PCN, PPA, PCA, Fuel Burn, Radio Repeater, Radio.  This allows several viewports to be discarded.
+* Added Fuel Burn / Bingo Panel
+* Added Radio Repeater Panel
+* Updated M2000C interface functions with entries for the current module clickables
+* Changed the M2000C Helios Driver export Lua file to support textual exports (there will be a warning to update the interface as a result)
+* Enabled JSON interface loading for this module 
+* Interface change to properly implement the thumb wheel switches for the thousands and hundreds thumbwheel switches 360 and 361.     
+
+#### A-10C Changes
+* fix to mode setting of the TACAN #356  
+
+#### AJS-37 Changes
+
+* Patches for RADAR, Destination, and Data added #412 
+* Viewport templates added to Profile Editor
+
+#### A-4E-C Changes
+
+* RADAR viewport template added to "Simulator Viewports" section of the Profile Editor Toolbox
+* Interface updated with many fixes (Soyouz2000)
+
+#### A-29B Changes
+
+* MFCDs, BFI, and UFCP viewport templates added to "Simulator Viewports" section of the Profile Editor Toolbox
+* Interface updated with many fixes (Soyouz2000)
+
+#### Fonts
+Three new fonts have been added to Helios
+1. LED Counter 7 from [StyleSeven](http://www.styleseven.com/)
+1. DSEG7Classic from [Keshikan](https://www.keshikan.net/fonts-e.html)
+1. DSEG14Classic from [Keshikan](https://www.keshikan.net/fonts-e.html)
+
+Thanks to Soyouz2000's first-time contribution to improving the interfaces for the community editions of the Skyhawk and Tucano.
+
 # Release 1.6.5308.1
 
 ### Hotfix to address an issue with 1.6.5307.9
