@@ -4,7 +4,7 @@ https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2MMREAY3KDX
 
 Version 1.4 was created by **BlueFinBima**, who also served as the project lead.  
 
-* donations: unless a DCS module is needed for Helios development activity donations will be forwarded to globally respected charities such as UNICEF https://paypal.me/bluefinbima 
+* donations: unless a DCS module is needed for Helios development activity, donations will be forwarded to globally respected charities such as UNICEF https://paypal.me/bluefinbima 
 
 Version 1.6 was created mainly by **derammo**, who also provided fixes and features for 1.4 before 
 we retired that project.
