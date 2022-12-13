@@ -1,3 +1,92 @@
+# Release 1.6.5500.0 
+## User Notes 
+This release has many changes most notably to the M-2000C and BMS.
+
+The M-2000C elements in Helios Profile Editor will **not appear in the profile editor toolbox** unless you have installed the [M-2000C.V1.0.1.helios16.asset.package](https://github.com/HeliosVirtualCockpit/Helios/releases/download/untagged-1ca3576d674695d5b063/M-2000C.V1.0.1.helios16.asset.package.zip) from the `Assets` section of the release.  The intention is to arrest the increase in toolbox items when the user has no interest in a particular aircraft.
+
+The Mirage 2000C interface and controls have undergone significant changes in this release and unfortunately this has required changes which **are not backwardly compatible**.  If this release of Helios breaks your existing profile, then you can download the JSON interface for the M-2000C interface before the changes were made from the asset section of this release.  The interface file is [Helios M-2000C JSON interface at Level 1.6.5200.0.zip](https://github.com/HeliosVirtualCockpit/Helios/releases/download/untagged-43f9c9cb59bcef3a932b/Helios.M-2000C.JSON.interface.at.Level.1.6.5200.0.zip).
+This is intended to be a temporary solution until profiles can be updated.  This release contains several new control for panels and gauges and these are auto-binding which means that if the M-2000C interface has been added to the profile before the gauge is added to the workspace, then the gauge / panel will automatically bind, and no further work should be necessary.
+To identify parts of your existing profile which need to be rebound, please refer to the Profile Editor log where there should be messages relating to controls which could not be bound.
+The majority of the changes to update this interface have been made, however the interface has not yet been fully tested so there are likely to be some changes (hopefully minor) needed in the future.
+
+There is a [Function Test Profile](https://github.com/BlueFinBima/DCS-M-2000C-Test-Profile/releases/latest) available to enable users to play with the new panels.
+
+Huge appreciation goes to **DEBUG#3624** on discord for materially supporting this work.
+
+The situation with the Alpha Stream Deck support has not changed in that a developer for this capability is still sought, however @Todd1215 has produced a [video](https://www.youtube.com/watch?v=3hBU2okSVuk) which might assist those interested in trying out this capability.
+![image](https://user-images.githubusercontent.com/18526232/207114740-12606216-278d-4471-9470-e8c842e18a7c.png)
+
+## What's Changed
+
+### DCS M-2000C Changes
+
+Thanks to NoNoBear and Sobe for providing test feedback.
+
+* Building on changes delivered in 1.6.5400.2, the M-2000C interface gets further improvements and fixes by @BlueFinBima in #663
+    * Widescale tidy up of the M-2000C interface with most switches getting some change or other.  As yet, the switches have not been fully tested so I'm expecting some to be reveresed.    
+    * Add new 16 segment font for the M-2000C PCA
+    * Major adjustments to the UHF and VHF radios   
+    * Interface Canopy controls addressed
+    * Interface NVG commands added
+    * PCN Indicator fix   
+    * VOR, ILS and TACAN gauges altered along with several interface changes   
+    * VTB for M-2000C autobinding fixed and brightness controls added
+	* Interface CreateSwitchPositions changed to ensure correct numbers of digits after decimal point   
+    * Several changes relating to RADAR and the engine panel    
+    * Additional Images for UHF Radio and Landing Gear Panel
+	* Flight control surface indicators added to the Landing Gear panel
+    * Landing Gear Handle indicator now works
+	* Added self bindings to the drums for the UHF Radio, Fuel Burn / Bingo display, VTB, Low Altitude panel, IFF/RADAR Panel
+	* HSI gauge needle visual improvement
+![image](https://user-images.githubusercontent.com/18526232/207115642-d49f8d14-fa76-48e9-9e82-2e9d7bd22e65.png)
+
+### BMS Changes
+* Falcon Interface - MapControls revised map selection. by @linknetx in https://github.com/HeliosVirtualCockpit/Helios/pull/646
+* Falcon Interface - Auto Set Fan L/R on Fuel Gauge Needles by @linknetx in https://github.com/HeliosVirtualCockpit/Helios/pull/647
+* Falcon Interface - Auto Set RPM Gauge Type. by @linknetx in https://github.com/HeliosVirtualCockpit/Helios/pull/649
+* Falcon Interface - Added binding for IFF/AUX COMM panel in use on current aircraft. by @linknetx in https://github.com/HeliosVirtualCockpit/Helios/pull/650
+### DCS F/A-18C Hornet Changes
+* #644 F/A-18C parking brake interface malfunction by @BlueFinBima #666
+* Fix for #628 which is an error with the Hornet interface handling for the canopy.
+
+### DCS A-10C and A-10C II Changes
+* Fix for Canopy switch problem with the A-10C and A-10C II by @BlueFinBima in #641
+
+### DCS AJS37 Viggen Changes
+* Add in the AJS37 TV patch and template definition by @BlueFinBima in https://github.com/HeliosVirtualCockpit/Helios/pull/668
+
+### DCS AH-64D Apache Changes
+* Plus character added to font A-10C_ALQ_213.ttf for use in the Apache Keyboard Unit by @BlueFinBima in #653
+
+### DCS AV-8B Harrier Changes
+* Fix for AV-8B MFD Rocker problem #625
+
+### DCS Ka-50 Change
+* Missing Patch for Ka-50 restored #630
+
+### General Fixes
+* Fix for #637 Indicator fontsize is incorrectly scaled on profile load since 1.6.5400.2 by @BlueFinBima in #643 #638
+* Fix for a scaling problem in the MK2CDumGauge which caused the drum to get gradually out of position as scale up and down happened
+* Corrected sizing and clippling bug in CustomerDrum
+* Fixed Endless Potentiometer bug where the values would keep going up (and down) past the limit values
+* Fix to stop the potentiomenter knob value getting too small and dropping into exponential notation for the output value
+
+### Changes to Controls
+* Added Helios Information Interface by @linknetx in #662 #661 #660 #658 #657 #656
+	* Helios Version as a string value
+* Add Global Path Variables to Lua Interpreter and Environmental Path Variables to Process Control by @linknetx in #654
+    * Add Global Path Variables to each Binding Lua Interpreter Instance
+    * Add HeliosPath and BMSFalconPath global variables to each Binding Lua Interpreter Instance.
+    * Add Environmental Path Variables to the Process Control Interface
+    * Add `%HeliosPath%` and `%BMSFalconPath%` environmental variables to the process control interface. 
+* Added `AllowInteraction` behaviour for the Indicator control
+* Added Trigger to the `Timer Panel` so that the timer expiring can trigger further actions
+* Change to allow Visuals to turn on even if their controls are hidden (when in DesignMode).
+* Related to #642 and #637.  Update the templates for Annunciatior, Indicator Square Green Light and Push Indicator - square to set scale mode of height.  
+* New Global option to cause controls within a composite gauge / panel to appear in the saved profile as a comment block.  This is to allow profile developers such as Capt Zeen to have a relatively cheaply way to recreate / re-skin existing composite visual controls.
+* Certain gauges and or panels now have the ability to have the location of their images over-ridden in the profile
+* Text on the control `Rocker with Text` is now scaled
+
 # Release 1.6.5400.2 
 ## User Notes 
 
