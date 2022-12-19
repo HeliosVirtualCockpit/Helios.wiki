@@ -1,3 +1,35 @@
+# Release 1.6.5501.0 
+
+### Bug Fixes
+1. Several fixes to resolve duplicate binding error messages when `RESET MONITORS` command is issued.  Described in #490
+ -   Changes to the self binding M-2000C gauges (mainly drums) which were causing Reset Monitor issues
+ -   Address two problems with composite visuals creating duplicate bindings during reset monitors and paste operations as described in #490.    
+
+### M-2000C Changes
+ 1. Radio Repeater no longer auto-binding and is now fixed 38121cb #671
+ 1. Positioning of the text in the PCA after resizing was not always accurately positioned 9f99e0e #671
+ 1. Master Caution Light images for lit inside the DLL needed to be cropped to avoid incorrect scaling. 38121cb #671
+ 1. arg 204 HUD Altimeter Selector Switch was inverted 0ddc843 #671
+ 1. arg 630 "ECS Panel", "ECS Main Mode Switch" was reversed 8096f52 #671
+ 1. arg 476 "Engine Start Panel", "Engine Emergency Control Switch" was reversed 8096f52 #671
+ 1. arg 330 "Fly By Wire", "FBW Spin Mode Switch" was reversed 8096f52 #671
+ 1. arg 807 "Stick", "Nose Wheel Steering / IFF Interrogation Button" has been reversed and changed to three-way toggle 8096f52 #671
+ 1. arg 700 "Sound Panel", "AMPLIS Selector Knob" probably should be reversed, but better as-is IMHO so just changed the label positions 8096f52 #671
+ 1. Fix for a scaling problem in the MK2CDumGauge which caused the drum to get gradually out of position as scale up and down happened.
+ 1. Address problem with release where several controls were loading xaml from documents/helios and understandably throwing a security exception.  Moving the xaml back to the dll in a new directory so that the asset substituion will not affect it,
+ 1. M-2000C PPA TextualDisplay background fixed by giving it an image without a border
+ 1. Altimeter added to the Helios M-2000C interface
+ 1. Altimeter gauge and images added
+ 1. Updated the M-2000C background image for 16:9.    All A-10C UFC Rockers changed to switches in the interface, and JSON interface loading has been enabled.
+
+### AV-8B Changes 
+  1.  AV-8B Advisory Panel font size increased.
+      
+### A-10C / A-10C II Changes
+  1.  Fix for A-10C Pressure Adjustment Knob on the Altimeter not working.
+  1.  All A-10C UFC Rockers changed to switches in the interface, and JSON interface loading has been enabled.
+
+
 # Release 1.6.5500.0 
 ## User Notes 
 This release has many changes most notably to the M-2000C and BMS.
