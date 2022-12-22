@@ -1,3 +1,23 @@
+# Release 1.6.5600.0 
+## User Notes 
+Please read this in conjunction with the recent release notes for 1.6.5500 and 1.6.5501.
+This release contains an interface for the Ka-50 3 module from ED.  Before getting too excited, this Helios interface is identical to the Black Shark 2 interface and does not attempt to exploit any of the improvements in the latest module for the Black Shark.
+## Developer Notes 
+
+### Black Shark 3
+New interface for the Black Shark 3 module recently released by ED.  This interface is untested, but it is identical to the interface for the existing Black Shark module.  No issues will be accepted for functionality which has not been exploited in the interface.  There are also no patches for this module.
+
+*** Current Status - The Black Shark 3 module is unavailable to Helios Developers for further testing so improvements in the short term are unlikely.
+
+### M-2000C
+1. Fix for Arg ID 486  "RADAR", "Power Selector" to correctly round the switch positions for the M-2000C interface.      
+1.  Change to the M-2000C Interface for the Rad Alt Min Alt knob to be a Rotary Encoder.
+
+### General
+ 1.   Fix for #675 to resolve default text on RockerSwitch reappearing after profile load even though the text had previously been removed.
+
+**Full Changelog**: https://github.com/HeliosVirtualCockpit/Helios/compare/1.6.5501.0...1.6.5600.0
+
 # Release 1.6.5501.0 
 
 ### Bug Fixes
