@@ -2,7 +2,7 @@ Helios was created by **Gadroc**.  Version 1.3 was the last version produced by 
 Gadroc left a donation page link in the software.  We think it probably still works.
 https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2MMREAY3KDXJ6
 
-## Version 1.4 was created by **BlueFinBima**, who also served as the project lead.  
+## BlueFinBima - Actively developing & supporting Helios 1.6.  Version 1.4 was created by **BlueFinBima**, who also served as the project lead.  
 
 * donations: unless a DCS module is needed for Helios development activity, donations will be forwarded to globally respected charities such as UNICEF https://paypal.me/bluefinbima 
 
