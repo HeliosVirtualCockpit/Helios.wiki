@@ -1,3 +1,41 @@
+# Release 1.6.5700.0 
+## User Notes 
+Positively the last Helios update of 2022!  The Helios development team wish the entire community a happy and safe 2023.
+This release hopefully completes the initial work on the Black Shark 3 module including the viewport patches provided by Lord Mustang.
+There are also changes / bug fixes for the F/A-18C hornet including a new improved standby ADI. 
+#### Note for M-2000C
+Please read these notes in conjunction with the release notes from 1.6.5500 - 1.6.5600.0
+ 
+## Developer Notes 
+### Black Shark 3 Ka-50 III
+1.  Viewport Patches and templates added - Lord-Mustang
+1.  Blackshark3 interface changes  
+1.  Ka-50_3 Clickable adjustments
+
+### F/A-18C
+1.    Fix for the launch bar and field bypass toggles.
+1.    Fix to the Hornet interface to make the UFC Comms rotaries work in both directions
+1.    New Standby Attitude Indicator and interface support for the hornet #681  
+1.    Correct Switch positions for FLIR, LST, LTD #680
+1.    Hornet interface change for HMD and TGP items being implemented by ED #680
+
+### Falcon BMS 
+1. Falcon Interface - Revised Fuel Gauge Needle Images #683 @linknetx 
+      
+### Profile Editor, Control Center and Controls
+1. The "Buttons" and "Push Button Indicators" Toolbox categories have been merged into a single "Push Buttons" category      
+1. #691 Fix to the Timer Panel which was broken by 1.6.5501.0 so that it would only hide once.  
+1. Addition of an experimental External Indicator Control designed to work with external programs to light LED indicators on devices such as the Thrustmaster Warthog throttle.  A YouTube video is planned to explain how to use this.
+1. Process Control Interface has a new Action to Launch an application with the window hidden.  @linknetx 
+1. Profile Editor - Property Editor control name validation message revised and dash character allowed (#689) @linknetx 
+1. Add Rotary Switch Control Increment/Decrement Position Actions #688  @linknetx 
+1. Reduce font size of Control Center Profile display so we get a few more characters on the screen without changing the overall look and feel.
+1. Feature to address #678 which is the "Advanced Operation Requested" dialogue being displayed for every unchecked patch.  This commit displays the warning message only once for each batch of unchecks.  The warning will appear again on the first uncheck following a patch getting checked.
+1.  Changes to DirectX error handling and logging to help diagnose several problems where Profile Editor crashed while interrogating certain USB devices.  #485 #491 #659     
+    1. Additional Info message to provide data about successful DirectX function additions.
+    1. Diagnostics and protection for AddFunction method of the DirectX interface.  This is to assist with #491
+    1. Extra diagnostics and protection for the situation in #485.  This commit is specific to Axis, and in particular Sliders.
+
 # Release 1.6.5600.0 
 ## User Notes 
 Please read this in conjunction with the recent release notes for 1.6.5500 and 1.6.5501.
