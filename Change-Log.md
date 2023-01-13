@@ -1,3 +1,33 @@
+# Release 1.6.5800.0 
+## User Notes 
+New in this release are Bindings for BMS 4.3.7 and better handling of Falcon registry sub-keys.  For all those
+Thrustmater Warthog owners, the setting of the indicators on the throttle is now supported.  For a full list of 
+changes in this release, please see below.
+Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 should be reviewed if you have skipped 
+those releases. 
+## Developer Notes 
+
+#### Falcon Interface
+
+1. Added New Shared Memory Bindings For BMS 4.37 (#694) @linknetx
+1. Check For No Subkeys In Falcon BMS Registry Key  @linknetx
+1. Added ECM/IDIAS Panel Selection Binding (#693)  @linknetx 
+    
+#### F/A-18C Interface 
+
+1. Restore accidentally deleted HUD Brightness axis from the Hornet Interface. and update the interfaces submodule.  
+1. Fix for Interface problems for the hornet with the launch bar and field bypass toggles.
+1. Change to he Hornet interface UFC Comms rotaries
+1. Change to Fuel switches @kcharlie2
+
+#### Profile Editor, Control Center, Gauges and/or Controls
+1. The Helios interface for the Thrustmaster Warthog Throttle now has actions to allow the indicators and backlight to be set as well as their brightness. #133
+1. Merge "Buttons" and "Push Button Indicators" categories into the single "Push Buttons" category in the toolbox
+1. Change to Indicator Control so that AllowInteraction is backwardly compatible - ie it is only serialized if it is false. Secondary issue reported in #697
+       
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log 
+
 # Release 1.6.5700.0 
 ## User Notes 
 Positively the last Helios update of 2022!  The Helios development team wish the entire community a happy and safe 2023.
