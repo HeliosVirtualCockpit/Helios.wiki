@@ -1,3 +1,23 @@
+# Release 1.6.5900.0 
+## User Notes 
+This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
+## Developer Notes 
+
+1. Support for setting indicators on Virpil controllers.  This was a collaboration between @BlueFinBima & @ryanwoodcox       
+[![image](https://user-images.githubusercontent.com/18526232/216792559-a10d736a-007c-4bd2-9c19-f25e1c62d0d3.png)](https://www.youtube.com/watch?v=JTkHguGaTNs)
+1.   002_008_00002_35759_00000 New patches, and removing the incorrect files in the Viper, M-2000C and A-10C II which existed in the previous two generations of the patches.  @BlueFinBima 
+1.  Option to store settings for Color and Font selections in Profile Editor  (#709) @BlueFinBima 
+
+    ![image](https://user-images.githubusercontent.com/18526232/216814663-3a36eadb-aff6-4459-a929-efcefcaaf236.png)
+
+1.  Falcon Interface - Added EHSI Control 45 Degree Markers Image Change  @linknetx
+1.  Falcon Interface - Update Global BMS Falcon Path Parameter (#705) @linknetx
+1.  Added additional exception checks to ReadBMSConfig to cope with the directory being absent. @Todd1215 
+1.  Falcon Interface - Check for RTT Config Parameter @linknetx and @Todd1215 
+1.  A-10C (1 and 2)  ILS switch is the wrong way round @BlueFinBima  
+1.  Add the Super Hornet mod JSON interfaces and corrected the comment associated with the helios_module_names table @BlueFinBima
+1.  Added dummy JSON interfaces for VSN's F-4B&C module @BlueFinBima  
+
 # Release 1.6.5800.0 
 ## User Notes 
 New in this release are Bindings for BMS 4.3.7 and better handling of Falcon registry sub-keys.  For all those
