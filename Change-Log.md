@@ -1,10 +1,15 @@
 # Release 1.6.5900.0 
 ## User Notes 
-This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
+This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  New (untested) interfaces for DCS Mirage F1 CE & EE, support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
+
+Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 should be reviewed if you have skipped
+those releases.
+
 ## Developer Notes 
 
 1. Support for setting indicators on Virpil controllers.  This was a collaboration between @BlueFinBima & @ryanwoodcox       
 [![image](https://user-images.githubusercontent.com/18526232/216792559-a10d736a-007c-4bd2-9c19-f25e1c62d0d3.png)](https://www.youtube.com/watch?v=JTkHguGaTNs)
+1.   New (and untested) interfaces for the DCS Mirage F1 @BlueFinBima 
 1.   002_008_00002_35759_00000 New patches, and removing the incorrect files in the Viper, M-2000C and A-10C II which existed in the previous two generations of the patches.  @BlueFinBima 
 1.  Option to store settings for Color and Font selections in Profile Editor  (#709) @BlueFinBima 
 
@@ -14,7 +19,8 @@ This release brings the ability to control external indicators on your Virpil co
 1.  Falcon Interface - Update Global BMS Falcon Path Parameter (#705) @linknetx
 1.  Added additional exception checks to ReadBMSConfig to cope with the directory being absent. @Todd1215 
 1.  Falcon Interface - Check for RTT Config Parameter @linknetx and @Todd1215 
-1.  A-10C (1 and 2)  ILS switch is the wrong way round @BlueFinBima  
+1.  A-10C (1 and 2)  ILS switch is the wrong way round @BlueFinBima 
+1.  F/A-18C interface change to correct  the INS rotary and the IR cooling switch @davidmontpellier 
 1.  Add the Super Hornet mod JSON interfaces and corrected the comment associated with the helios_module_names table @BlueFinBima
 1.  Added dummy JSON interfaces for VSN's F-4B&C module @BlueFinBima  
 
