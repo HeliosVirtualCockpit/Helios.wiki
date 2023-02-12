@@ -1,6 +1,6 @@
-# Release 1.6.5900.0 
+# Release 1.6.5900.1 
 ## User Notes 
-This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  New (untested) interfaces for DCS Mirage F1 CE & EE, support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
+This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  Proto-type and (untested) interfaces for DCS Mirage F1 CE & EE, support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
 
 Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 should be reviewed if you have skipped
 those releases.
@@ -9,8 +9,8 @@ those releases.
 
 1. Support for setting indicators on Virpil controllers.  This was a collaboration between @BlueFinBima & @ryanwoodcox       
 [![image](https://user-images.githubusercontent.com/18526232/216792559-a10d736a-007c-4bd2-9c19-f25e1c62d0d3.png)](https://www.youtube.com/watch?v=JTkHguGaTNs)
-1.   New (and untested) interfaces for the DCS Mirage F1 @BlueFinBima 
-1.   002_008_00002_35759_00000 New patches, and removing the incorrect files in the Viper, M-2000C and A-10C II which existed in the previous two generations of the patches.  @BlueFinBima 
+1.   Proto-type (and untested) interfaces for the DCS Mirage F1 @BlueFinBima 
+1.   002_008_00002_35759_00000 New patches for Mirage F1, and removing the incorrect files in the Viper, M-2000C and A-10C II which existed in the previous two generations of the patches.  #703  @BlueFinBima 
 1.  Option to store settings for Color and Font selections in Profile Editor  (#709) @BlueFinBima 
 
     ![image](https://user-images.githubusercontent.com/18526232/216814663-3a36eadb-aff6-4459-a929-efcefcaaf236.png)
@@ -23,6 +23,10 @@ those releases.
 1.  F/A-18C interface change to correct  the INS rotary and the IR cooling switch @davidmontpellier 
 1.  Add the Super Hornet mod JSON interfaces and corrected the comment associated with the helios_module_names table @BlueFinBima
 1.  Added dummy JSON interfaces for VSN's F-4B&C module @BlueFinBima  
+1.  DCS AH-64D Apache patches now include LEFT_MFCD and RIGHT_MFCD viewport names for the co-pilot's MFDs. 
+1.  Change to the internal generation of viewport templates tool to allow for existing viewport names, even when there are patches.  This is initially to support the Mirage F1 interfaces which have common viewport devices.   
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log 
 
 # Release 1.6.5800.0 
 ## User Notes 
