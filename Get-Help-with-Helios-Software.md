@@ -10,7 +10,7 @@ Read the message and see which case applies:
 
 ##### 1a) If the message mentions an exception or unhandled error but there are no buttons on the window except "Ok":
 
-Please manually create an issue on https://github.com/HeliosVirtualCockpit/Helios/issues/new.  You must include a screenshot of this window or otherwise include the "Control Center Problems.log" and/or "Profile Editor Problems.log" files from your Documents\Helios folder.   Attach these to the bug you file so developers can see the exception.  Please also include a description of what you were doing at the time the error happened.
+Please manually create an issue on [GitHub](https://github.com/HeliosVirtualCockpit/Helios/issues/new?assignees=&labels=&template=helios-bug-report.md&title=).  You must include a screenshot of this window or otherwise include the "Control Center Problems.log" and/or "Profile Editor Problems.log" files from your Documents\Helios folder.   Attach these to the bug you file so developers can see the exception.  Please also include a description of what you were doing at the time the error happened.
 
 ##### 1b) If there is a "Share Details" button and the message talks about an exception and there is an exception trace shown:
 
