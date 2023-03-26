@@ -13,7 +13,7 @@ Version numbers are 1.6.BUILD.REVISION, as intended by Microsoft and required by
 - Development prototypes sent out privately for testing must have a build number between 1000 and 1999 inclusive.
 - If a build has this type of build number, then a few things in Helios change:
   - The default Documents folder is "HeliosDev" instead of "Helios" and it can only be overridden with "-devdocuments" instead of "-documents" command line parameter.
-  - The build will stop working 30 days after the date in Helios\TimeStamp.g.cs.   To update this file, save the file "Helios\TimeStamp.tt" in Visual Studio and it will rewrite the time stamp.
+  - The build will stop working 365 days after the date in Helios\TimeStamp.g.cs.   To update this file, save the file "Helios\TimeStamp.tt" in Visual Studio and it will rewrite the time stamp.
 - All Development Prototypes should be 1.6.1000.\* unless you intend for your testers to use upgrade from build to build.
   - You can use REVISION (which does nothing) to mark multiple 1.6.1000.1, 1.6.1000.2, etc. test builds that all have to
     completely uninstall and reinstall, so you don't have to worry about installer issues while testing functionality.
