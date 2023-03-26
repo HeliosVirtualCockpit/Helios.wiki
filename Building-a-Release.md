@@ -89,9 +89,16 @@ Build logs are emitted as binary logs in these files:
 Binary log files have full detail in a compact format.  See https://msbuildlog.com/
 
 # Branching and Milestones
-For a public release, create a unique milestone name ahead of time.  This represents a target in the future that will become a public release.  For example, the first release of 1.6 is called Release1630 https://github.com/HeliosVirtualCockpit/Helios/milestone/1, because it will be builds 1.6.3000 through 1.6.3099, until we get a release.   The next one would be Release1631 and start at build number 1.6.3100.0.  
 
-Each release should also have a release candidate branch called "rc1630" and so on.  This branch is based at the first release candidate build that must be feature complete and have all known issues targeting this milestone resolved.  All subsequent builds on this branch become release candidates with increasing build numbers 1.6.3044.x, 1.6.3045.x, etc. until one is a public release.  This public release can go from "pre-release" to "release" status on GitHub so that it becomes /releases/latest and therefore gets pushed to all users.  
+### Post 1.6.5999.9
+For a public release, create a unique milestone name ahead of time.  This represents a target in the future that will become a public release.  For example, the first release of 1.6 to use this nomenclature is called Release16600 https://github.com/HeliosVirtualCockpit/Helios/milestone/1, because it will be builds 1.6.6000 through 1.6.6009, until we get a release.   The next one would be Release16601 and start at build number 1.6.6010.0.  
+
+Each release should also have a release candidate branch called "rc16600" and so on.  This branch is based at the first release candidate build that must be feature complete and have all known issues targeting this milestone resolved.  All subsequent builds on this branch become release candidates with increasing build numbers 1.6.6004.x, 1.6.6005.x, etc. until one is a public release.  This public release can go from "pre-release" to "release" status on GitHub so that it becomes /releases/latest and therefore gets pushed to all users. 
+
+> ### Pre 1.6.6000.0
+> For a public release, create a unique milestone name ahead of time.  This represents a target in the future that will become a public release.  For example, the first release of 1.6 is called Release1630 https://github.com/HeliosVirtualCockpit/Helios/milestone/1, because it will be builds 1.6.3000 through 1.6.3099, until we get a release.   The next one would be Release1631 and start at build number 1.6.3100.0. 
+
+> Each release should also have a release candidate branch called "rc1630" and so on.  This branch is based at the first release candidate build that must be feature complete and have all known issues targeting this milestone resolved.  All subsequent builds on this branch become release candidates with increasing build numbers 1.6.3044.x, 1.6.3045.x, etc. until one is a public release.  This public release can go from "pre-release" to "release" status on GitHub so that it becomes /releases/latest and therefore gets pushed to all users.
 
 Holding a release as a "pre-release" means it is available for the public but won't get pushed.
 
