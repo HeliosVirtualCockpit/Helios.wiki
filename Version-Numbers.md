@@ -17,4 +17,5 @@ Version numbers are 1.6.BUILD.REVISION, as intended by Microsoft and required by
 - All Development Prototypes should be 1.6.1000.\* unless you intend for your testers to use upgrade from build to build.
   - You can use REVISION (which does nothing) to mark multiple 1.6.1000.1, 1.6.1000.2, etc. test builds that all have to
     completely uninstall and reinstall, so you don't have to worry about installer issues while testing functionality.
-  - Alternatively, you can use 1.6.1000.\*, 1.6.1001.\*, etc. to allow these builds to upgrade when installed by your testers.   
+  - Alternatively, you can use 1.6.1000.\*, 1.6.1001.\*, etc. to allow these builds to upgrade when installed by your testers.  
+- From the release of 1.6.6000.0, the usage of the numbers in the BUILD component of the Version number changed.  Previously it was `BBHH` where `B` denotes the incrementing release build number and `H` denotes the incrementing shipped hotfix number for that particular build (so starting at 0 for each build).  From 1.6.6000.0, the BUILD number is `BBBH`, reducing the number of hotfixes possible for each shipped release of Helios.  If for some disastrous reason, more than 10 hotfixes are needed, then a new release will need to be created.     
