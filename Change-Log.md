@@ -1,3 +1,33 @@
+# Release 1.6.6000.0 
+## User Notes 
+This release delivers support for the new ARC-210 radio on the A-10C II.  There is a new "Simple Computation Wire" control, and a number of bug fixes.  The DCS Patches have also been updated.
+
+Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 should be reviewed if you have skipped those releases.
+
+## Developer Notes 
+*Unless otherwise attributed, the changes were contributed by @BlueFinBima*
+
+- Added A-10C II ARC-210 Radio to the inteface, added a new viewport template and patch for the display in this device.
+- Added ARC-210 Radio auto-binding gauge to the A-10C Gauges folder in the toolbox
+![image](https://user-images.githubusercontent.com/18526232/228241909-401d4ee4-9d2a-4672-9e1b-2307407f09e9.png)
+- DCS Patches refreshed to 2.8.3.37854 
+- New Simple Computation Wire added to allow triggering following simple arithmetic operations as well as the result of Exclusive Or boolean operations
+- New "Special Controls" folder in the Toolbox which has had the following controls moved into it
+![image](https://user-images.githubusercontent.com/18526232/228241131-b79585da-7bb1-4052-bb66-14e74ecbddd5.png) 
+- `File a Bug` option in Helios now includes the Helios Version in the text body, and the GitHub Issue template is used  to improve the quality of the information in the first Issue submission 
+- Falcon Interface - Additional Null Checks for Shared Memory String Data added by @linknetx (#719)
+- Change Log link added to the distributed `readme` file.
+
+
+### Bug Fixes
+- Mirage-F1 duplicate UDP elements 194 and 195 in both of the interfaces caused by duplicates in the DCS module lua files.) 
+- Profile Editor -> Invalid viewport name breaks Helios.lua file #721
+- Removal of the `-- changes to this viewport are not tracked automatically.` comments in the generated monitor Lua file which caused the Lua file to be detected as changed. 
+- Fixed problem with several AH-64D gauges which would not allow the background image to be changed.  Over-sized viewport names have also been reduced in size.  Specifically, the changes were made to the EUFDs, MFDs, KUs, CMWS and TEDAC.   
+
+Full change notes from previous releases here: https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log
+
+**Full Changelog**: https://github.com/HeliosVirtualCockpit/Helios/compare/1.6.5800.0...1.6.6000.0
 # Release 1.6.5900.1 
 ## User Notes 
 This release brings the ability to control external indicators on your Virpil controllers.  There are enhancements to the Falcon Interface,  Proto-type and (untested) interfaces for DCS Mirage F1 CE & EE, support for the DCS Super Hornet Mod from Chiller Juice Studios, and dummy Interface entries for VSN's F-4B & C Phantom module. 
