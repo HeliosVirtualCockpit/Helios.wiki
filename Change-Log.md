@@ -1,3 +1,16 @@
+# Release 1.6.6001.0 
+## User Notes 
+Please refer to notes for [1.6.6000](https://github.com/HeliosVirtualCockpit/Helios/releases/tag/1.6.6000.0).
+This release is **Fix 1** for 1.6.600 and addresses challenges with integrating the viewport into Captain Zeen's A-10C II profile due to the need to "tunnel" through underlying panels.  This fix level addresses the problems by delivering a much improved textual mode for the ARC-210 radio. 
+## Developer Notes 
+The textual display for the ARC-210 radio in this fix level removes the dedicated arguments for some of the text areas used by the ARC-210 radio and delivered in 1.6.6000.  Two new fonts are also delivered in this release for the ARC-210 to make the characters in the ARC-210 look similar to the characters used in the DCS module.  The problem with the channel selector knob on the ARC-210 not decrementing has also been resolved #727
+
+Fixed is a bug which resulted in the monitor setup file being incorrectly detected as having been changed when viewports are not defined directly as a child of the monitor in Profile Editor.  This can happen when the viewport is included in a panel, or within a composite  visual control or gauge.  
+
+Fixed in this level is a problem whereby the  AH-64D background images for some gauges were not replaceable, and the text for the embedded viewports was exceptionally large.  Specifically the CMWS,EUFD, MFDs KSs and TEDAC.
+      
+There is a fix for Mirage-F1 duplicate UDP elements 194 and 195 in the interfaces caused by duplicates in the module lua.  This also updates the interfaces submodule with the same fix.
+
 # Release 1.6.6000.0 
 ## User Notes 
 This release delivers support for the new ARC-210 radio on the A-10C II.  There is a new "Simple Computation Wire" control, and a number of bug fixes.  The DCS Patches have also been updated.
