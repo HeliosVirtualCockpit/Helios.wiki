@@ -1,3 +1,5 @@
+# Release 1.6.6002.0 
+A new patch set is delivered at level 002_008_00004_38947_00000 to resolve patch application issues following a change to the AV-8B N/A DCS module. https://github.com/HeliosVirtualCockpit/Helios/issues/728
 # Release 1.6.6001.0 
 ## User Notes 
 Please refer to notes for [1.6.6000](https://github.com/HeliosVirtualCockpit/Helios/releases/tag/1.6.6000.0).
