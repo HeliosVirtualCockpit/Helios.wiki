@@ -1,3 +1,60 @@
+# Release 1.6.6010.1 
+## User Notes 
+This release contains an interface for the DCS F-15E Strike Eagle from Razbam.  In addition to the interface, there are multiple Toolbox gauges and controls, the majority of which will auto-bind to the F-15E interface if it has previously been added to a profile.  A new set of patches to support the exporting of the F-15E cockpit displays is included.
+The F-15E interface work in this Helios release benefited greatly from the assistance of @MadKreator37 who did a stellar job testing the interface and components, as well as providing graphical elements and suggestions for improvements.
+Release numbering for Helios changed last release, but was not obvious.  Helios releases will effectively be numbered "x.y.zzzh.r" instead of the previous "x.y.zzhh.r" (where "h" is the hotfix number and "r" is the development rebuild number).  So this release is **1.6.601** in common terms.
+### Note:  
+_The F-15E Strike Eagle module is still under active development, and Razbam do not maintain backwards compatibility which means that DCS updates may require changes to the F-15E code within Helios in order to maintain functionality._  
+   
+## Developer Notes 
+Unless otherwise indicated, content was created by @BlueFinBima 
+### DCS F-15E Interface #741 
+* Autobinding Multi Function Displays
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/a5c7ecec-cc1a-476e-bdf0-ff2daf39d7ac)
+
+* Up Front Controllers for Pilot and WSO
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/cf0b6995-68bc-4d9b-b03d-06d48956cc24)
+
+* Fuel Monitor Panel
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/14dbefa1-529c-46dd-8a6c-409d50f78cff)
+
+* Engine Monitor Panel
+* UFC font added
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/675b2fb0-61d5-4bbe-a1a7-4bb1e9df2cdb)
+* Gauges: Barometric Altimeter; Cabin Pressure; AoA; VVI; IAS; ADI; Hydraulics; Pitch Ratio; WSO Fuel; Oxygen Pressure and clocks
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/1af64d5d-8c47-4216-8427-c962fb8fd440)
+
+* Caution Panels for Pilot and WSO
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/8ee61959-a24e-4d2e-991d-95876c941c87)
+
+* Viewport templates added to the Toolbox
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/f4b5ef75-9104-4eaa-b01f-ae1bbfcc7bb3)
+* Patches added based on Razbam's changes delivered in DCS 2.8.7.42583
+ ### A-10C Interface & Gauge Changes
+* Image fix for A-10C MFD SYM Rocker images being incorrect.
+* The ARC-210 Exports for the A-10C II have been changed to a lower frequency
+
+ ### AH-64D Interface & Gauge Changes
+* Change to AH-64D Exports to reduce the size of the CMWS Flare and Chaff text.  This addresses a problem with the CMWS text for Flare and Chaff counts resulting in elipses.
+* AH-64D CP/G Left and Right handgrip controls added to the interface.
+
+### M-2000C Interface and Components
+* Visual assets and templates added to Helios so the "Helios Asset" pack for the M-2000C is no  longer needed *(M-2000C.V1.0.3.helios16.asset.package.zip)*.
+
+### MH-60R Interface
+* H-60 functions added to allow the creation of an interface for the community MH-60R which is based on the community UH-60L interface. #717 
+
+### Profile Editor and Control Center changes
+* Viewport patches updated to 002_008_00007_42583_00000
+* _"The viewport '{name}' is not tracked automatically because it is contained within a gauge, control or panel."_  message has been downgraded to **Info** from **Warning**.
+* A new "Save DCS Interface Functions to Log" Global Option allows logging of the DCS Interface dictionaries which should be beneficial for interface auditing and allowing profile creators to know which category each interface element resides within.
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/b2579807-e28d-42d5-b9e0-51d534742158)    
+* Developer Tool "GenerateImageTemplates" added to create Helios Image templates from a directory of .png files.
+* Fix to address the Exception that is thrown when the version number in the `autoupdate.cfg` for the DCS installation is invalid.  #667   
+`No viewport patches compatible with DCS INVALID_AUTOUPDATE.CFG_VERSION found`
+and error 
+`GadrocsWorkshop.Helios.LogManager|The version number "xxxxx" read from "autoupdate.cfg" in DCS installation "C:\Program Files\Eagle Dynamics\DCS World OpenBeta" was either corrupt, or in a format unknown to Helios.  Run DCS repair (slow mode) or reinstall the DCS installation.` will be written to the Profile Editor Error Log.
+
 # Release 1.6.6002.0 
 A new patch set is delivered at level 002_008_00004_38947_00000 to resolve patch application issues following a change to the AV-8B N/A DCS module. https://github.com/HeliosVirtualCockpit/Helios/issues/728
 # Release 1.6.6001.0 
