@@ -1,10 +1,13 @@
-# Release 1.6.6010.1 
+# Helios Release 1.6.6010.4 and Helios F-15E Plugin 
 ## User Notes 
-This release contains an interface for the DCS F-15E Strike Eagle from Razbam.  In addition to the interface, there are multiple Toolbox gauges and controls, the majority of which will auto-bind to the F-15E interface if it has previously been added to a profile.  A new set of patches to support the exporting of the F-15E cockpit displays is included.
-The F-15E interface work in this Helios release benefited greatly from the assistance of @MadKreator37 who did a stellar job testing the interface and components, as well as providing graphical elements and suggestions for improvements.
+This release contains enablement for an **optional, separately installable** Helios Plugin for the DCS F-15E Strike Eagle from Razbam.  
+The F-15E Plugin contains the interface, as well as multiple Toolbox gauges and controls, the majority of which will auto-bind to the F-15E interface if it has previously been added to a profile.  A new set of patches to support the exporting of the F-15E cockpit displays is available in the base Helios program.
+The F-15E Plugin work in this Helios release benefited greatly from the assistance of @MadKreator37 who did a stellar job testing the interface and components, as well as providing graphical elements and suggestions for improvements.
 Release numbering for Helios changed last release, but was not obvious.  Helios releases will effectively be numbered "x.y.zzzh.r" instead of the previous "x.y.zzhh.r" (where "h" is the hotfix number and "r" is the development rebuild number).  So this release is **1.6.601** in common terms.
+### Installing the F-15E Plugin:
+The F-15E plugin requires that Helios 1.6.6010 is installed first, and the plugin needs to be downloaded from the Assets below and installed in the __same directory location as the Helios product__.
 ### Note:  
-_The F-15E Strike Eagle module is still under active development, and Razbam do not maintain backwards compatibility which means that DCS updates may require changes to the F-15E code within Helios in order to maintain functionality._  
+The F-15E Strike Eagle module is still under active development by Razbam, and Razbam do not maintain backwards compatibility which means that DCS updates may require changes to the F-15E code within Helios in order to retain functionality.  
    
 ## Developer Notes 
 Unless otherwise indicated, content was created by @BlueFinBima 
@@ -50,11 +53,8 @@ Unless otherwise indicated, content was created by @BlueFinBima
 * A new "Save DCS Interface Functions to Log" Global Option allows logging of the DCS Interface dictionaries which should be beneficial for interface auditing and allowing profile creators to know which category each interface element resides within.
 ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/b2579807-e28d-42d5-b9e0-51d534742158)    
 * Developer Tool "GenerateImageTemplates" added to create Helios Image templates from a directory of .png files.
-* Fix to address the Exception that is thrown when the version number in the `autoupdate.cfg` for the DCS installation is invalid.  #667   
-`No viewport patches compatible with DCS INVALID_AUTOUPDATE.CFG_VERSION found`
-and error 
-`GadrocsWorkshop.Helios.LogManager|The version number "xxxxx" read from "autoupdate.cfg" in DCS installation "C:\Program Files\Eagle Dynamics\DCS World OpenBeta" was either corrupt, or in a format unknown to Helios.  Run DCS repair (slow mode) or reinstall the DCS installation.` will be written to the Profile Editor Error Log.
-
+* Fix to address the Exception that is thrown when the version number in the `autoupdate.cfg` for the DCS installation is invalid.  #667 
+* Fix to the Custom Tape Off Flag Image being incorrectly saved and restored.  
 # Release 1.6.6002.0 
 A new patch set is delivered at level 002_008_00004_38947_00000 to resolve patch application issues following a change to the AV-8B N/A DCS module. https://github.com/HeliosVirtualCockpit/Helios/issues/728
 # Release 1.6.6001.0 
