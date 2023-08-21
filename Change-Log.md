@@ -1,3 +1,22 @@
+# Release 1.6.6020.0 
+## User Notes 
+This is a minor release completing the F-15E Strike Eagle interface and gauges.  The interface now includes the ability to manipulate the Laser Guided Bomb code controls #750.  There is also now an autobinding magnetic compass in the toolbox for the F-15E Strike Eagle (note: the binding names for the compass pitch and roll have changed since 1.6.6010 so will need to be rebound if you have already made use of them.
+
+One niche enhancement is being delivered to enable exporting MFD viewports when in Mixed/Augmented reality.  See #742  for more details.  
+
+Finally there were problems with the naming of the interfaces for the Mirage F1 - these should now be fixed.  The JSON interfaces themselves still need considerable work, however changes to the JSON interface should now be picked up. 
+## Developer Notes 
+    
+* Various F-15E interface changes, mainly for emergency functions
+* Several changes to the F-15E WSO ADI and Altimeter.  Also Name case changes for the two Mirage F1 interfaces.
+* Enhancement to address #750 LGB Panel support in the F-15E interface
+* F-15E Strike Eagle Magnetic Compass gauge.
+
+* Fixing Mirage F1 interface naming.
+* Fix for invalid export codes in the Mirage F1 interfaces
+
+* Fix for one invalid export code in the Helios F-16 interface.
+
 # Helios Release 1.6.6010.4 and Helios F-15E Plugin 
 ## User Notes 
 This release contains enablement for an **optional, separately installable** Helios Plugin for the DCS F-15E Strike Eagle from Razbam.  
