@@ -1,7 +1,9 @@
 # Release 1.6.6030.0 
 ## User Notes 
 This release has a focus on viewports with a new control to allow adjustment of viewport images using the Screen Exporter control.  These image adjustments are similar to the latest release of [Iris Screen Exporter](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest) which also has the ability to adjust image characteristics.  The DCS Monitor Setup interface now contains helper functionality which aids the creation of the configurations needed by Iris Screen Exporter.
+
 The Control Center now has the ability to transfer control to another profile, as well as improvements to the command line options.  Profile Editor also has improvements to the command line.
+
 The new Mirage 2000C profile from @Soyouz2000 exposed bugs and omissions in the interface which have now been addressed and new gauges have been added.  Patches for the F-5E RWR & RADAR have been added along with new viewports, and some minor bugs have been resolved in the F-15E functionality.   
 
 ## Developer Notes 
@@ -60,8 +62,8 @@ this will match the Monitor Setup file which is also configured in this interfac
 
 
 ### F-15E Strike Eagle
-- Interface submodule commit for #753 F-15E interface changes to UFC toggle switches. 
- 
+-Minor changes to F-15E interface and controls to fix problems with WSO Caution Panel and UFC Reject toggle switch.  
+
 ### F-5E Tiger II
 - F-5E Patches for RWR and RADAR.  Viewports for these also.
 
