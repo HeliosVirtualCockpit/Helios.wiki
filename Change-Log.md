@@ -1,7 +1,90 @@
+# Release 1.6.6030.0 
+## User Notes 
+This release has a focus on viewports with a new control to allow adjustment of viewport images using the Screen Exporter control.  These image adjustments are similar to the latest release of [Iris Screen Exporter](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest) which also has the ability to adjust image characteristics.  The DCS Monitor Setup interface now contains helper functionality which aids the creation of the configurations needed by Iris Screen Exporter.
+The Control Center now has the ability to transfer control to another profile, as well as improvements to the command line options.  Profile Editor also has improvements to the command line.
+The new Mirage 2000C profile from @Soyouz2000 exposed bugs and omissions in the interface which have now been addressed and new gauges have been added.  Patches for the F-5E RWR & RADAR have been added along with new viewports, and some minor bugs have been resolved in the F-15E functionality.   
+
+## Developer Notes 
+
+### Profile Editor, Control Center & Controls
+
+- Iris configuration Helper for DCS to assist with the creation of the configuration files for Iris Screen Exporter
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/308ee562-3e6e-441d-b34c-78be1f1399cd)
 <details>
+<summary markdown="span">Click to see more information about the Iris Configuration Helper</summary>
+
+#### While not mandatory, it is strongly recommended that the following steps are performed on Profile Editor on the computer running DCS.  This reduces the number of manual changes needed to the Iris configurations following the creation of the Iris Partial configurations.
+1. The Iris client runs on the remote computer where the Helios profile will be running in the Control Center.  The Iris client needs a configuration which tells Iris where to render the viewports it receives over the network.  
+1. The Iris server runs on the computer where DCS runs.  The Iris server needs a configuration which tells Iris where to capture the viewports exported from DCS and also the IP address where to send the captured viewport data.
+1. Start by opening the Helios profile which will be run in Control Center on the remote computer 
+and selecting "**The current Profile will be run on the remote computer running Helios**" 
+from the dropdown.  This will result in a partial Iris configuration being
+created for the remote computer in the folder `%userprofile%/Documents/Helios/Iris_Partial_Configs/`.  It will also create a "compact profile"
+containing only the viewports needed on the DCS (local) computer in the folder `%userprofile%/Documents/Helios/Profiles/`.
+1. Open the compact profile in profile editor, and "**Reset Monitors**" ensuring that 
+"**No Scaling**" is also specified.  
+1. A second partial Iris configuration will be 
+produced when "**The current profile contains viewports for the computer running DCS**"
+is selected in the dropdown.  This partial configuration is written to the folder `%userprofile%/Documents/Helios/Iris_Partial_Configs/`.  This is used on the DCS (local) computer and 
+this will match the Monitor Setup file which is also configured in this interface.
+</details>
+
+- Profile Chaining as submitted by @finbarlay in #760 which is a new output binding on the Profile interface which allows Control Center to transfer control from one profile to another 
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/c73bae12-409d-45ca-98ad-59dae0720224)
+
+- `ProfileName` Lua global variable made available to Lua Script binding values 
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/ee4a252a-a339-4e0e-879c-c1c981a9148b)
+
+- `Active Profile Name` trigger added to the Helios Information interface 
+- Allow Control Center to loop round the profiles using the Prev / Next buttons rather than stopping at the first / last
+- Add in new darker versions of the standard wheel images.
+- Fix for the Inverted Vertical processing for the linear potentiometer.
+- Exposed the Inverted Vertical and Inverted Horizontal as checkboxes in the behaviour for the linear potentiometer.
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/41d79548-eff2-4d61-b229-cbfedfc5cbe6)
+
+- Adjustable Screen Replicator control added to allow image adjustments to be made to screen captures such as viewports.
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/6f0d4ba4-edbc-43da-a6d2-f2ebe200071c)
+
+- #755 Profile Editor and Control Center command line improvements
+1. Help text improved and Usage examples added.
+1. Attempt is made to find the profile specified on the command line of the Control Center and Profile editor in the Profile directory and secondary profile directory as taken from the HeliosSettings
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/752a2224-b535-48b1-8e22-bad490d238a3)
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/401d5af7-b351-4a80-8be3-10d520333bb2)
+
+
+### F-15E Strike Eagle
+- Interface submodule commit for #753 F-15E interface changes to UFC toggle switches. 
+ 
+### F-5E Tiger II
+- F-5E Patches for RWR and RADAR.  Viewports for these also.
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/e79c6c71-6650-4634-a689-e1fcc2bbc25d)
+
+### M-2000C
+
+- M-2000C Interface corrections from @Soyouz2000,  Also addition of more missing values from the interface
+- Fix for M-2000C HSI Mode Selector knob not changing the Mode needle to move correctly in the composite control.    
+- Changes to the interface calibration of the 397,398,399 and LOx.    
+- ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/6e63ba41-c574-49fe-aba3-8c5173281a05)Auto binding M-2000C Clock / Stopwatch gauge completion. 
+- ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/72d982a3-195e-4a55-8ee3-4bfc272dcc93)Auto Binding of the Backup ADI for M2000C 
+- ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/290bf0ac-40fa-4e55-bbb5-7c83f2c25f5c)Auto binding Accelerometer Gauge 
+- ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/03794356-5f57-4925-96ff-62f212fe4cf5)VVI Gauge 
+- Templates for M-2000C gauges.
+
+
+<details>
+<summary markdown="span">Click to see details of 1.6.602</summary>
+
 # Release 1.6.6020.0 
 ## User Notes 
-This is a minor release completing the F-15E Strike Eagle interface and gauges.  The interface now includes the ability to manipulate the Laser Guided Bomb code controls #750.  There is also now an autobinding magnetic compass in the toolbox for the F-15E Strike Eagle (note: the binding names for the compass pitch and roll have changed since 1.6.6010 so will need to be rebound if you have already made use of them.
+This is a minor release completing the F-15E Strike Eagle interface and gauges.  The interface now includes the ability to manipulate the Laser Guided Bomb code controls #750.  There is also now an auto binding magnetic compass in the toolbox for the F-15E Strike Eagle (note: the binding names for the compass pitch and roll have changed since 1.6.6010 so will need to be rebound if you have already made use of them.
 
 One niche enhancement is being delivered to enable exporting MFD viewports when in Mixed/Augmented reality.  See #742  for more details.  
 
@@ -17,6 +100,9 @@ Finally there were problems with the naming of the interfaces for the Mirage F1 
 * Fix for invalid export codes in the Mirage F1 interfaces
 
 * Fix for one invalid export code in the Helios F-16 interface.
+</details>
+<details>
+<summary markdown="span">Click to see details of 1.6.601</summary>
 
 # Helios Release 1.6.6010.4 and Helios F-15E Plugin 
 ## User Notes 
@@ -79,6 +165,7 @@ Unless otherwise indicated, content was created by @BlueFinBima
 A new patch set is delivered at level 002_008_00004_38947_00000 to resolve patch application issues following a change to the AV-8B N/A DCS module. https://github.com/HeliosVirtualCockpit/Helios/issues/728
 </details>
 <details>
+<summary markdown="span">Click to see details of 1.6.600</summary>
 
 # Release 1.6.6001.0 
 ## User Notes 
@@ -92,8 +179,6 @@ Fixed is a bug which resulted in the monitor setup file being incorrectly detect
 Fixed in this level is a problem whereby the  AH-64D background images for some gauges were not replaceable, and the text for the embedded viewports was exceptionally large.  Specifically the CMWS,EUFD, MFDs KSs and TEDAC.
       
 There is a fix for Mirage-F1 duplicate UDP elements 194 and 195 in the interfaces caused by duplicates in the module lua.  This also updates the interfaces submodule with the same fix.
-</details>
-<details>
 
 # Release 1.6.6000.0 
 ## User Notes 
@@ -104,7 +189,7 @@ Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 sh
 ## Developer Notes 
 *Unless otherwise attributed, the changes were contributed by @BlueFinBima*
 
-- Added A-10C II ARC-210 Radio to the inteface, added a new viewport template and patch for the display in this device.
+- Added A-10C II ARC-210 Radio to the interface, added a new viewport template and patch for the display in this device.
 - Added ARC-210 Radio auto-binding gauge to the A-10C Gauges folder in the toolbox
 ![image](https://user-images.githubusercontent.com/18526232/228241909-401d4ee4-9d2a-4672-9e1b-2307407f09e9.png)
 - DCS Patches refreshed to 2.8.3.37854 
@@ -125,6 +210,7 @@ Recent changes to the M-2000C mean that the User notes from 1.6.5500-1.6.5700 sh
 **Full Changelog**: https://github.com/HeliosVirtualCockpit/Helios/compare/1.6.5800.0...1.6.6000.0
 </details>
 <details>
+<summary markdown="span">Click to see details of 1.6.590</summary>
 
 # Release 1.6.5900.1 
 ## User Notes 
@@ -155,6 +241,7 @@ those releases.
 1.  Change to the internal generation of viewport templates tool to allow for existing viewport names, even when there are patches.  This is initially to support the Mirage F1 interfaces which have common viewport devices.   
 </details>
 <details>
+<summary markdown="span">Click to see details of 1.6.580</summary>
 
 # Release 1.6.5800.0 
 ## User Notes 
