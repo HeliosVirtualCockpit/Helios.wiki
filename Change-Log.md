@@ -1,3 +1,39 @@
+# Release 1.6.6040.0 
+## User Notes 
+This release is a mix of bug fixes and minor improvements.  There are minor changes in the Falcon interface as well as F-15E & M-2000C.  One new function relates to Profile Editor detecting images being changed outside of Profile Editor and reloading the image.
+
+## Developer Notes 
+### Profile Editor and Control Center changes
+1. New function in Profile Editor to reload images which have been changed outside of Profile Editor.  The intention is to allow profile developers who are simultaneously editing a small number of images while developing their profiles.  #648
+1. Improve tooltip for DCS 3D views in DCS Monitor Setup Interface.
+1. XAML version of the RWR rings added in addition to a template for the toolbox. 
+<details>
+<summary markdown="span">Click to see screenshot</summary>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/6f086f87-c245-4a05-b6a6-c39df6cfe02b)
+</details>
+  
+4. Help improved for LuaScript Binding global variable descriptions in profile editor.
+1. Improve the handling of problematic DirectX devices.     #772      
+1. Assignment to `ProfileName` Lua variable did not escape apostrophe characters.  Fix for #770
+1. Moved `ProfileName` Grid.Row down one to correct the layout of the panel.  @Todd1215 
+1. Fixed `ButtonImageEnabled`.   It was always defaulting to true in Button properties Dialog even if previously set to false. @Todd1215 
+1. Fix for incorrectly named Global Option `LogDCSFunctionDictionary`
+1. Fix for "Simulator Viewport" & "DCS Monitor Setup Script Appender" incorrectly displaying "Rotation" in the Layout section.  #767
+### Falcon Interface
+1. Added Radio 2 for Falcon Interface. Compatible with Falcon BMS 4.37.3+ only.  @Todd1215 
+### F-15E Changes
+1. Fix for #773 which describes non-functional F-15E interface elements due to Terrain Following RADAR changes implemented by the module developer.   **This will require updating the Helios F-15E Plugin to release 1.6.604 which is available as a download in this release**
+### M-2000C Changes
+1. Enable M-2000C Clock outer bezel
+1. Fix for the M-2000C Rad Alt Min knob template being a potentiometer instead of an encoder
+1. Add missing Appearance Editor to the M-2000C Accelerometer.
+
+All content in this release contributed by @BlueFinBima unless otherwise indicated.
+
+<details>
+<summary markdown="span">Click to see details of 1.6.603</summary>
+
 # Release 1.6.6030.0 
 ## User Notes 
 This release has a focus on viewports with a new control to allow adjustment of viewport images using the Screen Exporter control.  These image adjustments are similar to the latest release of [Iris Screen Exporter](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest) which also has the ability to adjust image characteristics.  The DCS Monitor Setup interface now contains helper functionality which aids the creation of the configurations needed by Iris Screen Exporter.
@@ -80,6 +116,7 @@ this will match the Monitor Setup file which is also configured in this interfac
 - ![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/03794356-5f57-4925-96ff-62f212fe4cf5)VVI Gauge 
 - Templates for M-2000C gauges.
 
+</details>
 
 <details>
 <summary markdown="span">Click to see details of 1.6.602</summary>
