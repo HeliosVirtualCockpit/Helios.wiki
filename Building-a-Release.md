@@ -3,8 +3,6 @@
 
 https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects
 
-https://github.com/HeliosVirtualCockpit/Helios/wiki/Release-Candidate-GitHub-Workflows
-
 <details>
 <summary markdown="span">Follow the instructions here to enable command line building of the installer (works with 2019 also)</summary>
 
