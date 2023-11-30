@@ -3,7 +3,10 @@
 
 https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects
 
-- Follow the instructions here to enable command line building of the installer (works with 2019 also):
+https://github.com/HeliosVirtualCockpit/Helios/wiki/Release-Candidate-GitHub-Workflows
+
+<details>
+<summary markdown="span">Follow the instructions here to enable command line building of the installer (works with 2019 also)</summary>
 
 > the Microsoft Visual Studio 2017 Installer Projects extension now includes a command line helper tool for making the registry setting much easier to apply Microsoft Visual Studio 2017 Installer Projects
 Example paths of the tool (based on the version of Visual Studio installed)
@@ -22,6 +25,14 @@ Example paths of the tool (based on the version of Visual Studio installed)
 
 from https://stackoverflow.com/questions/8648428/an-error-occurred-while-validating-hresult-8000000a/45580775#45580775
 
+</details>
+
+# Building on GitHub
+
+There is automation available on GitHub to assist with the creation and publishing of a candidate release.  Releases built on GitHub do not _typically_ need to be virus checked before release because the build is performed using operating systems and images which are owned by Microsoft and in theory, should be trusted.
+
+More information on the workflows can be found [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/Release-Candidate-GitHub-Workflows). 
+
 # Building
 In the Helios repo root, run ```build 1.6.BUILD.REVISION``` where BUILD is your [[build number|Version Numbers]] and REVISION is your [[revision number.|Version Numbers]]
 
@@ -30,6 +41,7 @@ This will create a tag that is the same as your build number and build the insta
 You can test install it by running ```install```. 
 
 # Release Candidate Checklist
+
 These are some checks that need to be done manually for release candidates, because we don't have automation for them.
 
 1. Check all File Versions.  
