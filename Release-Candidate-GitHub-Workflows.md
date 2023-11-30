@@ -84,9 +84,9 @@ The Cache display shows the cache created by the build workflow and used by the 
 #### Example (cont)
 
 > _When the Publish workflow is triggered against branch `rc16790`, the workflow attempts to find the last release that was shipped_
-> _It decrements the current branch name to obtain `rc16789` and then looks for the most recent tag matching the filter `1.6.789?.*`.  It then_
-> _uses this tag to determine all of the commits between this last release tag and the current tag, and populates this information into the_
-> _skeletal draft release._ 
+> _It decrements the current branch name to obtain `rc16789` and then looks for the most recent tag matching the filter `1.6.789?.*`._
+> _The workflow uses this tag to determine all of the commits between this last release tag `1.6.7892.3` and the current tag `1.6.7900.1`, and populates_
+> _this information into the skeletal draft release._ 
 > _The Publish workflow then pushes the Tag for the new release to GitHub._
 
 
@@ -96,5 +96,5 @@ The Cache display shows the cache created by the build workflow and used by the 
 1. If you need to re-run the Publish workflow following a previous successful workflow execution, you will need to manually delete the tag for the build *in GitHub* otherwise the workflow will fail to find the cache containing the installers, and the workflow will fail.
 1. Deleting failed Workflow runs needs to be performed manually.
 1. Deleting caches which will never be used again is recommended but documentation indicates that they will be purged when the total cache size reaches 10GB
-1. Build Artifacts are deleted after 2 days
+1. Build artifacts are deleted after 2 days so if you need the build logs, be sure to download them.
    
