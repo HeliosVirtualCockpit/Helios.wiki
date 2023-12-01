@@ -97,4 +97,12 @@ The Cache display shows the cache created by the build workflow and used by the 
 1. Deleting failed Workflow runs needs to be performed manually.
 1. Deleting caches which will never be used again is recommended but documentation indicates that they will be purged when the total cache size reaches 10GB
 1. Build artifacts are deleted after 2 days so if you need the build logs, be sure to download them.
-   
+1. To create a new hotfix, create a tag for build level zero of the new hotfix level and push it to `origin`
+
+> Example
+> ```
+> If the latest level (tag) in the release candidate branch rc16790 is 1.6.7900.5 then the local commands would be
+>           git tag 1.6.7901.0
+>           git push --tags origin
+> Then push your hotfix commit on branch rc16790 to GitHub, and this will result in a build for the new code being initiated. 
+> ```   
