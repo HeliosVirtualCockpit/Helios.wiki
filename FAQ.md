@@ -8,8 +8,8 @@ In Capt Zeen's Helios 1.6 profiles, for example, this means that you just copy t
 
 # Where is the latest installer?
 
-For 64-bit Windows (pretty much everyone)
-https://github.com/HeliosVirtualCockpit/Helios/releases/latest/download/Helios_Installers.zip
+For 64-bit Windows (pretty much everyone) go to the "Assets" section of the latest release of Helios
+https://github.com/HeliosVirtualCockpit/Helios/releases/latest
 
 The installer is inside the zip.  It is called Helios.[version number here].msi
 
