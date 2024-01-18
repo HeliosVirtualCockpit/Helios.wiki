@@ -1,0 +1,23 @@
+## Introduction
+The data sent from DCS to Helios Control Center is based on DCS calling the exporting functions at the beginning or end of a video frame (or a multiple of this).  DCS World will also detect when the exporting code is using too much resource and will throttle or disable exporting of information to Helios or other add-ins which obtain information via the export.lua mechanism.  If information does not arrive into Helios Control Center at a consistent rate, or if Helios Control Center's performance is throttled by the operating system for some reason, then gauges and other controls can appear to lag or perform erratically.
+
+## Remedies
+
+### GPU Constraints
+
+
+1. Verify that your integrated GPU (if your processor has one) is recognized by your computer. Open device manager and verify that it is listed under Display Adapters. 
+If you only see your graphics card and no entry for your iGPU, try the following: First, download and install the appropriate graphics drivers from your CPU manufacturer's website. Follow the instructions and then check the device manager again. If you still do not see the iGPU in display adapters, you may need to reboot your PC and go into the BIOS. Some motherboards will disable your iGPU by default and you will need to find the option to enable it in the BIOS. This will look different depending on your motherboard manufacturer and type, but information on how to do this can be found online.
+2. Once you have verified that your iGPU is recognized by windows, in your windows search bar type "Graphcis Settings" and open it. This is a default windows setting (on windows 11 at least), not an external program. 
+3. In graphics settings, you will need to add Helios __Control Center__ (you do not need to do this for Profile Editor)  to the list of apps. Under "Custom Options for Apps" you will see an option to "add an app". Click browse, and find Helios Control Center. Its location may vary depending on your install path, but it will likely be in C: Program Files/Helios Virtual Cockpit/Helios. Once you find the root install, click add.
+4. In the list of available apps to customize in the Graphics Settings page, select the newly added Helios Control Center (It may appear simply as `Control Center`), and then click Options. You should see a pop up named "Graphics preference" open up.
+5. In graphics preference, you should see 3 options: "Let Windows Decide", "Power Saving", and "High Performance". If your iGPU is active you should see it as the option available under "Power saving". Select this option and hit OK, now Helios will run on your iGPU and receive maximum priority there, without requiring you to make any changes to settings, display refresh rates, DCS graphics, etc.
+
+#### Notes
+You do NOT need to have your monitor plugged into the video output ports on your motherboard. It is perfectly fine to have your Helios monitors plugged into your dedicated graphics card.
+
+
+
+
+
+
