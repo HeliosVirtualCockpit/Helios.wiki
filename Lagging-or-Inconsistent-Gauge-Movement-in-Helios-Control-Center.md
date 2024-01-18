@@ -4,10 +4,15 @@ The data sent from DCS to Helios Control Center is based on DCS calling the expo
 ## Remedies
 
 ### GPU Constraints
+In situations where the load on the GPU is too high (even if load is not shown at 100%), Helios will be deprioritized by your graphics card if DCS is demanding too much resource. One possible wat to address this problem without making any compromises on graphical settings or modifying things like monitor config, is to pin Helios Control Center to use a different GPU from the one DCS is using, and for CPUs containing an integrated GPU (iGPU), the iGPU is the obvious choice.
 
+Some users have reported a `UCEERR_RENDERTHREADFAILURE (0x88980406)` exception in Helios Control Center which might be one extreme indication of GPU constraints, however the advice which follows is applicable whether the exception is seen or not.
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/ec3db23a-3022-4028-bd21-066b85d60b52)
+
+The following steps show how to tell windows to pin Helios Control Center to use an integrated GPU.
 
 1. Verify that your integrated GPU (if your processor has one) is recognized by your computer. Open device manager and verify that it is listed under Display Adapters. 
-If you only see your graphics card and no entry for your iGPU, try the following: First, download and install the appropriate graphics drivers from your CPU manufacturer's website. Follow the instructions and then check the device manager again. If you still do not see the iGPU in display adapters, you may need to reboot your PC and go into the BIOS. Some motherboards will disable your iGPU by default and you will need to find the option to enable it in the BIOS. This will look different depending on your motherboard manufacturer and type, but information on how to do this can be found online.
+1. If you only see your graphics card and no entry for your iGPU, try the following: First, download and install the appropriate graphics drivers from your CPU manufacturer's website. Follow the instructions and then check the device manager again. If you still do not see the iGPU in display adapters, you may need to reboot your PC and go into the BIOS. Some motherboards will disable your iGPU by default and you will need to find the option to enable it in the BIOS. This will look different depending on your motherboard manufacturer and type, but information on how to do this can be found online.
 2. Once you have verified that your iGPU is recognized by windows, in your windows search bar type "Graphcis Settings" and open it. This is a default windows setting (on windows 11 at least), not an external program. 
 3. In graphics settings, you will need to add Helios __Control Center__ (you do not need to do this for Profile Editor)  to the list of apps. Under "Custom Options for Apps" you will see an option to "add an app". Click browse, and find Helios Control Center. Its location may vary depending on your install path, but it will likely be in C: Program Files/Helios Virtual Cockpit/Helios. Once you find the root install, click add.
 4. In the list of available apps to customize in the Graphics Settings page, select the newly added Helios Control Center (It may appear simply as `Control Center`), and then click Options. You should see a pop up named "Graphics preference" open up.
