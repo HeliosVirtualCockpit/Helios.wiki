@@ -1,5 +1,6 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.605</summary>
+
 # Release 1.6.6050.1
 ## User Notes
 This is a minor release primarily to address the fact that an AH-64D Apache patch no longer installs after changes made in DCS 2.9.2.49629.  There are also minor changes relating to the A-10C II and the F-15E UFC.
