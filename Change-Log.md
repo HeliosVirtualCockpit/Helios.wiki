@@ -1,3 +1,37 @@
+<details>
+<summary markdown="span">Click to see details of 1.6.605</summary>
+# Release 1.6.6050.1
+## User Notes
+This is a minor release primarily to address the fact that an AH-64D Apache patch no longer installs after changes made in DCS 2.9.2.49629.  There are also minor changes relating to the A-10C II and the F-15E UFC.
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+* Ctrl+I can now be used as a keyboard shortcut for "Add Interface" in Profile Editor
+* New set of patches added for DCS 2.9.2.49629 to address the AH-64D TEDAC no longer applying #778
+* F-15E UFCs - Addition of Pilot and WSO ODU and Keyboard units for the UFC for minimal profiles (requires the F-15E Plugin to be installed) #775
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/ed9f65d4-0b99-47bf-8a8d-2db708f73650)
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/b9274ec7-6af5-417c-8da2-3df109bb540d)
+
+* #
+* Addition of A-10C II ARC-210 related UFC Button Images and templates.  #777
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/ea3f3b0e-28b2-4aa4-85d4-89d0608d0e36)
+
+* Interface correction for issue where the 3 way toggles on the A-10C CMSP were not sending commands to DCS correctly.  The Engine start switches were also changed even though they seem to be working OK.   #774
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/921aab01-8aae-4d14-9d0b-db6a81b1dea1)
+
+</details>
+
+[Full change notes from previous releases](https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log)
+
+Iris Screen Exporter can be downloaded [here](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest)
+
+</details>
+<details>
+<summary markdown="span">Click to see details of 1.6.604</summary>
+
 # Release 1.6.6040.0 
 ## User Notes 
 This release is a mix of bug fixes and minor improvements.  There are minor changes in the Falcon interface as well as F-15E & M-2000C.  One new function relates to Profile Editor detecting images being changed outside of Profile Editor and reloading the image.
@@ -30,6 +64,7 @@ This release is a mix of bug fixes and minor improvements.  There are minor chan
 1. Add missing Appearance Editor to the M-2000C Accelerometer.
 
 All content in this release contributed by @BlueFinBima unless otherwise indicated.
+</details>
 
 <details>
 <summary markdown="span">Click to see details of 1.6.603</summary>
