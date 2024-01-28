@@ -1,7 +1,7 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.606</summary>
 
-# Release 1.6.6060.2
+# Release 1.6.6060.3
 ## User Notes
 Another release with a mixture of bug fixes and minor improvements.  One significant change is to DCS drivers for interfaces which declare multiple variants (examples are the `DCS F-14B`, `DCS P-47D`, & `DCS P-51D` but there are others). 
 ### Note
