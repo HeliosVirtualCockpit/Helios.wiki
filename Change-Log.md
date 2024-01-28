@@ -1,4 +1,63 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.606</summary>
+
+# Release 1.6.6060.2
+## User Notes
+Another release with a mixture of bug fixes and minor improvements.  One significant change is to DCS drivers for interfaces which declare multiple variants (examples are the `DCS F-14B`, `DCS P-47D`, & `DCS P-51D` but there are others). 
+### Note
+Changes made in this release **will** result DCS users needing to perform "Setup DCS" in one of their DCS interfaces to remove the preflight 
+warning that HeliosExport16.lua has been changed.  Users of interfaces which have been declared with multiple vehicles will also need to perform "Setup DCS" in that interface in Profile Editor to update the drivers of affected interfaces.
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/048c34e9-0dfd-4fba-93f1-f5ef74a6dbda)
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+1. Impersonation Capability for DCS SoftInterfaces  #791 #794 #765  This allows interfaces to be used by variants of the DCS module which
+have different vehicle names.  @BlueFinBima 
+1. Helios Information interface now exposes the vehicle name which is in use by DCS  @BlueFinBima 
+<details>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/6bd0d99d-5cee-41c9-8835-6e5511153ec8)
+</details>
+
+1. Various P-47D JSON soft interface improvements and additions.  @MadKreator37 
+1. #791 Fixed calibration issues with KA-50 BS3 gauges and fix for weapon type display as weapon names has changed in DCS @usagiyon 
+3. #786 Implemented Magnetic Yaw in Simulator Telemetry interface as "T6"  @BlueFinBima 
+<details>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/38804987-4879-4276-8f37-da5a91051f52)
+</details>
+
+1. Telemetry interface arguments T1, T2, T3 & T6 have had their precision increased to three decimal places #789  @BlueFinBima 
+1. Additions to the existing 4-way hat switch to allow independent horizontal and vertical interface elements to be used.  #783  @BlueFinBima 
+<details>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/0fac8f1a-19a2-4a01-9f77-79ac0c313994)
+</details>
+
+1. Fix for bug #796 in Rotary Switch.  The Exit trigger now fires when the switch moves out of the final switch position  @BlueFinBima 
+1. AH-64D Apache Glass Reflection Opacity control in Profile Editor added to MFDs, TEDAC, and EUFDs  @BlueFinBima 
+<details>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/7ad2c8b6-8856-4ee1-a7b2-adfd3728ab19)
+</details>
+
+1. Metronome control to provide a regular trigger at a configurable frequency.  This is located in the "Special Controls" section of the Profile Editor Toolbox.   @BlueFinBima  Artwork contributed by @Shaftoe62
+<details>
+
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/d4ca192a-ec6b-4cea-94a0-7ee8b67433fb)
+</details>
+
+1. Fix for #788 which is a problem with an error message put out by the animated Linear Potentiometer control.  @BlueFinBima 
+1. Falcon Interface - Correction to Radio2 and IffTransponder FightData2 Entries @linknetx
+ 
+</details>
+</details>
+
+
+<details>
 <summary markdown="span">Click to see details of 1.6.605</summary>
 
 # Release 1.6.6050.1
