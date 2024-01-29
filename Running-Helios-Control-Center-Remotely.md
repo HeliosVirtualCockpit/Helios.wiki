@@ -1,7 +1,15 @@
 # Introduction 
 The general principles for how Helios Control Center runs on a second computer are set out in this [video](https://www.youtube.com/watch?v=78to_NENQT8)
 
-# Short Brain-Dump of Topics
+The high level activities are as follows:
+1. Edit profile on PC1 'DCS Export Configuration' to reflect PC2 IP address.
+2. In section below click 'Update DCS' (exports LUAs are updated) and save.
+3. Copy profile to PC2.
+4. Open Profile Editor on PC2 and open copied profile.
+5. Reset Monitors (configure as desired) and save.
+6. Run Control Center on PC2 with the profile and start DCS. This is working correctly. Gauges are working on PC2!
+
+## Brain-Dump of Topics
 
 * "Setup DCS" to declare the remote IP address interface
   * DCS and Helios Control Center always communicates over a network, but for a single machine setup, the IP address which DCS communicates with is 127.0.0.1 which is often referred to as LocalHost and is an alias IP address for the current machine.  To be able to tell DCS which machine your Helios Control Center will be running on, first you need to know the IP V4 address of that machine.  Microsoft provides the following information to [find your IP address](https://support.microsoft.com/en-us/windows/find-your-ip-address-f21a9bbc-c582-55cd-35e0-73431160a1b9).  The information you need is the information in the **IPv4 address** field.  If there is a forward slash (eg 192.168.1.4/24) in the information, the address is the four sets of numbers before the '/'.
