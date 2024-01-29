@@ -18,15 +18,19 @@ The general principles for how Helios Control Center runs on a second computer a
   * Press the settings / cog icon at the top right of the screen and you will be returned to the Interface panel, and this time you will be able to press the *Setup DCS*
 
 [[https://github.com/HeliosVirtualCockpit/Pages/blob/master/docs/SetupDCS.png|Setup DCS]]
-***
-* Different monitor configurations
+
+* There is no need to change Helios settings on the PC running Helios Control Center & the aircraft profile.
 
 ***
-
-
-* Viewport setup
+## Different monitor configurations
+If you have different monitor configurations on the two PC's, then Helios Profile Editor needs to be run on the PC where the Helios profile needs to run and a `Reset Monitors` operation will need to be performed on the profile. 
 ***
-* IRIS
+
+## Viewport setup
 ***
-* KeyReceiver
+## IRIS
+If the profile requires Viewports, then Iris Server can be used on the PC running DCS World, and the Iris Client can run on the PC running the Control Center and Profile.  Iris will capture the viewport which is rendered by DCS World, and transport it over the network to the PC running the profile and render the viewport there. 
+***
+## KeyReceiver
+If the profile uses the keyboard interface to send commands to DCS, then the Key Receiver will need to be installed on the PC running DCS World.
 
