@@ -1,4 +1,37 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.607</summary>
+
+# Release 1.6.6070.2
+## User Notes
+This release is predominantly bug fixes affecting AH-64D, AJS-37, F-15E, A-10C, along with new fucntion for Falcon BMS and the ability to use individual display lines for the F-15E ODU.  There are significant changes to the AJS-37 Viggen which were contributed by @usagiyon.
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+* AH-64D EUFD - Rename IDM rocker to DL rocker in line with change in 2.9.3.51704   @BlueFinBima 
+* F-15E ODU Fix for missing ILS decimal point. @BlueFinBima 
+* Added Exception handling of missing HUD Behavior elements @Todd1215 
+* Added Vertical Flip option along with one function that will flip one or all axis @Todd1215 
+* Exposing the Glass Opacity and Requires Patches properties on AH-64D CMWS, MFD, EUFD & TADS controls. @BlueFinBima 
+* #808 Add UFC Buttons for ECCM and IDM R/T to the A-10C II interface @BlueFinBima 
+* Multiple AJS37 interface changes @usagiyon
+* AJS37 Argument 464 fix in the softinterface reported in [Discord](https://discord.com/channels/434241908492075010/772501636777508934/1206236029930184774)  @usagiyon
+* Correction for #800 virpil indicator issue BY Removal of the test for ProductName and replaced it with a test against part of the interface path @BlueFinBima 
+* SoftInterface Change mirroring the Helios change in #805. @BlueFinBima 
+* Fix to address problems in the AH-64D Keyboard Unit scratchpad relating to clearing and blinking #805 @BlueFinBima 
+* Fix for https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/issues/10 F-15E Arg 524 Left BulkHead NCTR Enable switch has no OUTPUT to DCS. Input is now functioning correctly. @BlueFinBima   
+* Adjutments to F-15E UFC Display Line to allow it to be used as a template.  The template is also included but disabled using the file externsion of `.prototype`.  *Note* The F-15E UFC font needs to be installed on the Windows machine to allow this template to work.  @BlueFinBima 
+* Add opacity control to the CMWS display, and integrate the AH-64D-KU and AH-64D-CMWS TTF fonts (from @Shaftoe62 ) into the KU's and CMWS including resizing of the text portions of both.  #799  @BlueFinBima 
+* Adjusting the serialize/deserialize for the AH-64D TEDAC, as well as the template for the TEDAC. @BlueFinBima 
+* Correct Vehicle Impersonation Status messaging in Profile Editor's Interface Status panel - mainly related to non-impersonation.  @BlueFinBima 
+* Added missing License Text for RectpackSharp @BlueFinBima 
+* Update Interfaces Submodule for pick up P-47D switch position changes for 2139, 2141 & 2143 @BlueFinBima 
+</details>
+
+</details>
+<details>
 <summary markdown="span">Click to see details of 1.6.606</summary>
 
 # Release 1.6.6060.3
