@@ -47,6 +47,9 @@ This message can be misleading.  Currently, it is very likely you just have modi
  - Restart Control Center and see if the problem is gone
  - You can now move the slider back towards the left somewhat to fine tune the suppression delay to your liking
 
+# My Touchscreen does not respond to touches
+See this article on [Windows 11 setup](https://github.com/HeliosVirtualCockpit/Helios/wiki/Touch-Screen-Problems-Which-Are-Not-Resolved-by-Control-Center-Preferences)
+
 # I get write permission errors from Control Center, Profile Editor, or the HeliosPatching helper application
 
 These can look like an exception with a message like "Access to.... denied" or various error dialog boxes, based on what build of Helios you have.  In most cases, there will have been an anti virus popup in the notification area previously.  A third party program writing to your Documents folders is now considered a risk by modern anti virus software.  It is trying to prevent ransom-ware programs from writing your Documents, but it is isn't smart enough to understand that these files are written and owned by Helios (Helios only ever writes to "Documents\Helios".)  So you will likely have to find the popup message to click on it and give permission or go into your anti virus software configuration and give permission to the following applications to write the "Documents\Helios" folder:
