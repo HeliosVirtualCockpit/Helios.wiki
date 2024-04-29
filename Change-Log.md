@@ -1,4 +1,39 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.608</summary>
+
+# Release 1.6.6080.2
+
+## User Notes
+This release is mainly minor adjustments and bug fixes across many components from Falcon/BMS to Mi-24P.  See the details section if you want to know more.  The F-15E Plug-in has now been withdrawn from this release and the contents of this plugin are contained within the main Helios installation.
+
+## Developer Notes
+
+* Mi-24P interface changes for R60.  @usagiyon
+* Changes to the DCS BIOS F-16 JSON interface. @medievalbunny
+* Improvements and corrections to the Mirage-F1 EE interface. @NoNoBear
+* New Mirage-F1 patches added to move the destination folder for those patches #810.  @BlueFinBima
+* F-16C project creation and assets moved into new dll (with re-directions).  @BlueFinBima
+* Added F-16C Block 50 Fuel gauge #811.  @BlueFinBima
+* Adding hidden & untested DCS F-16C interface.  @BlueFinBima     
+* Fix for #821 which is an unhandled DirectX exception when the device is unplugged from the computer when the DirectX interface for that device is open in Profile Editor.  @BlueFinBima
+* Removal of old VendorUsbCommunications project files.  @BlueFinBima
+* AV-8B Front Cockpit "Mega-gauge" did not allow access to the gain rocker on the right MPD because it was being eclipsed by the Flight Instruments panel.  Re-ordered the sub-panels, moving the Right MPD to be in front of the flight instruments.  @BlueFinBima
+*  Fix for #819 which is a problem with the A-10C CDU brightness rocker. @BlueFinBima 
+*  Fix for #816 which is a problem introduced by a Mirage 2000C module change to the way in which the display data in the PCN is exported.  This change interprets the segments and translates to characters which can be displayed using a font.   @BlueFinBima
+*  Move the F-15E into the main Helios installer.  @BlueFinBima
+*  AH-64D Interface TEDAC display mode switch positions reversed to address #814.  @BlueFinBima 
+*  Refactoring the Calibrations for the gauges in the DCS F-15E Interface.  @BlueFinBima 
+*  Improved handling of exception during Initialization caused by invalid ImagePath making the creation of a URI fail #813.  @BlueFinBima 
+*  AH-64D EUFD - Rename IDM rocker to DL rocker in line with change in 2.9.3.51704.  @BlueFinBima 
+*  F-15E ODU Fix for missing ILS decimal point.  @BlueFinBima
+### Falcon BMS
+*  Added Exception handling of missing HUD Behavior elements for Falcon/BMS.  @Todd1215 
+*  Falcon Texture Display - Add ability to flip the image in the horizontal & vertical planes.  @Todd1215
+
+[Full change notes from previous releases](https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log)
+
+</details>
+<details>
 <summary markdown="span">Click to see details of 1.6.607</summary>
 
 # Release 1.6.6070.2
