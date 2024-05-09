@@ -7,7 +7,9 @@
 This release is mainly minor adjustments and bug fixes across many components from Falcon/BMS to Mi-24P.  See the details section if you want to know more.  The F-15E Plug-in has now been withdrawn from this release and the contents of this plugin are contained within the main Helios installation.
 
 ## Developer Notes
-
+* "Lock Aspect Ratio" layout setting to assist with resizing controls in Profile Editor.  @BlueFinBima 
+* Refactor for the F-15E UFC to simplify the images, and hopefully cure the disappearing background images.  @BlueFinBima 
+* Added "Enable" action alternating False/True "Tick Tock" trigger for the Metronome control @BlueFinBima 
 * Mi-24P interface changes for R60.  @usagiyon
 * Changes to the DCS BIOS F-16 JSON interface. @medievalbunny
 * Improvements and corrections to the Mirage-F1 EE interface. @NoNoBear
