@@ -1,16 +1,19 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.608</summary>
+# Release 1.6.6080.5
 
-# Release 1.6.6080.2
+## Uninstall the F-15E Plugin (if it is installed) **before** installing this release of Helios!
 
 ## User Notes
-This release is mainly minor adjustments and bug fixes across many components from Falcon/BMS to Mi-24P.  See the details section if you want to know more.  The F-15E Plug-in has now been withdrawn from this release and the contents of this plugin are contained within the main Helios installation.
+This release is mainly minor adjustments and bug fixes across many components from Falcon/BMS to Mi-24P.  See the details section if you want to know more.  
+The F-15E Plug-in has now been withdrawn from this release and the contents of this plugin are contained within the main Helios installation.
 
 ## Developer Notes
 * "Lock Aspect Ratio" layout setting to assist with resizing controls in Profile Editor.  @BlueFinBima 
 * Refactor for the F-15E UFC to simplify the images, and hopefully cure the disappearing background images.  @BlueFinBima 
-* Added "Enable" action alternating False/True "Tick Tock" trigger for the Metronome control @BlueFinBima 
+* Added "Enable" action and alternating False/True "Tick Tock" trigger for the Metronome control.  There is also a trigger which is the inverse of TickTock. @BlueFinBima 
 * Mi-24P interface changes for R60.  @usagiyon
+* Mi-24P patches and viewports - Map & TV.  The TV remains a work in progress so please don't open any issues relating to the partial implementation.  @BlueFinBima
 * Changes to the DCS BIOS F-16 JSON interface. @medievalbunny
 * Improvements and corrections to the Mirage-F1 EE interface. @NoNoBear
 * New Mirage-F1 patches added to move the destination folder for those patches #810.  @BlueFinBima
