@@ -1,4 +1,37 @@
 <details>
+
+<summary markdown="span">Click to see details of 1.6.609</summary>
+
+# Release 1.6.6090.2
+## User Notes
+Main items for this release are Gauges for the F-5E-3 aswell as various assets for the Tiger II have been added to this release.  **Early** patches and viewport templates for HeatBlur's F-4E Phantom have been incorporated into Helios.  As usual, there is a smattering of bug fixes too (see Developer Notes)
+
+## Developer Notes
+
+<details>
+* Patches and Viewport Templates for HeatBlur's F-4E.  The DSCG viewports appear to just export as green screens at this point in Early Access.  _If you know of an improvement to the DSCG patches, then please let us know._  @BlueFinBima Testing by @usagiyon
+
+* F-5E-3 Gauges.  Visuals by @MadKreator37 and Gauge coding with interface changes by @BlueFinBima #595
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/80f8cf73-03f0-48cc-827f-8d4175a27bf4)
+
+* F-5E-3 Toolbox knobs, switch, button templates and assorted indicator images by @MadKreator37    
+* Falcon Simulator controls moved in the Toolbox to more relavant catagories. You'll find F-16 specific controls / guages under Falcon Simulator F-16. Common controls will be under Falcon Simulator.  @Todd1215 
+* F-16C_50 interface fix to resolve duplicate errors for 184 and 185.  @BlueFinBima https://github.com/HeliosVirtualCockpit/HeliosInterfaces/issues/17 @BlueFinBima 
+* Update the Mirage F1 patches and Viewports.  #810 @BlueFinBima 
+* Profile Editor "Aspect Locking" for controls Visual.  This setting is deliberately not persisted in the profile.  @BlueFinBima       
+![image](https://github.com/HeliosVirtualCockpit/Helios/assets/18526232/aad0e781-8ed8-45d1-9492-ebac92c5a76d)
+* Refactoring the F-15E UFC to simplify the images, and hopefully cure the disappearing background images. @BlueFinBima 
+* Darken the background colours of the F-16C-50 Fuel gauge.  @BlueFinBima 
+</details>
+
+[Full change notes from previous releases](https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log)
+
+Iris Screen Exporter can be downloaded [here](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest)
+
+</details>
+
+<details>
+
 <summary markdown="span">Click to see details of 1.6.608</summary>
 # Release 1.6.6080.5
 
