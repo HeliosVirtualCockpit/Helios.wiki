@@ -11,7 +11,7 @@ Note: you can get command line NuGet here: https://www.nuget.org/downloads
 
 - Clone the repo
 - Check out the branch you wish to build
-- Before opening any solution file, just do ```nuget restore Helios.sln``` in the root of your repo clone
+- Before opening any solution file, just do ```nuget restore BuildMeFirst.sln``` and ```nuget restore Helios.sln``` in the root of your repo clone
 - Build BuildMeFirst.sln (don't open Helios.sln yet!); this will download submodules and create files needed for Helios.sln
 - Now open and [build Helios.sln](#build-helios)
 
