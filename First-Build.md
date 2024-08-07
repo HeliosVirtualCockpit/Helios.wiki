@@ -20,6 +20,7 @@ Note: you can get command line NuGet here: https://www.nuget.org/downloads
 
 - Clone the repo
 - Check out the branch you wish to build
+- run ```nuget restore BuildMeFirst.sln```
 - run ```nuget restore Helios.sln```
 - run ```build test```
   - this will do the prebuild, install submodules, generate templates, build Helios, and build an installer with the default version number
