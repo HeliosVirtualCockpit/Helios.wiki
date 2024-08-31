@@ -1,5 +1,72 @@
 <details>
 
+<summary markdown="span">Click to see details of 1.6.610</summary>
+
+# Release 1.6.6100.1
+## User Notes
+This release contains an interface and associated artefacts for the CH-47F Chinook from Eagle Dynamics.  Since the CH-47F is still in Early Access, it is anticipated that future changes by ED will require further updates to Helios.  There are changes to the Falcon BMS F-16 MFDs and Hydraulic Pressure gauges as well as support for Version 21.
+There have been changes to several Helios controls to enable easier implementation of advanced binding in profiles.  There has also been a number of bug fixes
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+### CH-47F Chinook
+
+* Interface for the DCS CH-47F Chinook from Eagle Dynamics @bluefinbima
+* MFD controls (autobinding).  Artwork & Testing @MadKreator37, implemented by @BlueFinBima
+* Two-part CDU (autobinding) added.  Artwork & Testing @MadKreator37, implemented by @BlueFinBima
+* Complete the SFDs and RWR.  Artwork & Testing @MadKreator37, implemented by @BlueFinBima
+* RADALT and Temperature gauges added.  @bluefinbima
+![image](https://github.com/user-attachments/assets/0fadb0c9-9faf-4d1f-a7b3-193688f35d9b)
+
+* Added CH-47F Patches and Viewport Templates.  Patch changes supplied by @madkreator37 and implemented by @bluefinbima
+
+### Falcon BMS
+* Added header version 21 @Todd1215 
+* Tacan ILS Frequency @Todd1215 
+* Refactored the BMS Hydraulic Pressure Gauge to reduce code duplication. @Todd1215 
+* Falcon Simulator F-16 MFDs Code Simplification @linknetx 
+* Falcon Simulator F-16 MFDs Added Release Triggers @linknetx 
+
+### AH-64D Apache    
+* Fix for AH-64D Apache TEDAC viewport have not being "TEDAC" #834 @BlueFinBima
+* Fix for AH-64D KU and CMWS displays #829 @BlueFinBima
+* Fixes for Apache Left Hand Grip toggles being incorrectly defined in the interface. @BlueFinBima
+
+### A-10C
+* A-10C Change to ArgId 62 because it had a duplicate name.  @BlueFinBima
+
+### Profile Editor
+* Viewport and ViewportTemplate models altered to allow category names to be specified, and F/A-18C, AV8B, AH64D and a few others have had their categories changed to reduce the number of toolbox folders. @BlueFinBima
+* Recategorized Falcon Simulator controls and gauges to Falcon BMS  @Todd1215 
+* Fix for Iris configuration creation not working for remote. @BlueFinBima
+* Corrections to Iris configuration causing Iris-Server to issue an exception due to missing 'GlobalImageAdjustment' elements.  @BlueFinBima
+* LinearPotentiometerDetentAnimated changes to support triggering when detents are hit and also when the detent has been pushed through. @BlueFinBima
+![image](https://github.com/user-attachments/assets/23388e22-2041-47c7-a5a4-58195fc089a7)
+
+* RotaryEncoder changes to support two button interface elements. @BlueFinBima
+* New variant of the Rotary Encoder to allow rotation of the image when the in-game encoder moves. @BlueFinBima
+![image](https://github.com/user-attachments/assets/29d70f6d-1a41-43db-b1d3-597361e55cb4)
+
+* Reversal of swipe direction added to the two 'Animated Linear Potentiometers'. @BlueFinBima
+![image](https://github.com/user-attachments/assets/b9278758-b5d1-4ec3-9971-dde8b72fd561)
+
+* #801 Feature request to have private fonts appear in the Font Chooser.  @bluefinbima
+![image](https://github.com/user-attachments/assets/925c5496-74bc-48c9-b82d-2c56f5848960)
+
+* Implement Stretch property for fonts which is a fix for part of #801 .  @BlueFinBima
+* Added an APN209 font, and changes made to the RadAlts for the CH-47F and the UH-60L to use it. @BlueFinBima
+* Add a 'Released' trigger to the Potentiometer knob. @BlueFinBima
+![image](https://github.com/user-attachments/assets/d79f4e02-3d98-4f8f-9166-c622cea7dc3f)
+
+* Changes to the DCS monitor setup Lua for combined profiles to allow the same Viewport name to be used in different positions with different vehicles.  @BlueFinBima
+
+</details>
+
+</details>
+<details>
+
 <summary markdown="span">Click to see details of 1.6.609</summary>
 
 # Release 1.6.6090.2
