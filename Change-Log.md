@@ -36,6 +36,7 @@ There have been changes to several Helios controls to enable easier implementati
 
 ### A-10C
 * A-10C Change to ArgId 62 because it had a duplicate name.  @BlueFinBima
+* The Backup ADI gauge has had the direction of the pitch adjustment reversed and the artwork for the tape and wings has been updated.  This change has necessitated a minor change to arg ID 66 in the both of the versions of the A-10C.  This change is from a RotaryEncoder to an Axis.  #832  @BlueFinBima 
 
 ### Profile Editor
 * Viewport and ViewportTemplate models altered to allow category names to be specified, and F/A-18C, AV8B, AH64D and a few others have had their categories changed to reduce the number of toolbox folders. @BlueFinBima
