@@ -1,11 +1,13 @@
+
+<details>
+<summary markdown="span">Click to see details of 1.6.611</summary>
+
 # Release 1.6.6110.1
+
 ## User Notes
 This release is generally fixing bugs, however there are a number of functional changes to controls.  Finally, this release ships viewport patches and templates for the OH-58D Kiowa Warrior.
 
 ## Developer Notes
-
-<details>
-<summary markdown="span">Click to see details of 1.6.611</summary>
 
 * Addition of Rotary Encoder and Rotary Potentiometer controls with a clickable center section. @BlueFinBima 
 * OH-58D Kiowa Warrior patches and templates.  Core data and testing by @Klitsmell  
