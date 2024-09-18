@@ -1,3 +1,38 @@
+# Release 1.6.6110.1
+## User Notes
+This release is generally fixing bugs, however there are a number of functional changes to controls.  Finally, this release ships viewport patches and templates for the OH-58D Kiowa Warrior.
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see details of 1.6.611</summary>
+
+* Addition of Rotary Encoder and Rotary Potentiometer controls with a clickable center section. @BlueFinBima 
+* OH-58D Kiowa Warrior patches and templates.  Core data and testing by @Klitsmell  
+* Fixes for `FileSystemWatcher` for changes to images made outside of Profile Editor. #837  @BlueFinBima 
+* Fix for private fonts not being restored correctly from the Use Stored Font button in the Font Chooser.  @BlueFinBima 
+* Changes to the naming of files for the IRIS configuration.  @BlueFinBima 
+* Fix for calibrations being incorrectly defined without max values.  Chinook RadAlt, and F-16 Fuel Gauge fixed, and changes made to Chinook, Strike Eagle and Viper DCS interfaces.  @BlueFinBima 
+* Fix for exception thrown in Switch due to the deserialization of arg 395 in the AH-64D JSON interface.  This is caused by the Export format not being available when deserialising the JSON interface.  @BlueFinBima 
+* #839 Fix to correct `Allow Interaction` on the Indicator.  The default was also incorrectly set to True, and this has also been corrected.  Serialization and Deserialization have also been changed to set the default to false.   @BlueFinBima
+* Fixed incorrect font name in the Green Light template.  @BlueFinBima 
+* Add DCS interface to the minimal Iris viewport profile so that the MonitorSetup config knows which vehicle is being configured.  @BlueFinBima
+ * Change to code in Linear Potentiometer Animated (with Detent)  which calculates whether new triggers need to be added when a new detent has been added.  This was needed due to a new trigger which was not related to a detent. @BlueFinBima
+* Fix for Exception in DCS Monitor setup when combining viewports after 1.6.6100.4  @BlueFinBima 
+   
+### CH-47F Chinook
+* Minor changes to the CH-47F interface and Longitudinal stick position gauge. @BlueFinBima
+* Change to arg 1460 to ScaledNetworkValue & expose the unscaled number.  @BlueFinBima 
+* Longitudinal Stick Position indicator gauge added.  @BlueFinBima
+* CH-47F Interface - Export precision increased for VHF Radio args 1223, 1229 - 1232.  The latter changed from Binding Type Text to Numeric. @BlueFinBima
+* Changes to the CH-47F interface Interphone ICS  to work with the PotentiometerClickable. @BlueFinBima
+* Minor adjustments to the artwork for the CH-47F CDU to allow some buttons to be better aligned.  @MadKreator37 
+* Minor changes to Switch control to correct issues with the  incrementalPulseSwitch functionality.  Change made to CH-47F Radio Preset Frequency arg 1223 to make use of this. @BlueFinBima
+* ConditionalImageRefresh altered in IRefreshableImage controls to protect against null strings for images.  Also fixed the setting of CH-47F SFD indicator OffImage being incorrectly set to null.  #837 @BlueFinBima
+* Engine Power lever autobinding control added to the toolbox. @BlueFinBima
+ 
+</details>
+
 <details>
 
 <summary markdown="span">Click to see details of 1.6.610</summary>
