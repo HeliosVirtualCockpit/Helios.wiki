@@ -2,17 +2,19 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.611</summary>
 
-# Release 1.6.6110.1
-
+# Release 1.6.6110.3
 ## User Notes
 This release is generally fixing bugs, however there are a number of functional changes to controls.  Finally, this release ships viewport patches and templates for the OH-58D Kiowa Warrior.
 
 ## Developer Notes
 
-* Addition of Rotary Encoder and Rotary Potentiometer controls with a clickable center section. @BlueFinBima 
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+* Addition of Rotary Encoder and Rotary Potentiometer controls with a clickable center section.  There are also versions with indicator images.  @BlueFinBima 
 * OH-58D Kiowa Warrior patches and templates.  Core data and testing by @Klitsmell  
 * Fixes for `FileSystemWatcher` for changes to images made outside of Profile Editor. #837  @BlueFinBima 
-* Fix for private fonts not being restored correctly from the Use Stored Font button in the Font Chooser.  @BlueFinBima 
+* Fix for private fonts not being restored correctly from the `Use Stored Font` button in the Font Chooser.  @BlueFinBima 
 * Changes to the naming of files for the IRIS configuration.  @BlueFinBima 
 * Fix for calibrations being incorrectly defined without max values.  Chinook RadAlt, and F-16 Fuel Gauge fixed, and changes made to Chinook, Strike Eagle and Viper DCS interfaces.  @BlueFinBima 
 * Fix for exception thrown in Switch due to the deserialization of arg 395 in the AH-64D JSON interface.  This is caused by the Export format not being available when deserialising the JSON interface.  @BlueFinBima 
@@ -23,6 +25,7 @@ This release is generally fixing bugs, however there are a number of functional 
 * Fix for Exception in DCS Monitor setup when combining viewports after 1.6.6100.4  @BlueFinBima 
    
 ### CH-47F Chinook
+* Changes to the CH-47F interface to reverse operation of the parking brake, and the pull function of the Fire Handles. @BlueFinBima
 * Minor changes to the CH-47F interface and Longitudinal stick position gauge. @BlueFinBima
 * Change to arg 1460 to ScaledNetworkValue & expose the unscaled number.  @BlueFinBima 
 * Longitudinal Stick Position indicator gauge added.  @BlueFinBima
@@ -33,6 +36,11 @@ This release is generally fixing bugs, however there are a number of functional 
 * ConditionalImageRefresh altered in IRefreshableImage controls to protect against null strings for images.  Also fixed the setting of CH-47F SFD indicator OffImage being incorrectly set to null.  #837 @BlueFinBima
 * Engine Power lever autobinding control added to the toolbox. @BlueFinBima
  
+</details>
+
+[Full change notes from previous releases](https://github.com/HeliosVirtualCockpit/Helios/wiki/Change-Log)
+
+Iris Screen Exporter can be downloaded [here](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest) 
 </details>
 
 <details>
