@@ -6,6 +6,8 @@ For Capt Zeen's profiles, there is a discord server where you can post your ques
 
 [Capt Zeen's Profile Support Discord](https://discord.gg/S63KqxC)
 
+[![Chat on Discord](https://dcbadge.limes.pink/api/server/S63KqxC)](https://discord.gg/S63KqxC)
+
 # Other developers
 
 Dear other profile developers: please submit your contact information to a Helios developer for inclusion here.
