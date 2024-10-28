@@ -1,1 +1,1 @@
-1. [[OH-6A Cayuse|DCS Interface Creation Example OH-6A]]
+1. [[OH-6A Cayuse|DCS Interface Creation Example OH6A]]
