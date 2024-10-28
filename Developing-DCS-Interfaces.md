@@ -52,4 +52,6 @@ The JSON Style 3 interface solves all these shortcomings.  In fact, it was creat
 
 Unfortunately, there is a large body of documentation on the web that directs people to develop interfaces in this style.  If a contributor would create documentation on how to develop a JSON interface from scratch instead, this would represent a great step forward.
 
-[Creating a DCS Interface Example Method - This definitely does not create the "great step forward" requested in the paragraph above](Creating a DCS Interface Example Method)
+One practical problem with developing JSON interfaces directly, is the inability to add comments to the JSON.  Comments are pretty much essential when developing an interface, so unless a fully automated mechanism to parse the DCS Lua files directly into JSON can be created, some additional tooling will be extremely useful for the manual creation of Style 3 interfaces.   
+
+One example approach to creating a DCS Interface is [[here|Creating a DCS Interface Example Method]] but it definitely does not create the "great step forward" requested above, however it might prove useful to someone.
