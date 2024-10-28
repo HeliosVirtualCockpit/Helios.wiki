@@ -51,3 +51,5 @@ Sometimes the ```GenericInterface``` does not have enough values or the correct 
 The JSON Style 3 interface solves all these shortcomings.  In fact, it was created specifically to CaptZeen's requirements and also to the requirements of derammo's DCS-BIOS interface importing work. 
 
 Unfortunately, there is a large body of documentation on the web that directs people to develop interfaces in this style.  If a contributor would create documentation on how to develop a JSON interface from scratch instead, this would represent a great step forward.
+
+[Creating a DCS Interface Example Method - This definitely does not create the "great step forward" requested in the paragraph above](Creating a DCS Interface Example Method)
