@@ -27,4 +27,4 @@ Creation of new DCS Interfaces for Helios can be done in many ways.  Programmati
 1. Remove the `-g` from Profile Editor project's properties
 1. Contribute the Style 2 / Style 3 interface to the HeliosInterfaces project, and add the new file(s) to the InterfaceFiles project in the Helios solution.
 
-More information about parsing the DCS files for a module can be found here. 
+More information about parsing the DCS files for a module can be found [[here|DCS-Interface-Creation-Examples]]. 
