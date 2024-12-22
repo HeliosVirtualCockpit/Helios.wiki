@@ -1,6 +1,7 @@
 
 <details>
 <summary markdown="span">Click to see details of 1.6.612</summary>
+
 # Release 1.6.6120.1
 
 ## User Notes
