@@ -2,8 +2,11 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.612</summary>
 # Release 1.6.6120.1
+
 ## User Notes
+
 This release includes the DCS interface for the community mod OH-6A Cayuse from Tobsen and Eightball.  It also contains a RWR patch and template for the F-5E **2024**.  There are a number of bug fixes included in this release. 
+
 ## Developer Notes
 
 1. Implement hostname support for DCS interfaces.  _The Hostname needs to resolve to an IP V4 address_.  This will require a Setup DCS to be performed to rewrite HeliosExport16.lua (#857) @BlueFinBima 
