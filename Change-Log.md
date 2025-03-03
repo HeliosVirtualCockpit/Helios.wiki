@@ -1,3 +1,31 @@
+<details>
+<summary markdown="span">Click to see details of 1.6.613</summary>
+
+# Release 1.6.6130.1
+## User Notes
+This release contains a little reprise for the F/A-18C toolbox controls to give more auto-binding, and the capability to switch to a more night appropriate image set.  The DCS Additional Viewport Interface now has the ability to patch community mods which have been installed into the Saved Games directory.  Finally there are a few bug fixes to the F/A-18C and A-10C interfaces.  
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+1.  A-10C and A-10C II interface fixes to resolve switch operation of the Oxygen Energency Lever and the Electrical Inverter switch #864 @BlueFinBima @MadKreator37 
+2. New capability for the DCS Additional Viewport interface to allow patches to be applied to community mods. @BlueFinBima 
+3. Implementation of alternate image capability for the F/A-18C hornet and added AutoBinding capability for F/A-18C Gauges and MFCDs (#863).  Many images for this supplied by @niru-27 .   @BlueFinBima 
+4. All of the Helios supplied F/A-18C toolbox components now have NVG capabilities @BlueFinBima 
+5. The F/A-18C MPCDs have had Viewport Extents added to them. @BlueFinBima 
+6. CompositeVisual has been extended to allow the creation of default input bindings which have a luascript trigger. @BlueFinBima 
+7. F/A-18C vertical velocity indicator in the toolbox has been resized to 300x300.
+8. Fix for the background of the F/A-18C Barometric Altimeter.
+9. FA-18C JSON Interface Centerline Switch label correction. #858 @MadKreator37
+10. Anti-clockwise potentiometer rotation enablement (non-continuous) @BlueFinBima
+11. The Iris Partial Configuration filename created by the DCS Monitor Setup interface now has a more reasonable file name.  @BlueFinBima 
+12. AH-64D Altimeter gauge now has the hundreds drum digit set to 0 to match the in-game altimeter. @BlueFinBima
+     
+</details>
+
+</details>
 
 <details>
 <summary markdown="span">Click to see details of 1.6.612</summary>
