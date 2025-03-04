@@ -15,14 +15,15 @@ This release contains a little reprise for the F/A-18C toolbox controls to give 
 3. Implementation of alternate image capability for the F/A-18C hornet and added AutoBinding capability for F/A-18C Gauges and MFCDs (#863).  Many images for this supplied by @niru-27 .   @BlueFinBima 
 4. All of the Helios supplied F/A-18C toolbox components now have NVG capabilities @BlueFinBima 
 5. The F/A-18C MPCDs have had Viewport Extents added to them. @BlueFinBima 
-6. CompositeVisual has been extended to allow the creation of default input bindings which have a luascript trigger. @BlueFinBima 
-7. F/A-18C vertical velocity indicator in the toolbox has been resized to 300x300.
-8. Fix for the background of the F/A-18C Barometric Altimeter.
-9. FA-18C JSON Interface Centerline Switch label correction. #858 @MadKreator37
-10. Anti-clockwise potentiometer rotation enablement (non-continuous) @BlueFinBima
+6. F/A-18C IAS VVI and Radar Altimeter recalibrations to improve the accuracy of the gauges.  @BlueFinBima  
+7. CompositeVisual has been extended to allow the creation of default input bindings which have a luascript trigger. @BlueFinBima 
+8. F/A-18C vertical velocity indicator in the toolbox has been resized to 300x300.
+9. Fix for the background of the F/A-18C Barometric Altimeter.
+10. FA-18C JSON Interface Centerline Switch label correction. #858 @MadKreator37
+11. Anti-clockwise potentiometer rotation enablement (non-continuous) @BlueFinBima
+12. Add reverse swipe clicktype to rotary controls.  @BlueFinBima 
 11. The Iris Partial Configuration filename created by the DCS Monitor Setup interface now has a more reasonable file name.  @BlueFinBima 
-12. AH-64D Altimeter gauge now has the hundreds drum digit set to 0 to match the in-game altimeter. @BlueFinBima
-     
+13. AH-64D Altimeter gauge now has the hundreds drum digit set to 0 to match the in-game altimeter. @BlueFinBima     
 </details>
 
 </details>
