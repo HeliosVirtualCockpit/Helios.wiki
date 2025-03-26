@@ -32,7 +32,13 @@
 * [Custom Drum](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Drum)
 * [Custom Tape](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Tape)
 * [Custom Gauge](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge)
+
+### Special Controls
+* [Calibration Filter](https://github.com/HeliosVirtualCockpit/Helios/wiki/Calibration-Filter)
 * [Screen Replicator](https://github.com/HeliosVirtualCockpit/Helios/wiki/Screen-Replicator)
+* [Wires](https://github.com/HeliosVirtualCockpit/Helios/wiki/Wires)
+* [Metronome](https://github.com/HeliosVirtualCockpit/Helios/wiki/Metronome)
+* [DCS Monitor Setup Script Appender](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS-Monitor-Setup-Script-Appender)
 
 ### Profile Distribution
 * Best Practises
