@@ -24,15 +24,15 @@ You do NOT need to have your monitor plugged into the video output ports on your
 ### Alternative things to try if you don't have an iGPU.
 
 1. Ensure Monitor refresh rates are equal or multiples of each other in Windows Display Settings.
-   1. Both screens set at 60Hz.  
-   2. Main screen at 120 Hz, Helios screen at 60Hz
-   3. Issue seems more prevalent when using mismatched (multiples) refresh rates ie. 144hz main and 60 Hz Helios.
-      1. In this case, see if you can force the 144hz down to 120hz. 
+   i. Both screens set at 60Hz.  
+   ii. Main screen at 120 Hz, Helios screen at 60Hz
+   iii. Issue seems more prevalent when using mismatched (multiples) refresh rates ie. 144hz main and 60 Hz Helios.
+      a. In this case, see if you can force the 144hz down to 120hz. 
 2. Try turning on V-sync.
-3. Try turning on G-sync.
+3. Try turning on G-sync (if applicable).
 4. Limit FPS in DCS to 60, 90, 120 etc. Multiples of 30 seem to work best.
 
-Although it doesn't seem like these should have an effect, they do. And most of the time they help.  As explained above, the input/output flow to/from DCS is complex and on some systems it doesn't take much to hinder that. The key is synchronization. It's important to try to get setting matched and limit your overhead on GPU and CPU to give DCS a little breathing room to communicate efficiently with Helios. 
+Although it doesn't seem like these should have an effect, they do. And most of the one or more will help.  As explained above, the input/output flow to/from DCS is complex and on some systems it doesn't take much to hinder that. The key is synchronization. It's important to try to get setting matched and limit your overhead on GPU and CPU to give DCS a little breathing room to communicate efficiently with Helios. 
 
 
 
