@@ -24,9 +24,9 @@ You do NOT need to have your monitor plugged into the video output ports on your
 ### Alternative things to try if you don't have an iGPU.
 
 1. Ensure Monitor refresh rates are equal or multiples of each other in Windows Display Settings.
-   a. Both screens set at 60Hz.  
-   b. Main screen at 120 Hz, Helios screen at 60Hz
-   c. Issue seems more prevalent when using mismatched (multiples) refresh rates ie. 144hz main and 60 Hz Helios.
+   1. Both screens set at 60Hz.  
+   2. Main screen at 120 Hz, Helios screen at 60Hz
+   3. Issue seems more prevalent when using mismatched (multiples) refresh rates ie. 144hz main and 60 Hz Helios.
       1. In this case, see if you can force the 144hz down to 120hz. 
 2. Try turning on V-sync.
 3. Try turning on G-sync.
