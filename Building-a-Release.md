@@ -1,10 +1,10 @@
 # Tools Installation
-- Install Visual Studio support for Installer Projects from here (works with 2019 also):
+- Install the Extension "Microsoft Visual Studio Installer Projects" from here (works with [2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects&ssr=false#overview) also):
 
 https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects
 
 <details>
-<summary markdown="span">Follow the instructions here to enable command line building of the installer (works with 2019 also)</summary>
+<summary markdown="span">Follow the instructions here to enable command line building of the installer (works with 2022 also)</summary>
 
 > the Microsoft Visual Studio 2017 Installer Projects extension now includes a command line helper tool for making the registry setting much easier to apply Microsoft Visual Studio 2017 Installer Projects
 Example paths of the tool (based on the version of Visual Studio installed)
