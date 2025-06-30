@@ -1,4 +1,29 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.614</summary>
+
+# Release 1.6.6140.1
+## User Notes
+This release delivers an interface for the new DCS F4U-1D Corsair as well as changes to the interfaces for the DCS CH-47F Chinook and DCS FW-190 A8.  The BMS Caution Panel has also been updated, and there have been some changes made to some DCS F/A-18C gauges.  Finally a new ClickType has been added to the Helios rotary controls.  Thanks to all contributors.   
+
+## Developer Notes
+
+<details>
+<summary markdown="span">Click to see more information about this release</summary>
+
+1. New F4U-1D Corsair interface and RP22 BatBomb viewport template @MadKreator37 .
+1. Corrections to CH-47F interface required by ED changes at 2.9.17.11733.  @MadKreator37 
+1. Improvements to the FW-190 A8 interface @MadKreator37 
+1. Refactoring of Falcon BMS Caution Panel component and missing file for Falcon Caution Panel added.  @Todd1215 
+1. Reduced duplicate code in Falcon BMS Caution Panel component. Implemented a more dynamically generated code. #868 @Todd1215 
+1. New needles for the DCS F/A-18C Hornet VVI and IAS gauges. @BlueFinBima
+1. DCS F/A-18C Hornet VVI and RadAlt re-recalibration.  @BlueFinBima 
+1. Reverse swipe clicktype added to rotary controls.  @BlueFinBima
+ 
+</details>
+
+</details>
+
+<details>
 <summary markdown="span">Click to see details of 1.6.613</summary>
 
 # Release 1.6.6130.1
