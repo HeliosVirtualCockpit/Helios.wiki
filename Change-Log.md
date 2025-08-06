@@ -1,4 +1,23 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.615</summary>
+# Release 1.6.615
+## User Notes
+This release delivers an interface for the DCS DH98 Mosquito FB Mk. VI as well as many auto-binding gauges and a Lever Panel.  There is fix for the erroneous "Not All Patches Have Been Installed" pop-up which can sometimes appear when DCS Patches are applied.  There is a new version of the Three-Way Toggle which has the ability to block movement into a switch position, and finally the limit on the Screen Replicator Controls refresh frequency has been raised from 10Hz to 60Hz, however higher refresh rates will impact performance.
+
+## Developer Notes
+
+1. Interface and auto-binding Toolbox controls for the DCS Mosquito FB Mk. VI.  It is **not** anticipated that every gauge will appear in the Toolbox over time.  @BlueFinBima & @MadKreator37
+<img width="865" height="314" alt="image" src="https://github.com/user-attachments/assets/47d51191-a3d0-4191-a68d-294fecd68691" />
+
+1. Doc files for many plugins have been converted to MarkDown format and the instructions corrected.
+
+1. New Locking Three Way toggle which allows profiles to block switch positions.  @BlueFinBima 
+
+1. Fix for #877 which is the pop-up dialog saying "Not All Patches Have Been Applied" - typically for the Community Mods PatchSet when no patches can be applied or have been excluded.  @BlueFinBima 
+
+1. Raise the Screen Replicator Control Frequency to 60Hz (from 10Hz) as requested by @MadKreator37 and Discord user @Eli (176864240060203008) @BlueFinBima 
+</details>
+<details>
 <summary markdown="span">Click to see details of 1.6.614</summary>
 
 # Release 1.6.6140.1
