@@ -15,7 +15,7 @@ This release delivers an interface for the DCS DH98 Mosquito FB Mk. VI as well a
 
 1. Fix for #877 which is the pop-up dialog saying "Not All Patches Have Been Applied" - typically for the Community Mods PatchSet when no patches can be applied or have been excluded.  @BlueFinBima 
 
-1. Raise the Screen Replicator Control Frequency to 60Hz (from 10Hz) as requested by @MadKreator37 and Discord user @Eli (176864240060203008) @BlueFinBima 
+1. Raise the Screen Replicator Control Frequency to 60Hz (from 10Hz) as requested by @MadKreator37 and Discord user @ Eli (176864240060203008) @BlueFinBima 
 </details>
 <details>
 <summary markdown="span">Click to see details of 1.6.614</summary>
