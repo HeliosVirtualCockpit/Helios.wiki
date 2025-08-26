@@ -37,8 +37,10 @@ If you have different monitor configurations on the two PC's, then Helios Profil
 ## Viewport setup
 ***
 ## IRIS
-If the profile requires Viewports, then Iris Server can be used on the PC running DCS World, and the Iris Client can run on the PC running the Control Center and Profile.  Iris will capture the viewport which is rendered by DCS World, and transport it over the network to the PC running the profile and render the viewport there. 
+If the profile requires Viewports, then Iris Server can be used on the PC running DCS World, and the Iris Client can run on the PC running the Control Center and Profile.  Iris will capture the viewport which is rendered by DCS World, and transport it over the network to the PC running the profile and render the viewport there.
+The latest version of Iris can be downloaded from the [Helios Virtual Cockpit Iris Repository](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/releases/latest).
+Further information is contained in the Iris ReadMe documentation which can be found [here](https://github.com/HeliosVirtualCockpit/Iris-Screen-Exporter/blob/master/README.md)
 ***
 ## KeyReceiver
-If the profile uses the keyboard interface to send commands to DCS, then the Key Receiver will need to be installed on the PC running DCS World.
+If the profile uses the keyboard interface to send commands to DCS, then the **Key Receiver** will need to be installed on the PC running DCS World.  The **Key Receiver** is installed by the main Helios installer.
 
