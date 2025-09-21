@@ -1,5 +1,5 @@
 ### Abstract
-The **Color Adjustment Effect** is a special control which when placed into a profile will apply a color adjustment via a shader which affects all[^1]. controls which have not explicitly been excluded from the effect.  It is expected that the primary use will be for easily changing a profile to a night-time variety.
+The **Color Adjustment Effect** is a special control which when placed into a profile will apply a color adjustment via a shader which affects all[^1] controls which have not explicitly been excluded from the effect.  It is expected that the primary use will be for easily changing a profile to a night-time variety.
 
 ***
 <img width="66" height="114" alt="image" src="https://github.com/user-attachments/assets/566fa03b-1953-407e-a4eb-1698ebeb8624" />
@@ -9,7 +9,8 @@ The **Color Adjustment Effect** can be found in the "Special Controls" section o
 
 > [!TIP]
 > All controls now have a "No Effects" tickbox in the layout section of their properties.  When this is ticked, the Color Adjustment Effect is not applied to that control. 
-> <img width="267" height="299" alt="image" src="https://github.com/user-attachments/assets/4cf79056-263c-4b1d-9efe-a7671f42efe8" />
+> 
+><img width="267" height="299" alt="image" src="https://github.com/user-attachments/assets/4cf79056-263c-4b1d-9efe-a7671f42efe8" />
 
 In the Appearance section of the properties, there are three controls to adjust the Red, Green and Blue content of the colors used in the controls.  The "Enabled" tick box allows the Effect to be viewed in Profile Editor, and it also is used to set the initial state of the Effect.
 
@@ -33,6 +34,6 @@ The **Color Adjustment Effect** has bindings to allow the colors to be adjusted 
 > The **Color Adjustment Effect** uses the GPU to apply changes via a shader.  It therefore takes GPU capacity from your simulator if running on the same PC.  There is no intention to supply the capability for user supplied shaders.
 
 
+***
+
 [^1]: Special Controls and Kneeboard features are excluded from the color adjustment.
-
-
