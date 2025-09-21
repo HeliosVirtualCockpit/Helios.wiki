@@ -39,6 +39,8 @@
 * [Wires](https://github.com/HeliosVirtualCockpit/Helios/wiki/Wires)
 * [Metronome](https://github.com/HeliosVirtualCockpit/Helios/wiki/Metronome)
 * [DCS Monitor Setup Script Appender](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS-Monitor-Setup-Script-Appender)
+* [Color Adjustment Effect](https://github.com/HeliosVirtualCockpit/Helios/wiki/Color-Adjustment-Effect)
+
 
 ### Profile Distribution
 * Best Practises
