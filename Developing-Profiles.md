@@ -32,6 +32,8 @@
 * [Custom Drum](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Drum)
 * [Custom Tape](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Tape)
 * [Custom Gauge](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge)
+* [Customer Gauge Ball](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge-Ball)
+* [Customer Gauge Cylinder](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge-Cylinder)
 
 ### Special Controls
 * [Calibration Filter](https://github.com/HeliosVirtualCockpit/Helios/wiki/Calibration-Filter)
