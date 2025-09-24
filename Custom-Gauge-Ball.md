@@ -50,7 +50,7 @@ All values used to rotate the Custom Gauge Ball are degrees.
 Two point Calibrations can be applied to the values arriving from an interface for each of the axes.
 
 >[!Note]
-> Calibrations are not applied to the "Set All Rotations" input binding because setting calibrations are already available on the `DCS.Common.DCSBallRotation` interface function.
+> Calibrations are not applied to the "Set All Rotations" input binding because setting calibrations are already available on the [`DCS.Common.DCSBallRotation`](https://github.com/HeliosVirtualCockpit/Helios/wiki/_new#dcsballrotation) interface function.
 
 <img width="464" height="348" alt="image" src="https://github.com/user-attachments/assets/61214435-93e9-418d-aaac-9704324b6a13" />
 
