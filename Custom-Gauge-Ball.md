@@ -1,6 +1,6 @@
 ## Abstract
 
-The Custom Gauge Ball control is a 3D Sphere which was primarily introduced to provide a more realistic component for an Attitude Indicator gauge. 
+The Custom Gauge Ball control is a 3D Sphere which was primarily introduced to provide a more realistic component for an Attitude Indicator gauge. This control can be found in the **Customer Controls** section of the Profile Editor Toolbox.
 
 <img width="74" height="110" alt="image" src="https://github.com/user-attachments/assets/a52ebc72-3a07-496b-8738-09ad74fc235e" />
 
@@ -63,14 +63,16 @@ The 3D Sphere is a relatively expensive in performance terms, and therefore a ne
 <img width="388" height="135" alt="image" src="https://github.com/user-attachments/assets/145f318a-1d32-40ad-9564-7729d4381da7" />
 
 ## Additional Information
-The built-in texture images used by Helios for 3D spheres are vector images which improves clarity when scaling.  These images can be used with the Custom  Gauge Ball.
+The built-in texture images used by Helios for 3D spheres are vector images which improves clarity when scaling.  These images can be used with the Custom  Gauge Ball.  
+
 | Resource Name | Image |
 | :---: | :-----------------------------------------------------------------------------------------: |
-| `{Helios}/Gauges/A-10/ADI/ADI-Ball.xaml` | <img width="369" height="132" alt="image" src="https://github.com/user-attachments/assets/a2ac0c88-60eb-4dcf-9da1-b646e77f0a5e" /> |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
+| `{Helios}/Gauges/A-10/ADI/ADI-Ball.xaml` | <img width="482" height="226" alt="image" src="https://github.com/user-attachments/assets/b2b30754-444b-4eab-a0a3-b06f986bfa86" /> |
+| `{M2000C}/Gauges/ADI/ADI_Ball.xaml` | <img width="481" height="327" alt="image" src="https://github.com/user-attachments/assets/8adea35b-541c-40d3-92c6-90f657c8b101" /> |
+| `{FA-18C}/Gauges/ADI/ADI-Ball.xaml` | <img width="481" height="123" alt="image" src="https://github.com/user-attachments/assets/50e0b431-05c5-4f71-9b34-77a74c1c3fb1" /> |
+| `{F-16C}/Gauges/ADI/Viper-ADI-Ball.xaml` | <img width="481" height="244" alt="image" src="https://github.com/user-attachments/assets/334029aa-e0b1-4b3a-9297-63ae3479d5db" /> |
+| `{AH-64D}/Images/SAI/adi_ball1.xaml` | <img width="478" height="123" alt="image" src="https://github.com/user-attachments/assets/d9a829b8-32a1-4b1a-8865-75ee4dc8b15b" /> |
+| `{Helios}/Gauges/Common/ChequerBoard.xaml` | <img width="482" height="245" alt="image" src="https://github.com/user-attachments/assets/f1a502dc-d27f-4c88-8f65-4a8067e01fa2" /> |
 
 
 ***
