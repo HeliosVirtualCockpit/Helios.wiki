@@ -65,9 +65,13 @@ The 3D Sphere is a relatively expensive in performance terms, and therefore a ne
 ## Additional Information
 The built-in texture images used by Helios for 3D spheres are vector images which improves clarity when scaling.  These images can be used with the Custom  Gauge Ball.
 | Resource Name | Image |
-| ---------------------------------------- | - |
-| `{Helios}/Gauges/A-10/ADI/ADI-Ball.xaml` | 
-<img width="369" height="132" alt="image" src="https://github.com/user-attachments/assets/a2ac0c88-60eb-4dcf-9da1-b646e77f0a5e" /> |
+| :---: | :-----------------------------------------------------------------------------------------: |
+| `{Helios}/Gauges/A-10/ADI/ADI-Ball.xaml` | <img width="369" height="132" alt="image" src="https://github.com/user-attachments/assets/a2ac0c88-60eb-4dcf-9da1-b646e77f0a5e" /> |
+| `` | |
+| `` | |
+| `` | |
+| `` | |
+
 
 ***
 
