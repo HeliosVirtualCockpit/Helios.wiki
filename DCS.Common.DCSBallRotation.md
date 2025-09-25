@@ -1,6 +1,6 @@
 ## DCSBallRotation
 
-This is a control which is used for combining an X, Y & Z rotation in DCS, and passing the result to Helios as a single export item.  This is beneficial 
+This is a function which is used for combining an X, Y & Z rotation in DCS, and passing the result to Helios as a single export item.  This is beneficial 
 because it can reduce the numbers of render operations performed by Helios which can help performance.
 
 ## Creating a new combined export item
