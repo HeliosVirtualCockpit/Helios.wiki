@@ -47,7 +47,8 @@ Hopefully this is what you would expect.
 All values used to rotate the Custom Gauge Ball are degrees. 
 
 ## Calibrations
-Two point Calibrations can be applied to the values arriving from an interface for each of the axes.
+Calibrations are used map the input values coming from DCS to the number of degrees needed to rotate an axis by the expected amount.  Two point Calibrations can be applied to the values arriving from an interface for each of the axes.  For example, an argument that exports a value in the range `-1 to 1` from DCS (known as the **input**) might get mapped to values from `180 to -180` degrees to match the expected axes rotation (and direction) needed by the gauge (the **output**). 
+
 
 >[!Note]
 > Calibrations are not applied to the "Set All Rotations" input binding because setting calibrations are already available on the [`DCS.Common.DCSBallRotation`](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS.Common.DCSBallRotation) interface function.
