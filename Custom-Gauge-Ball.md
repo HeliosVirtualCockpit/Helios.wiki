@@ -65,6 +65,9 @@ The 3D Sphere is a relatively expensive in performance terms, and therefore a ne
 
 >[!Tip]
 > information about how to add a "Set All Rotations" function to an interface can be found [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS.Common.DCSBallRotation) 
+>
+> If performance remains an issue, there is additional guidance / suggestions on this [page](https://github.com/HeliosVirtualCockpit/Helios/wiki/Lagging-or-Inconsistent-Gauge-Movement-in-Helios-Control-Center)
+
 
 ## Additional Information
 The built-in texture images used by Helios for 3D spheres are vector images which improves clarity when scaling.  These images can be used with the Custom  Gauge Ball.  
