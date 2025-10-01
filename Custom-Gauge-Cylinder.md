@@ -4,6 +4,10 @@ The Custom Gauge Cylinder control is a 3D object which was primarily introduced 
 
 <img width="69" height="112" alt="image" src="https://github.com/user-attachments/assets/c6ee1cca-c627-4fb3-b405-466424e66f0f" />
 
+## Sizing
+
+In addition to the bounding rectangle common to all controls, the Custom Gauge Cylinder has the ability to set the proportions of the cylinder, namely the radius of the cylinder and the height.  It is important to ensure that for all rotations, the cylinder can be contained within the control rectagle otherwise clipping of the image can occur.  You can also use the "Field of View" slider to change the visual size of the cylinder.
+
 ## The Texture
 The texture is the rectangular image which gets wrapped around the outside of a hollow cylindrical mesh.
 * The top side of the rectangular image will become the top edge of the cylinder.
