@@ -9,8 +9,7 @@ The texture is the rectangular image which gets wrapped around the outside of a 
 * The top side of the rectangular image will become the top edge of the cylinder.
 * The bottom side of the rectangular image will become the bottom edge of the cylinder.
 * The left and right edges of the rectangular image are joined at the rear of the cylinder. 
-
-<img width="683" height="221" alt="image" src="https://github.com/user-attachments/assets/1351f57c-2d49-4382-bbc4-4113130884c9" />
+<img width="867" height="297" alt="image" src="https://github.com/user-attachments/assets/6bbbae8d-3265-45dd-89b7-d82c58c43523" />
   
 
 ## The Camera
@@ -23,15 +22,13 @@ The cylinder can be lit from a single point, with one color of light.
 
 
 ## Axes Orientation
+The cylinder can be rotated in three axes in the same way as the Custom Ball gauge.
 Without any initial rotations applied to the sphere, (from the perspective of the camera) the Axes are as follows:
-* The X-Axis runs from left to right through the centre of the sphere.
-* The Y-Axis runs through the poles <kbd>*</kbd> [^1] and the centre of the sphere.
-* The Z-Axis runs from the camera position straight through the centre of the sphere.
+* The X-Axis runs from the center of the top end-circle through to the center of the bottom end-circle.
+* The Y-Axis runs through the circumference of the cylinder from top to bottom and at a point half the cylinder's height.
+* The Z-Axis runs from the camera position straight through the centre of the cylinder.
 
-<img width="220" height="217" alt="image" src="https://github.com/user-attachments/assets/b6c565ab-6c0c-41de-84c4-58e16972c864" />
-
->[!Note] 
-> The green circle represents the very centre of the sphere
+<img width="212" height="232" alt="image" src="https://github.com/user-attachments/assets/757f7692-914e-46d8-b2ab-c20beb4f83f3" />
 
 Hopefully this is what you would expect.
 
@@ -42,10 +39,10 @@ Hopefully this is what you would expect.
 > If your initial rotations are not in multiples of 90°, then it is likely that your texture image is "wonky" and you should correct the texture image in preference to correcting the problem with initial rotations.
 
 ## Rotations
-All values used to rotate the Custom Gauge Ball are degrees. 
+All values used to rotate the Custom Gauge Cylinder are degrees. 
 
 ## Calibrations
-Two point Calibrations can be applied to the values arriving from an interface for each of the axes.
+"Two point" Calibrations can be applied to the values arriving from an interface for each of the axes.
 
 >[!Note]
 > Calibrations are not applied to the "Set All Rotations" input binding because setting calibrations are already available on the [`DCS.Common.DCSBallRotation`](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS.Common.DCSBallRotation) interface function.
@@ -53,19 +50,15 @@ Two point Calibrations can be applied to the values arriving from an interface f
 <img width="464" height="348" alt="image" src="https://github.com/user-attachments/assets/61214435-93e9-418d-aaac-9704324b6a13" />
 
 ## Field of View
-This value can be set for the Custom Gauge Ball control, and effectively sets the size at which the sphere is rendered. 
+This value can be set for the Custom Gauge Cylinder control, and effectively sets the size at which the cylinder is rendered. 
 
 ## Performance
-The 3D Sphere is a relatively expensive in performance terms, and therefore a new binding has been introduced in order to reduce the number of times the Custom Gauge Ball needs to be rendered. Using individual X, Y & Z bindings will result in 3 renders per value change, however using the "Set All Rotations" input binding will result in a single render per value change.
+The 3D Cylinder is a relatively expensive in performance terms, and therefore a new binding has been introduced in order to reduce the number of times the Custom Gauge Cylinder needs to be rendered. Using individual X, Y & Z bindings will result in 3 renders per value change, however using the "Set All Rotations" input binding will result in a single render per value change.
 
 <img width="388" height="135" alt="image" src="https://github.com/user-attachments/assets/145f318a-1d32-40ad-9564-7729d4381da7" />
 
 ## Additional Information
-The built-in texture images used by Helios for 3D spheres are vector images which improves clarity when scaling.  These images can be used with the Custom  Gauge Ball.  
-
-| Resource Name | Image |
-| :---: | :-----------------------------------------------------------------------------------------: |
-| `{Helios}/Gauges/A-10/ADI/ADI-Ball.xaml` | <img width="481" height="327" alt="image" src="https://github.com/user-attachments/assets/8adea35b-541c-40d3-92c6-90f657c8b101" /> |
+The built-in texture images used by Helios for 3D Cylinders are vector images which improves clarity when scaling.  Unfortunately, Helios does not currently support user vector images.
 
 ***
 
