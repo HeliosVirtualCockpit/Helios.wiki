@@ -1,4 +1,48 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.616</summary>
+
+# Release 1.6.6160.2
+## User Notes
+In this release, we make a step forward in the appearance of ADI's (mainly) with new 3D components.  We also deliver the ability to globally alter the colors used in a profile, and this has the potential to easily deliver night versions of profiles at the flick of a switch (literally).  Additionally, there are numerous changes to interfaces, and a few bugs smashed along the way.
+ 
+## Developer Notes
+
+1. Custom Gauge Ball control added to the Custom Controls section of the Toolbox to give the ability to use a 3D sphere in your gauges.  The 3D Sphere can rotate around all three axes, and can have the lighting direction adjusted.  There is a Wiki page relating to this control [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge-Ball) 
+1. Custom Gauge Cylinder control added to the Custom Controls section of the Toolbox.  This gives the ability to use a 3D cylinder in your gauges which will help with the likes of compasses and some ADIs.  There is a Wiki page relating to this control [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/Custom-Gauge-Cylinder) 
+1. Color Adjustment Effect Control has been added to the Special Controls section of the Toolbox.  When added to a profile, it provides the ability to adjust the colors used in the profile.  Other controls can be bound to the Color Adjustment Effect control so that when the profile is running, the colors can be enabled/disabled, or individual color channels dynamically adjusted.  There is a Wiki page relating to this control [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/Color-Adjustment-Effect) 
+1. The F-16, M-2000C, AV-8B, A-10C, F/A-18C, AH-64D and UH-60L attitude indicator gauges in the toolbox have been upgraded to be 3D.
+    <img width="1622" height="193" alt="image" src="https://github.com/user-attachments/assets/caa46173-86c1-4c07-9c2a-3a8050f190f0" />
+
+1. Fix for a bug where reflections on some gauges (notably in the AV-8B) were not being scaled correctly.
+1. The M-2000C interface has been fixed to resolve a long-standing mis-calibration for the ADI Pitch.
+1. The "Missing Image" image has been changed from the old black cross on a red background to have words, and converted to xaml to improve scaling.  
+    <img width="92" height="115" alt="image" src="https://github.com/user-attachments/assets/e4be4395-a8ad-4ad6-824a-aa3471cbe821" />
+
+1. The UH-60L VSI has been created with associated interface elements.  This gauge autobinds to all of the H-60 interfaces. 
+1. Significant improvements to the DCS UH-1H Huey interface. @MadKreator37 
+1. F-5E interface has been altered to address an incorrect function for the ADI Pitch Trim Knob described in [#19](https://github.com/HeliosVirtualCockpit/HeliosInterfaces/issues/19) @MadKreator37 
+1. F-4U interface change to add the F-4U Water Gauge @MadKreator37 
+1. Add support for LuaScript bindings to optionally have UTF-8 string encoding. (#888).  This allows binding non-Latin text values in values returned from Luascript bindings.
+    
+    <img width="282" height="380" alt="image" src="https://github.com/user-attachments/assets/c5b2f0ea-7c54-408d-b455-062989a318e1" />
+
+1.  Enhancement to add the Fuel Gauge Totalizer to the DCS F-16C_50 Interface #889
+    <img width="1112" height="200" alt="image" src="https://github.com/user-attachments/assets/84db259e-81df-410b-b441-519b0ae39ab7" />
+
+1.  A new message has been added to explicitly describe the location where an interface is loaded from.
+1. FIx for the pilot  "Radio Remote Channel Switcher", "Mode Switch" argument 44 in the Mosquito interface.  @MadKreator37 
+1. Fix for #883 which also moves the code into Helios.Controls (leaving a stub in DH98Mosquito for backwards compatibility).  The toolbox Locking Three Way Toggle Switch is now a Helios.Base.LockingThreeWayToggleSwitch instead of Helios.DH98Mosquito.LockingThreeWayToggleSwitch which was previously the case in 1.6.6150.2.
+
+Unless otherwise indicated, the items in this release were contributed by @BlueFinBima 
+
+Thanks to @linknetx for guidance & testing of the changes to the BMS Falcon F-16 ADI.
+
+Thanks (as always) to @MadKreator37 for his willingness to test new functions, and flush out obscure bugs.
+
+***
+
+</details>
+<details>
 <summary markdown="span">Click to see details of 1.6.615</summary>
 # Release 1.6.615
 ## User Notes
