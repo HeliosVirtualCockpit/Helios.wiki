@@ -31,6 +31,7 @@ You do NOT need to have your monitor plugged into the video output ports on your
 2. Try turning on V-sync.
 3. Try turning on G-sync (if applicable).
 4. Limit FPS in DCS to 60, 90, 120 etc. Multiples of 30 seem to work best.
+4. In Windows 11, turn off "Optimisations for windowed games" for `Control Center.exe`.  This can be found in `Settings > Display > Graphics` under `Customised settings for applications`.
 
 Although it doesn't seem like these should have an effect, they do. And most of the one or more will help.  As explained above, the input/output flow to/from DCS is complex and on some systems it doesn't take much to hinder that. The key is synchronization. It's important to try to get setting matched and limit your overhead on GPU and CPU to give DCS a little breathing room to communicate efficiently with Helios. 
 
