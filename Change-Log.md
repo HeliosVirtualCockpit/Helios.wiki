@@ -6,6 +6,13 @@
 
 In this release, Helios delivers and interface and Toolbox components for the new C-130J Hercules module in DCS World.  Additionally there are new modes for several controls, a few alterations to templates for other aircraft, and finally fixes for a bunch of issues raised against Helios.  Thanks as always to @MadKreator37 for is considerable contributions which in this release include artwork for Hercules gauges and **lots** of testing. 
 
+[!NOTE] For DCS World users, this release has made several changes to `exports16.lua` with the result that Control Center **Preflight Check** will issue the message 
+> The DCS export script at '%USERPROFILE%\\Saved Games\\DCS\\Scripts\\Helios\\HeliosExport16.lua does not match configuration 
+
+and that a "DCS Setup" in one of the DCS interfaces in Profile Editor will need to be pressed.  Similarly, Profile Editor will highlight that there is a file mismatch until "DCS Setup" in one of the DCS interfaces has been pressed to resolve the mismatch.  Profile Editor issues the message
+> The DCS export script at '%USERPROFILE%\\Saved Games\\DCS\\Scripts\\Helios\\HeliosExport16.lua' does not match configuration
+
+
 ## Developer Notes
 ### Modules
 #### C-130J Hercules for DCS World
@@ -54,9 +61,12 @@ In this release, Helios delivers and interface and Toolbox components for the ne
 
     <img width="392" height="92" alt="image" src="https://github.com/user-attachments/assets/adba706e-629e-443c-b3e1-8180fa926482" />
 
-1. 
+### Changes to Helios
+1. Implementation of the ability to use `LoGetAircraftDrawArgumentValue` in the interface drivers.  This enables values from the external model to be passed into Helios.  @BlueFinBima 
+
 ### Fixes
 1.  Fix for the Control Center "Start at Login" not functioning at Windows login #927 @BlueFinBima
+
     <img width="250" height="220" alt="image" src="https://github.com/user-attachments/assets/5baa3f52-6f65-478d-86db-661d57dd19e2" />
 
 1. Fix to address an unnecessary missing image message from the Animated Linear Potentiometer control.  #885 @BlueFinBima 
