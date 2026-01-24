@@ -1,4 +1,72 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.617</summary>
+# Release 1.6.6170.1
+
+## User Notes [<img width="32" height="32" alt="617_128x128" src="https://github.com/user-attachments/assets/cbc4ce0c-1250-46e8-8bcf-f06ac1c07d6d" />](https://en.wikipedia.org/wiki/No._617_Squadron_RAF)
+
+In this release, Helios delivers and interface and Toolbox components for the new C-130J Hercules module in DCS World.  Additionally there are new modes for several controls, a few alterations to templates for other aircraft, and finally fixes for a bunch of issues raised against Helios.  Thanks as always to @MadKreator37 for is considerable contributions which in this release include artwork for Hercules gauges and **lots** of testing. 
+
+## Developer Notes
+### Modules
+#### C-130J Hercules for DCS World
+1. Interface for communication between Helios and the module running in DCS World. @BlueFinBima 
+1. Toolbox Gauges, Panels & Viewport Templates.  Code by @BlueFinBima artwork from @MadKreator37 
+    <img width="929" height="484" alt="image" src="https://github.com/user-attachments/assets/0c08e1cf-5f5a-4ef5-9e94-39716f408d12" />
+1. Autobinding capability added to all of the C-130J Toolbox items (except for the Slip Ball).  @BlueFinBima 
+1. Patches for the ARC-210 radio display and for the various 7 segment displays.
+
+#### Mirage F-1 for DCS World
+
+1. The Mirage F1 developers have added a named viewport for the RWR called \"ALR300\ so alterations have been made to the viewport template for the F1 RWR.  The now redundant patch for the ALR300 has been removed.  This addresses the numerous reports relating to the ALR300 patch no longer applying. #901 @BlueFinBima 
+<img width="171" height="130" alt="image" src="https://github.com/user-attachments/assets/1cf700ec-c397-4415-9867-b0d9f36593b6" />
+
+
+#### F-4E Phantom II for DCS World
+1.  Heatblur, the developers of this module, has provided named exports for all of the viewports, with the result that alterations have been made to the Viewport Templates to use the Heatblur names.  An additional Viewport Template has been added to allow enablement of this module's viewports.  [Heatblur Doumentation](https://f4.manuals.heatblur.se/dcs/screen_export.html)  @BlueFinBima 
+    <img width="416" height="143" alt="image" src="https://github.com/user-attachments/assets/f33ea202-625e-4dde-98ac-177efb4db6c0" />
+
+#### Mirage 2000C for DCS World
+1. A cosmetic change has been made to the Backup ADI for this aircraft. #897 @BlueFinBima 
+    <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/9b845d45-cc7b-4c09-9351-82b7bc96ebfe" />
+
+#### F/A-18C Hornet for DCS World
+1. Restoration of the alternate night-time images for the 2D standby ADI which had been removed in the previous release. #896 @BlueFinBima 
+
+#### A-10C II for DCS World
+1. Fix for the clear screen issue on the A-10C II ARC-210.  Users will need to re-add the radio to profiles in order for the new bindings to be created.  @BlueFinBima 
+
+#### F-16C for DCS World
+1. Changes made to the F-16C_50 interface and Lua driver to support the Fuel Flow amount as a single value. #899 @BlueFinBima  
+    <img width="269" height="133" alt="image" src="https://github.com/user-attachments/assets/8578fea5-22c9-4d2b-bcfe-566a1700d746" />
+
+### Changes to Controls
+1.  A new 4 position toggle switch has been introduced.  This has three positions at 120 degrees from each other, and a center position. @BlueFinBima 
+
+    <img width="210" height="251" alt="image" src="https://github.com/user-attachments/assets/afb417fb-2c0d-4e35-a548-cbea4d54eae7" />
+
+1. Removed the "No Effects" Layout option in Profile Editor for special controls where is makes no sense to have them. @BlueFinBima 
+
+1. First / Last Position Released output bindings added to the Rotary Switch control to allow implementation of Rotary Switches which have a momentary First / Last position.  @BlueFinBima 
+
+    <img width="130" height="162" alt="image" src="https://github.com/user-attachments/assets/cad0802a-55d5-44d1-9bd4-adf9d1c72799" />
+  
+1. Enhancement to the Clickable Potentiometer and Clickable Encoder controls to allow the inner "Click" as if it were a pushbutton or a toggle switch. @BlueFinBima 
+
+    <img width="392" height="92" alt="image" src="https://github.com/user-attachments/assets/adba706e-629e-443c-b3e1-8180fa926482" />
+
+1. 
+### Fixes
+1.  Fix for the Control Center "Start at Login" not functioning at Windows login #927 @BlueFinBima
+    <img width="250" height="220" alt="image" src="https://github.com/user-attachments/assets/5baa3f52-6f65-478d-86db-661d57dd19e2" />
+
+1. Fix to address an unnecessary missing image message from the Animated Linear Potentiometer control.  #885 @BlueFinBima 
+1. several problems relating to the addition of Effects to controls within a profile.  These problems are described in issues #892 and #893. @BlueFinBima 
+1. Delivers new patches for the CH-47F #894 following changes to files shipped by ED.  The center MFCD and the Pilot's MFCD's no longer need patches.  The SFDs viewports have been renamed to "LEFT_SFD" (copilot) and "RIGHT_SFD" (pilot) and the Viewport Templates have been updated accordingly. @BlueFinBima 
+
+</details>
+
+
+<details>
 <summary markdown="span">Click to see details of 1.6.616</summary>
 
 # Release 1.6.6160.2
