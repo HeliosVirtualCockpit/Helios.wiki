@@ -6,7 +6,7 @@
 
 In this release, Helios delivers and interface and Toolbox components for the new C-130J Hercules module in DCS World.  Additionally there are new modes for several controls, a few alterations to templates for other aircraft, and finally fixes for a bunch of issues raised against Helios.  Thanks as always to @MadKreator37 for is considerable contributions which in this release include artwork for Hercules gauges and **lots** of testing. 
 
-[!NOTE] For DCS World users, this release has made several changes to `exports16.lua` with the result that Control Center **Preflight Check** will issue the message 
+[!NOTE] For DCS World users, this release has made several changes to `HeliosExport16.lua` with the result that Control Center **Preflight Check** will issue the message 
 > The DCS export script at '%USERPROFILE%\\Saved Games\\DCS\\Scripts\\Helios\\HeliosExport16.lua does not match configuration 
 
 and that a "DCS Setup" in one of the DCS interfaces in Profile Editor will need to be pressed.  Similarly, Profile Editor will highlight that there is a file mismatch until "DCS Setup" in one of the DCS interfaces has been pressed to resolve the mismatch.  Profile Editor issues the message
@@ -14,6 +14,7 @@ and that a "DCS Setup" in one of the DCS interfaces in Profile Editor will need 
 
 
 ## Developer Notes
+
 ### Modules
 #### C-130J Hercules for DCS World
 1. Interface for communication between Helios and the module running in DCS World. @BlueFinBima 
@@ -38,6 +39,7 @@ and that a "DCS Setup" in one of the DCS interfaces in Profile Editor will need 
 
 #### F/A-18C Hornet for DCS World
 1. Restoration of the alternate night-time images for the 2D standby ADI which had been removed in the previous release. #896 @BlueFinBima 
+1. Accuracy improvements for the IFEI Nozzle needles.  Previously the position was estimated using Fuel Flow, however in this release their position is derived via a more accurate method.  Advanced users please note that arguments 4019 and 4020 which were previously used for the nozzle positions have been retired.  Users of the autobinding IFEI from the toolbox should notice no difference in operation other than the needle positions better match the needles of the in-cockpit version.  All users of the F/A-18C interface will need to perform a "DCS Setup" in profile editor.
 
 #### A-10C II for DCS World
 1. Fix for the clear screen issue on the A-10C II ARC-210.  Users will need to re-add the radio to profiles in order for the new bindings to be created.  @BlueFinBima 
@@ -62,17 +64,14 @@ and that a "DCS Setup" in one of the DCS interfaces in Profile Editor will need 
     <img width="392" height="92" alt="image" src="https://github.com/user-attachments/assets/adba706e-629e-443c-b3e1-8180fa926482" />
 
 ### Changes to Helios
-1. Implementation of the ability to use `LoGetAircraftDrawArgumentValue` in the interface drivers.  This enables values from the external model to be passed into Helios.  @BlueFinBima 
-
+1. Implementation of the ability to use LoGetAircraftDrawArgumentValue in the interface drivers.  This enables values from the external model to be passed into Helios.  @BlueFinBima 
 ### Fixes
 1.  Fix for the Control Center "Start at Login" not functioning at Windows login #927 @BlueFinBima
-
     <img width="250" height="220" alt="image" src="https://github.com/user-attachments/assets/5baa3f52-6f65-478d-86db-661d57dd19e2" />
 
 1. Fix to address an unnecessary missing image message from the Animated Linear Potentiometer control.  #885 @BlueFinBima 
 1. several problems relating to the addition of Effects to controls within a profile.  These problems are described in issues #892 and #893. @BlueFinBima 
 1. Delivers new patches for the CH-47F #894 following changes to files shipped by ED.  The center MFCD and the Pilot's MFCD's no longer need patches.  The SFDs viewports have been renamed to "LEFT_SFD" (copilot) and "RIGHT_SFD" (pilot) and the Viewport Templates have been updated accordingly. @BlueFinBima 
-
 </details>
 
 
