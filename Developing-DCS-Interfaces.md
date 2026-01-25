@@ -4,6 +4,9 @@ All DCS interfaces are collections of network functions.  These are instances of
 
 [[https://github.com/HeliosVirtualCockpit/Helios/blob/master/Helios/Interfaces/FunctionsClassDiagram.png]]
 
+## DCS Network Functions
+Information about certain Network Functions is [here](https://github.com/HeliosVirtualCockpit/Helios/wiki/DCS-Network-Functions)
+
 # DCS Interface Implementations
 
 There are currently 3 types of DCS interfaces in Helios:
