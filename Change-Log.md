@@ -1,4 +1,59 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.618</summary>
+
+# Release 1.6.6180.1
+## User Notes
+This release contains mostly bug fixes.  If you have already downloaded Tobsen & Eightball's AH-6J community mod, then you can make use of @MadKreator37's interface and patches which are shipped in this release.
+
+## Developer Notes
+
+Unless otherwise indicated the items were contributed by @BlueFinBima 
+
+1. Add all known vehicles to the FC3 vehicle impersonation selection dialogue.
+
+1. Give Style 1 C# interfaces the ability to be overridden by JSON and Lua.
+
+1. Add vehicle impersonation to Style 1 C# interfaces and allow these impersonations to be generated into json interfaces
+
+1. Restructure FC3 to enable loading of interface from JSON.
+
+1. ImageManager fix for string comparison that failed for Turkish.
+
+1. Patch & viewport for F-16 CMDS as requested in #949      
+
+1. Enhancement to allow viewports to be rendered outside of the monitor area.  #948 
+
+1. Fix to resolve issue with Reset Monitors for a profile using viewports and the DCSGeneric interface resulting in an NPE in MonitorSetupGenerator.       
+
+1. Fix for a problem loading the alternate Circular-Shading.xaml file used for the F/A-18C ADI.
+
+1. Graphical adjustments to the RadAlt for UH-60L and CH-47F.
+
+1. Enable SoftInterface Lua loading for Helios internal interfaces
+
+1. Adjustments to ImageRenderers to make using a new DrawingGroup applicable only when in design mode (ie Profile Editor).
+
+1. Two new 5x7 dot fonts
+
+    <img width="905" height="110" alt="image" src="https://github.com/user-attachments/assets/546a0590-5d98-42d0-80cd-76e32ab3fbed" />
+    
+    <img width="904" height="107" alt="image" src="https://github.com/user-attachments/assets/8342862a-c5d1-4338-8567-2639dfb2c9e9" />
+
+1. Fix for a problem in Profile Editor with the sizing of some controls in the Preview Window.  Specifically it appears to be with Controls that specify NoEffects which is implicitly what many of the special controls do under the covers.  This fix explicitly addresses problems with the ImageDecorationRenderer. 
+
+1. Fix issue with the NumericTextDisplay causing problems when embedded in a composite control
+
+1.  Interface and Patches for community Mod AH-6J 1.1 @MadKreator37 
+
+1.  Add brightness actions to the TextDisplay and NumericTextDisplay
+
+1.  Fix for BarGauge sizing  #947
+
+1.  Fix for significant Memory leak in ColorAdjustmentEffect #898
+      
+</details>
+
+<details>
 <summary markdown="span">Click to see details of 1.6.617</summary>
 
 # Release 1.6.6170.2
