@@ -1,4 +1,53 @@
 <details>
+<summary markdown="span">Click to see details of 1.6.620</summary>
+
+# Release 1.6.6200.0
+
+1. Fix for the CH-47F MFD rockers appearing to stick.   @BlueFinBima
+1. CH-47F SFD's brought up to date and given a clickable encoder.  SFDs and now auto binding. @BlueFinBima
+1. CH47-F templates updated to indicate that patches are not necessary for most of the viewports.  @BlueFinBima
+1. Interfaces submodule commit for the F-100D @MadKreator37      
+1. Fix for a number format unhandled exception on a ParseDouble in EffectColorAdjuster  #957 @BlueFinBima
+1. Add file extensions for .hpf and .helios16 to the 32 bit installer. @BlueFinBima
+1. Updates for recent changes to CH-47F and UH-60L interfaces.  @MadKreator37  
+1. Updates for recent changes to F-14 interfaces.  @mphillippi7804 
+1. Fix to introduce InvariantCulture double parsing to the ProcessNetworkData method of the PushButton and Switch. #955 @BlueFinBima
+1. Increase the maximum integer argument size when creating element IDs (Args) in the driver Lua.  @BlueFinBima
+1. CH-47F Patch retirements for MFDs, CDUs and Chronometers which have been included in the base module. @BlueFinBima
+1. Add F-14BU to the Mod list to allow the existing CZ profile to be used with the new module from HeatBlur. @BlueFinBima
+1. Add Control Center Keyboard shortcut Ctl+S to start a profile.@BlueFinBima
+1. Add a new option to the GeneratePatches -m to allow the patch-margin to be increased.  This is needed because with the default value, multiple diffs are created for the same line which can result in patches being applied but not verified. @BlueFinBima
+1. Increase the toolbar TorqueBarGauge number of bars from 22 to 30.  @BlueFinBima
+1. New patches for the UH-60L which are generated with -m 16. @BlueFinBima
+1. Change the PushButton ProcessNetworkValue parsing to use InvariantCulture.  @BlueFinBima
+1. Fix for the patch backup having a double period in the name. #953  @BlueFinBima
+1. Add a new option to the GeneratePatches -m to allow the patch-margin to be increased.  This is needed because with the default value, multiple diffs are created for the same line which can result in patches being applied but not verified.  @BlueFinBima
+1. Increase the toolbar UH-60L TorqueBarGauge number of bars from 22 to 30.  @BlueFinBima
+1. New patches for the UH-60L VIDS which are generated with -m 16. #953 @BlueFinBima
+1. Remove background material color for 3d renders as requested in #952 @BlueFinBima
+1. Rework UH-60L exports to stabilize bargraphs by adding patches to the module.  @BlueFinBima
+1. Change to the UH-60L IAS and VVI were also done. @BlueFinBima
+1. Update the UH-60L JSON interface. @BlueFinBima
+1. Changed the background colour for the bargraph displays.  @BlueFinBima
+1. Changes UH-60L IAS and VVI to %0.5f  @BlueFinBima
+1. Update Background colours for UH-60L IAS and VVI.  @BlueFinBima
+ 
+### From 1.6.618  Fix 2 (which was not generally released)
+
+1. Change IRIS Configuration to reflect current xml for the background element.  @BlueFinBima
+1. Correcting RADALT font for the Chinook and Blackhawk.  @BlueFinBima
+1. Adjusting horizontal position of the UFC ODU cued indicators for the hornet.  @BlueFinBima
+1. Adding the Logger static to the Hornet Interface.  @BlueFinBima
+1. Add Hornet interface pre-processor Warning  @BlueFinBima
+1. Fix for the ellipsis issues with the Hornet IFEI RPM values.  @BlueFinBima
+1. Implement brightness controls for the IFEI and UFC with associated changes to TextDisplay, GaugeImage and GaugeNeedle. @BlueFinBima
+1. Add exception to the Error Logging for the Unauthorized access error loading XAML image @BlueFinBima
+1. Protecting the XAML stream creation.  @BlueFinBima
+1. Change to ImageManger to open external xaml readonly.  @BlueFinBima
+
+</details>
+
+<details>
 <summary markdown="span">Click to see details of 1.6.618</summary>
 
 # Release 1.6.6180.1
