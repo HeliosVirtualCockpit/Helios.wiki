@@ -1,8 +1,10 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.620</summary>
 
-# Release 1.6.6200.0
-
+# Release 1.6.6200.5
+1. New clickable Rotary Switch control introduced. #956 @BlueFinBima 
+1. Clickable area for Clickable Potentiometer, Clickable Rotary Encoder and Clickable Rotary Switch controls have been changed from a rectangle to an ellipse.  @BlueFinBima 
+1. New function to add opacityto the TextDisplay, NumericTextDisplay, and TextDecoration controls.  These controls also have output bindings which trigger when the Alpha channel is either at the min or max. @BlueFinBima 
 1. Fix for the CH-47F MFD rockers appearing to stick.   @BlueFinBima
 1. CH-47F SFD's brought up to date and given a clickable encoder.  SFDs and now auto binding. @BlueFinBima
 1. CH47-F templates updated to indicate that patches are not necessary for most of the viewports.  @BlueFinBima
@@ -44,6 +46,7 @@
 1. Add exception to the Error Logging for the Unauthorized access error loading XAML image @BlueFinBima
 1. Protecting the XAML stream creation.  @BlueFinBima
 1. Change to ImageManger to open external xaml readonly.  @BlueFinBima
+      
 
 </details>
 
