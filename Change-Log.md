@@ -1,7 +1,7 @@
 <details>
 <summary markdown="span">Click to see details of 1.6.620</summary>
 
-# Release 1.6.6200.5
+# Release 1.6.6200.7
 1. New clickable Rotary Switch control introduced. #956 @BlueFinBima 
 1. Clickable area for Clickable Potentiometer, Clickable Rotary Encoder and Clickable Rotary Switch controls have been changed from a rectangle to an ellipse.  @BlueFinBima 
 1. New function to add opacityto the TextDisplay, NumericTextDisplay, and TextDecoration controls.  These controls also have output bindings which trigger when the Alpha channel is either at the min or max. @BlueFinBima 
